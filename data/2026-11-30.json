@@ -999,11 +999,11 @@
   ]
  },
  "ahrefs": {
-  "read_at": "2026-11-30 (Ahrefs web)",
+  "read_at": "2026-12-01 (Ahrefs web)",
   "domain_rating": 0,
   "ahrefs_rank": 114805806,
-  "backlinks": 891,
-  "referring_domains": 859,
+  "backlinks": 887,
+  "referring_domains": 855,
   "organic_keywords": 1,
   "organic_traffic": 1,
   "ai_citations": 33,
@@ -1936,13 +1936,26 @@
   }
  },
  "commentary": {
-  "vi": "clicks 48 → 52; impressions 6726 → 6872; ctr_pct 0.7 → 0.8; avg_position 14.3 → 14.1; queries_with_impressions 450 → 452; brand_clicks 15 → 18; page_one_queries 164 → 164; ga4_sessions 616 → 619.",
-  "en": "clicks 48 → 52; impressions 6726 → 6872; ctr_pct 0.7 → 0.8; avg_position 14.3 → 14.1; queries_with_impressions 450 → 452; brand_clicks 15 → 18; page_one_queries 164 → 164; ga4_sessions 616 → 619.",
-  "by": "template"
+  "vi": "Click GSC tăng từ 48 lên 52, hiển thị từ 6.726 lên 6.872, vị trí trung bình cải thiện từ 14,3 lên 14,1. Click thương hiệu tăng từ 15 lên 18, chiếm phần lớn click. Ahrefs ghi nhận 33 lượt trích dẫn AI nhưng chỉ 1 từ khoá organic. GA4 có 619 phiên và chỉ 1 key event.",
+  "en": "GSC clicks rose from 48 to 52 and impressions from 6,726 to 6,872, with average position improving from 14.3 to 14.1. Brand clicks rose from 15 to 18, most of the total. Ahrefs shows 33 AI citations but only 1 organic keyword. GA4 logged 619 sessions and just 1 key event.",
+  "by": "Claude (Mac)",
+  "rating": "ok",
+  "verdict_vi": "SEO nhích lên nhẹ nhưng vẫn dựa vào tìm kiếm thương hiệu, CTR chỉ 0,8%.",
+  "verdict_en": "SEO edged up but still leans on brand searches, with CTR at only 0.8%.",
+  "actions_vi": [
+   "Viết lại title/meta cho các trang trong 164 truy vấn trang 1 để nâng CTR 0,8%.",
+   "Thêm CTA rõ ràng trên trang có nhiều phiên để tăng key event từ 1.",
+   "Xây backlink chất lượng: DR vẫn 0 dù có 855 referring domains."
+  ],
+  "actions_en": [
+   "Rewrite titles/meta for pages behind the 164 page-one queries to lift the 0.8% CTR.",
+   "Add a clear CTA on high-session pages to grow key events beyond 1.",
+   "Build quality backlinks: DR is still 0 despite 855 referring domains."
+  ]
  },
  "notes": {
-  "vi": "clicks 48 → 52; impressions 6726 → 6872; ctr_pct 0.7 → 0.8; avg_position 14.3 → 14.1; queries_with_impressions 450 → 452; brand_clicks 15 → 18; page_one_queries 164 → 164; ga4_sessions 616 → 619.",
-  "en": "clicks 48 → 52; impressions 6726 → 6872; ctr_pct 0.7 → 0.8; avg_position 14.3 → 14.1; queries_with_impressions 450 → 452; brand_clicks 15 → 18; page_one_queries 164 → 164; ga4_sessions 616 → 619."
+  "vi": "Click GSC tăng từ 48 lên 52, hiển thị từ 6.726 lên 6.872, vị trí trung bình cải thiện từ 14,3 lên 14,1. Click thương hiệu tăng từ 15 lên 18, chiếm phần lớn click. Ahrefs ghi nhận 33 lượt trích dẫn AI nhưng chỉ 1 từ khoá organic. GA4 có 619 phiên và chỉ 1 key event.",
+  "en": "GSC clicks rose from 48 to 52 and impressions from 6,726 to 6,872, with average position improving from 14.3 to 14.1. Brand clicks rose from 15 to 18, most of the total. Ahrefs shows 33 AI citations but only 1 organic keyword. GA4 logged 619 sessions and just 1 key event."
  },
  "commentary_input": {
   "report": "SEO (GSC + GA4)",
@@ -2003,7 +2016,15 @@
       "home cinema cost",
       1
      ]
-    ]
+    ],
+    "ahrefs": {
+     "domain_rating": 0,
+     "referring_domains": 855,
+     "backlinks": 887,
+     "organic_keywords": 1,
+     "organic_traffic": 1,
+     "ai_citations": 33
+    }
    },
    "previous": {
     "clicks": 48,
