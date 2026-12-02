@@ -999,14 +999,14 @@
   ]
  },
  "ahrefs": {
-  "read_at": "2026-12-01 (Ahrefs web)",
+  "read_at": "2026-12-02 (Ahrefs web)",
   "domain_rating": 0,
-  "ahrefs_rank": 114805806,
+  "ahrefs_rank": 114471198,
   "backlinks": 887,
   "referring_domains": 855,
   "organic_keywords": 1,
   "organic_traffic": 1,
-  "ai_citations": 33,
+  "ai_citations": 34,
   "cited_pages": 12,
   "source": "Ahrefs web (Chrome on Mac)"
  },
@@ -1936,13 +1936,26 @@
   }
  },
  "commentary": {
-  "vi": "clicks 52 → 51; impressions 6872 → 7019; ctr_pct 0.8 → 0.7; avg_position 14.1 → 13.7; queries_with_impressions 452 → 437; brand_clicks 18 → 17; page_one_queries 164 → 163; ga4_sessions 619 → 595.",
-  "en": "clicks 52 → 51; impressions 6872 → 7019; ctr_pct 0.8 → 0.7; avg_position 14.1 → 13.7; queries_with_impressions 452 → 437; brand_clicks 18 → 17; page_one_queries 164 → 163; ga4_sessions 619 → 595.",
-  "by": "template"
+  "vi": "GSC 28 ngày: 51 click (trước 52), lượt hiển thị tăng từ 6.872 lên 7.019, vị trí trung bình cải thiện từ 14,1 xuống 13,7; CTR còn 0,7%. GA4 có 595 phiên (trước 619), tỷ lệ tương tác 20,84%. Ahrefs ghi nhận 34 lượt trích dẫn trong câu trả lời AI nhưng chỉ 1 từ khoá organic.",
+  "en": "GSC 28 days: 51 clicks (vs 52), impressions up from 6,872 to 7,019 and average position improved from 14.1 to 13.7; CTR is 0.7%. GA4 logged 595 sessions (vs 619) with a 20.84% engagement rate. Ahrefs shows 34 AI citations but only one organic keyword.",
+  "by": "Claude (Mac)",
+  "rating": "ok",
+  "verdict_vi": "Mức hiển thị và vị trí nhích lên nhưng chưa chuyển thành click hay phiên truy cập.",
+  "verdict_en": "Visibility and ranking edged up but have not turned into more clicks or sessions.",
+  "actions_vi": [
+   "Viết lại title/meta cho các trang có nhiều hiển thị để kéo CTR lên trên 0,7%",
+   "Đẩy 163 truy vấn trang 1 lên top 5 bằng liên kết nội bộ và mở rộng nội dung",
+   "Cải thiện tỷ lệ tương tác 20,84% trên trang đích của traffic Direct và Social"
+  ],
+  "actions_en": [
+   "Rewrite titles and metas on high-impression pages to lift CTR above 0.7%",
+   "Push the 163 page-one queries into the top 5 with internal links and fuller content",
+   "Improve the 20.84% engagement rate on landing pages for Direct and Social traffic"
+  ]
  },
  "notes": {
-  "vi": "clicks 52 → 51; impressions 6872 → 7019; ctr_pct 0.8 → 0.7; avg_position 14.1 → 13.7; queries_with_impressions 452 → 437; brand_clicks 18 → 17; page_one_queries 164 → 163; ga4_sessions 619 → 595.",
-  "en": "clicks 52 → 51; impressions 6872 → 7019; ctr_pct 0.8 → 0.7; avg_position 14.1 → 13.7; queries_with_impressions 452 → 437; brand_clicks 18 → 17; page_one_queries 164 → 163; ga4_sessions 619 → 595."
+  "vi": "GSC 28 ngày: 51 click (trước 52), lượt hiển thị tăng từ 6.872 lên 7.019, vị trí trung bình cải thiện từ 14,1 xuống 13,7; CTR còn 0,7%. GA4 có 595 phiên (trước 619), tỷ lệ tương tác 20,84%. Ahrefs ghi nhận 34 lượt trích dẫn trong câu trả lời AI nhưng chỉ 1 từ khoá organic.",
+  "en": "GSC 28 days: 51 clicks (vs 52), impressions up from 6,872 to 7,019 and average position improved from 14.1 to 13.7; CTR is 0.7%. GA4 logged 595 sessions (vs 619) with a 20.84% engagement rate. Ahrefs shows 34 AI citations but only one organic keyword."
  },
  "commentary_input": {
   "report": "SEO (GSC + GA4)",
@@ -2003,7 +2016,15 @@
       "home cinema cost",
       1
      ]
-    ]
+    ],
+    "ahrefs": {
+     "domain_rating": 0,
+     "referring_domains": 855,
+     "backlinks": 887,
+     "organic_keywords": 1,
+     "organic_traffic": 1,
+     "ai_citations": 34
+    }
    },
    "previous": {
     "clicks": 52,

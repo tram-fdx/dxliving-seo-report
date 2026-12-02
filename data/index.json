@@ -651,8 +651,8 @@
    "date": "2026-12-01",
    "data": "data/2026-12-01.json",
    "report": "archive/2026-12-01.html",
-   "label_vi": "GSC 51 click, 7,019 hiển thị · GA4 595 session",
-   "label_en": "GSC 51 clicks, 7,019 impressions · GA4 595 sessions"
+   "label_vi": "Hiển thị tăng, click đi ngang, CTR thấp 0,7%",
+   "label_en": "Impressions up, clicks flat, CTR low at 0.7%"
   }
  ]
 }
