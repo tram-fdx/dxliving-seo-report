@@ -7,20 +7,20 @@
   "ga4": "2026-11-06 → 2026-12-03"
  },
  "gsc_28d": {
-  "clicks": 48,
-  "impressions": 7153,
+  "clicks": 49,
+  "impressions": 7508,
   "ctr_pct": 0.7,
-  "avg_position": 12.7,
-  "queries_with_impressions": 429,
+  "avg_position": 12.5,
+  "queries_with_impressions": 440,
   "brand_clicks": 16,
-  "brand_clicks_share_pct": 33.3,
+  "brand_clicks_share_pct": 32.7,
   "clicked_queries": [
    {
     "q": "dxliving",
     "clicks": 10,
-    "impressions": 28,
-    "ctr_pct": 35.71,
-    "position": 3.9
+    "impressions": 30,
+    "ctr_pct": 33.33,
+    "position": 4.1
    },
    {
     "q": "dx living",
@@ -32,8 +32,8 @@
    {
     "q": "31 mcilwain drive mermaid waters",
     "clicks": 3,
-    "impressions": 105,
-    "ctr_pct": 2.86,
+    "impressions": 108,
+    "ctr_pct": 2.78,
     "position": 9.1
    },
    {
@@ -55,51 +55,58 @@
    {
     "q": "home theater renovation cost",
     "clicks": 0,
-    "impressions": 992,
+    "impressions": 1088,
     "ctr_pct": 0,
-    "position": 2.6
+    "position": 2.4
    },
    {
     "q": "media room renovation cost",
     "clicks": 0,
-    "impressions": 739,
+    "impressions": 770,
     "ctr_pct": 0,
-    "position": 4.2
+    "position": 4.1
    },
    {
     "q": "how to interior design for developers",
     "clicks": 0,
-    "impressions": 319,
+    "impressions": 341,
     "ctr_pct": 0,
     "position": 5.0
    },
    {
     "q": "interior design for property developers",
     "clicks": 0,
-    "impressions": 166,
+    "impressions": 170,
     "ctr_pct": 0,
     "position": 8.5
    },
    {
     "q": "interior design tips for developers",
     "clicks": 0,
-    "impressions": 113,
+    "impressions": 123,
     "ctr_pct": 0,
     "position": 3.5
    },
    {
     "q": "interior design for developers",
     "clicks": 0,
-    "impressions": 107,
+    "impressions": 112,
     "ctr_pct": 0,
-    "position": 10.0
+    "position": 10
    },
    {
     "q": "31 mcilwain drive mermaid waters",
     "clicks": 3,
-    "impressions": 105,
-    "ctr_pct": 2.86,
+    "impressions": 108,
+    "ctr_pct": 2.78,
     "position": 9.1
+   },
+   {
+    "q": "living room ideas australia",
+    "clicks": 0,
+    "impressions": 70,
+    "ctr_pct": 0,
+    "position": 16.5
    },
    {
     "q": "interior design for property development",
@@ -107,13 +114,6 @@
     "impressions": 68,
     "ctr_pct": 0,
     "position": 8.7
-   },
-   {
-    "q": "living room ideas australia",
-    "clicks": 0,
-    "impressions": 67,
-    "ctr_pct": 0,
-    "position": 16.5
    },
    {
     "q": "property development interior design",
@@ -130,32 +130,32 @@
     "position": 47.0
    },
    {
-    "q": "living room designs australia",
-    "clicks": 0,
-    "impressions": 49,
-    "ctr_pct": 0,
-    "position": 3.4
-   },
-   {
     "q": "living room design ideas 2026",
     "clicks": 0,
-    "impressions": 47,
+    "impressions": 56,
     "ctr_pct": 0,
     "position": 9.2
    },
    {
     "q": "interior finishing",
     "clicks": 0,
-    "impressions": 43,
+    "impressions": 54,
     "ctr_pct": 0,
-    "position": 20.6
+    "position": 19.3
+   },
+   {
+    "q": "living room designs australia",
+    "clicks": 0,
+    "impressions": 51,
+    "ctr_pct": 0,
+    "position": 3.3
    },
    {
     "q": "modern living room",
     "clicks": 0,
-    "impressions": 43,
+    "impressions": 47,
     "ctr_pct": 0,
-    "position": 21.7
+    "position": 22.1
    },
    {
     "q": "modern living room ideas australia",
@@ -165,6 +165,20 @@
     "position": 2.0
    },
    {
+    "q": "interior design equipment for developers",
+    "clicks": 0,
+    "impressions": 39,
+    "ctr_pct": 0,
+    "position": 4.2
+   },
+   {
+    "q": "3d coordination",
+    "clicks": 0,
+    "impressions": 37,
+    "ctr_pct": 0,
+    "position": 11.9
+   },
+   {
     "q": "dx living",
     "clicks": 6,
     "impressions": 36,
@@ -172,25 +186,18 @@
     "position": 2.1
    },
    {
-    "q": "3d coordination",
-    "clicks": 0,
-    "impressions": 36,
-    "ctr_pct": 0,
-    "position": 11.8
-   },
-   {
     "q": "3d rendering adelaide",
     "clicks": 0,
-    "impressions": 34,
+    "impressions": 35,
     "ctr_pct": 0,
-    "position": 22.5
+    "position": 22.1
    },
    {
-    "q": "interior design equipment for developers",
+    "q": "living room trends australia 2026",
     "clicks": 0,
     "impressions": 34,
     "ctr_pct": 0,
-    "position": 4.1
+    "position": 13
    },
    {
     "q": "3d home renders brisbane",
@@ -200,11 +207,11 @@
     "position": 25.1
    },
    {
-    "q": "living room trends australia 2026",
+    "q": "lounge room ideas australia",
     "clicks": 0,
     "impressions": 32,
     "ctr_pct": 0,
-    "position": 13.2
+    "position": 9.0
    },
    {
     "q": "rendering apartment community",
@@ -214,48 +221,41 @@
     "position": 32.0
    },
    {
-    "q": "3d house visualisation adelaide",
-    "clicks": 0,
+    "q": "dxliving",
+    "clicks": 10,
     "impressions": 30,
-    "ctr_pct": 0,
-    "position": 17.0
-   },
-   {
-    "q": "3d rendering brisbane",
-    "clicks": 0,
-    "impressions": 30,
-    "ctr_pct": 0,
-    "position": 42.9
+    "ctr_pct": 33.33,
+    "position": 4.1
    }
   ],
   "top_pages": [
    {
     "page": "/",
     "clicks": 22,
-    "impressions": 154,
-    "ctr_pct": 14.29,
+    "impressions": 156,
+    "ctr_pct": 14.1,
     "position": 3.6
    },
    {
     "page": "/about",
     "clicks": 4,
-    "impressions": 103,
-    "ctr_pct": 3.88,
-    "position": 4.2
+    "impressions": 105,
+    "ctr_pct": 3.81,
+    "position": 4.3
    },
    {
     "page": "/articles/home-cinema-cost-australia",
-    "clicks": 3,
-    "impressions": 1580,
-    "ctr_pct": 0.19,
-    "position": 4.3
+    "clicks": 4,
+    "impressions": 1725,
+    "ctr_pct": 0.23,
+    "position": 4.1
    },
    {
     "page": "/articles/living-room-trends-australia",
     "clicks": 3,
-    "impressions": 651,
-    "ctr_pct": 0.46,
-    "position": 9.8
+    "impressions": 686,
+    "ctr_pct": 0.44,
+    "position": 10.0
    },
    {
     "page": "/articles/modern-house-design-2026-10-trends-shaping-homes",
@@ -267,23 +267,23 @@
    {
     "page": "/model",
     "clicks": 3,
-    "impressions": 114,
-    "ctr_pct": 2.63,
-    "position": 10.0
+    "impressions": 115,
+    "ctr_pct": 2.61,
+    "position": 9.9
    },
    {
     "page": "/projects/31-mcilwain-drive",
     "clicks": 3,
-    "impressions": 226,
-    "ctr_pct": 1.33,
+    "impressions": 237,
+    "ctr_pct": 1.27,
     "position": 9.0
    },
    {
     "page": "/suppliers",
     "clicks": 3,
-    "impressions": 25,
-    "ctr_pct": 12.0,
-    "position": 33.8
+    "impressions": 26,
+    "ctr_pct": 11.54,
+    "position": 34.5
    },
    {
     "page": "/apply",
@@ -316,9 +316,9 @@
    {
     "page": "/studio",
     "clicks": 2,
-    "impressions": 82,
-    "ctr_pct": 2.44,
-    "position": 17.1
+    "impressions": 83,
+    "ctr_pct": 2.41,
+    "position": 17.0
    },
    {
     "page": "/articles/3d-rendering-brisbane-upgrade",
@@ -330,51 +330,51 @@
    {
     "page": "/articles/3d-rendering-vs-vr-walkthrough",
     "clicks": 1,
-    "impressions": 111,
-    "ctr_pct": 0.9,
-    "position": 13.3
+    "impressions": 112,
+    "ctr_pct": 0.89,
+    "position": 13.2
    },
    {
     "page": "/articles/home-lift-design",
     "clicks": 1,
-    "impressions": 31,
-    "ctr_pct": 3.23,
-    "position": 15.9
+    "impressions": 32,
+    "ctr_pct": 3.12,
+    "position": 16
    },
    {
     "page": "/articles/interior-design-for-property-developers",
     "clicks": 1,
-    "impressions": 935,
-    "ctr_pct": 0.11,
-    "position": 7.7
+    "impressions": 984,
+    "ctr_pct": 0.1,
+    "position": 7.6
    },
    {
     "page": "/articles/interior-finishes-upgrade",
     "clicks": 1,
-    "impressions": 135,
-    "ctr_pct": 0.74,
-    "position": 18.1
+    "impressions": 155,
+    "ctr_pct": 0.65,
+    "position": 17.7
    },
    {
     "page": "/articles/pre-construction-visualisation-construction-readiness",
     "clicks": 1,
-    "impressions": 26,
-    "ctr_pct": 3.85,
-    "position": 11.7
+    "impressions": 29,
+    "ctr_pct": 3.45,
+    "position": 11.1
    },
    {
     "page": "/interiors",
     "clicks": 1,
-    "impressions": 51,
-    "ctr_pct": 1.96,
-    "position": 8.3
+    "impressions": 54,
+    "ctr_pct": 1.85,
+    "position": 8.1
    },
    {
     "page": "/modules",
     "clicks": 1,
-    "impressions": 68,
-    "ctr_pct": 1.47,
-    "position": 5.8
+    "impressions": 69,
+    "ctr_pct": 1.45,
+    "position": 5.7
    },
    {
     "page": "/prestige",
@@ -393,9 +393,9 @@
    {
     "page": "/articles",
     "clicks": 0,
-    "impressions": 39,
+    "impressions": 40,
     "ctr_pct": 0,
-    "position": 20.2
+    "position": 19.9
    },
    {
     "page": "/articles/3d-floor-plan-melbourne-home-design-clarity",
@@ -405,8 +405,8 @@
     "position": 7
    }
   ],
-  "page_one_queries": 168,
-  "top3_queries": 46,
+  "page_one_queries": 176,
+  "top3_queries": 48,
   "daily": [
    {
     "d": "2026-11-05",
@@ -542,6 +542,11 @@
     "d": "2026-12-01",
     "clicks": 2,
     "impressions": 340
+   },
+   {
+    "d": "2026-12-02",
+    "clicks": 1,
+    "impressions": 355
    }
   ]
  },
@@ -573,9 +578,9 @@
    },
    "3d architectural visualisation adelaide": {
     "clicks": 0,
-    "impressions": 9,
+    "impressions": 10,
     "ctr_pct": 0,
-    "position": 42.2
+    "position": 38.9
    },
    "3d rendering melbourne": {
     "clicks": 0,
@@ -627,9 +632,9 @@
    },
    "architectural rendering adelaide": {
     "clicks": 0,
-    "impressions": 22,
+    "impressions": 27,
     "ctr_pct": 0,
-    "position": 21.3
+    "position": 21.9
    },
    "adelaide property developers": {
     "clicks": 0,
@@ -672,9 +677,9 @@
    "custom living space melbourne": null,
    "interior finishing": {
     "clicks": 0,
-    "impressions": 43,
+    "impressions": 54,
     "ctr_pct": 0,
-    "position": 20.6
+    "position": 19.3
    }
   }
  },
@@ -987,14 +992,14 @@
   ]
  },
  "ahrefs": {
-  "read_at": "2026-12-04 (Ahrefs web)",
+  "read_at": "2026-12-03 (Ahrefs web)",
   "domain_rating": 0,
   "ahrefs_rank": 114805806,
-  "backlinks": 886,
-  "referring_domains": 854,
+  "backlinks": 887,
+  "referring_domains": 855,
   "organic_keywords": 1,
   "organic_traffic": 1,
-  "ai_citations": 36,
+  "ai_citations": 34,
   "cited_pages": 12,
   "source": "Ahrefs web (Chrome on Mac)"
  },
@@ -1053,9 +1058,9 @@
   "source": "dxl-seo-audit",
   "health": 97,
   "pages_crawled": 141,
-  "ttfb_mean_ms": 289.5,
+  "ttfb_mean_ms": 218.5,
   "response_times": {
-   "site_mean_ms": 289.5
+   "site_mean_ms": 218.5
   },
   "orphan_articles": 0,
   "thin_pages": 10
@@ -1919,38 +1924,25 @@
   }
  },
  "commentary": {
-  "vi": "Hiển thị tăng từ 7.046 lên 7.153 và vị trí trung bình cải thiện từ 13,1 lên 12,7; số truy vấn ở trang 1 tăng từ 159 lên 168. Click giảm nhẹ từ 50 xuống 48, CTR vẫn 0,7%. Phiên từ AI tăng từ 4 lên 6, Ahrefs ghi nhận 36 lượt AI nhắc tới site.",
-  "en": "Impressions rose from 7,046 to 7,153 and average position improved from 13.1 to 12.7; page-one queries grew from 159 to 168. Clicks dipped from 50 to 48 with CTR flat at 0.7%. AI sessions rose from 4 to 6 and Ahrefs counts 36 AI citations.",
-  "by": "Claude (Mac)",
-  "rating": "ok",
-  "verdict_vi": "Thứ hạng đang tiến lên nhưng chưa chuyển thành click vì CTR chỉ 0,7%.",
-  "verdict_en": "Rankings are climbing but not yet turning into clicks with CTR at 0.7%.",
-  "actions_vi": [
-   "Viết lại title/meta cho 168 truy vấn trang 1 có CTR thấp để tăng click",
-   "Đẩy các truy vấn gần top 10 lên bằng internal link từ bài nhiều traffic",
-   "Tiếp tục làm nội dung trích dẫn được cho AI vì phiên AI đang tăng"
-  ],
-  "actions_en": [
-   "Rewrite titles/meta for the 168 page-one queries with low CTR",
-   "Push near-top-10 queries with internal links from high-traffic articles",
-   "Keep building citable content for AI as AI sessions grow"
-  ]
+  "vi": "clicks 50 → 49; impressions 7046 → 7508; ctr_pct 0.7 → 0.7; avg_position 13.1 → 12.5; queries_with_impressions 430 → 440; brand_clicks 17 → 16; page_one_queries 159 → 176; ga4_sessions 604 → 593.",
+  "en": "clicks 50 → 49; impressions 7046 → 7508; ctr_pct 0.7 → 0.7; avg_position 13.1 → 12.5; queries_with_impressions 430 → 440; brand_clicks 17 → 16; page_one_queries 159 → 176; ga4_sessions 604 → 593.",
+  "by": "template"
  },
  "notes": {
-  "vi": "Hiển thị tăng từ 7.046 lên 7.153 và vị trí trung bình cải thiện từ 13,1 lên 12,7; số truy vấn ở trang 1 tăng từ 159 lên 168. Click giảm nhẹ từ 50 xuống 48, CTR vẫn 0,7%. Phiên từ AI tăng từ 4 lên 6, Ahrefs ghi nhận 36 lượt AI nhắc tới site.",
-  "en": "Impressions rose from 7,046 to 7,153 and average position improved from 13.1 to 12.7; page-one queries grew from 159 to 168. Clicks dipped from 50 to 48 with CTR flat at 0.7%. AI sessions rose from 4 to 6 and Ahrefs counts 36 AI citations."
+  "vi": "clicks 50 → 49; impressions 7046 → 7508; ctr_pct 0.7 → 0.7; avg_position 13.1 → 12.5; queries_with_impressions 430 → 440; brand_clicks 17 → 16; page_one_queries 159 → 176; ga4_sessions 604 → 593.",
+  "en": "clicks 50 → 49; impressions 7046 → 7508; ctr_pct 0.7 → 0.7; avg_position 13.1 → 12.5; queries_with_impressions 430 → 440; brand_clicks 17 → 16; page_one_queries 159 → 176; ga4_sessions 604 → 593."
  },
  "commentary_input": {
   "report": "SEO (GSC + GA4)",
   "summary": {
    "today": {
-    "clicks": 48,
-    "impressions": 7153,
+    "clicks": 49,
+    "impressions": 7508,
     "ctr_pct": 0.7,
-    "avg_position": 12.7,
-    "queries_with_impressions": 429,
+    "avg_position": 12.5,
+    "queries_with_impressions": 440,
     "brand_clicks": 16,
-    "page_one_queries": 168,
+    "page_one_queries": 176,
     "ga4_sessions": 593,
     "ga4_users": 499,
     "ga4_engagement_rate_pct": 20.4,
@@ -1999,15 +1991,7 @@
       "home cinema cost",
       1
      ]
-    ],
-    "ahrefs": {
-     "domain_rating": 0,
-     "referring_domains": 854,
-     "backlinks": 886,
-     "organic_keywords": 1,
-     "organic_traffic": 1,
-     "ai_citations": 36
-    }
+    ]
    },
    "previous": {
     "clicks": 50,
