@@ -987,14 +987,14 @@
   ]
  },
  "ahrefs": {
-  "read_at": "2026-12-03 (Ahrefs web)",
+  "read_at": "2026-12-04 (Ahrefs web)",
   "domain_rating": 0,
   "ahrefs_rank": 114805806,
-  "backlinks": 887,
-  "referring_domains": 855,
+  "backlinks": 886,
+  "referring_domains": 854,
   "organic_keywords": 1,
   "organic_traffic": 1,
-  "ai_citations": 34,
+  "ai_citations": 36,
   "cited_pages": 12,
   "source": "Ahrefs web (Chrome on Mac)"
  },
@@ -1919,13 +1919,26 @@
   }
  },
  "commentary": {
-  "vi": "clicks 50 → 48; impressions 7046 → 7153; ctr_pct 0.7 → 0.7; avg_position 13.1 → 12.7; queries_with_impressions 430 → 429; brand_clicks 17 → 16; page_one_queries 159 → 168; ga4_sessions 604 → 593.",
-  "en": "clicks 50 → 48; impressions 7046 → 7153; ctr_pct 0.7 → 0.7; avg_position 13.1 → 12.7; queries_with_impressions 430 → 429; brand_clicks 17 → 16; page_one_queries 159 → 168; ga4_sessions 604 → 593.",
-  "by": "template"
+  "vi": "Hiển thị tăng từ 7.046 lên 7.153 và vị trí trung bình cải thiện từ 13,1 lên 12,7; số truy vấn ở trang 1 tăng từ 159 lên 168. Click giảm nhẹ từ 50 xuống 48, CTR vẫn 0,7%. Phiên từ AI tăng từ 4 lên 6, Ahrefs ghi nhận 36 lượt AI nhắc tới site.",
+  "en": "Impressions rose from 7,046 to 7,153 and average position improved from 13.1 to 12.7; page-one queries grew from 159 to 168. Clicks dipped from 50 to 48 with CTR flat at 0.7%. AI sessions rose from 4 to 6 and Ahrefs counts 36 AI citations.",
+  "by": "Claude (Mac)",
+  "rating": "ok",
+  "verdict_vi": "Thứ hạng đang tiến lên nhưng chưa chuyển thành click vì CTR chỉ 0,7%.",
+  "verdict_en": "Rankings are climbing but not yet turning into clicks with CTR at 0.7%.",
+  "actions_vi": [
+   "Viết lại title/meta cho 168 truy vấn trang 1 có CTR thấp để tăng click",
+   "Đẩy các truy vấn gần top 10 lên bằng internal link từ bài nhiều traffic",
+   "Tiếp tục làm nội dung trích dẫn được cho AI vì phiên AI đang tăng"
+  ],
+  "actions_en": [
+   "Rewrite titles/meta for the 168 page-one queries with low CTR",
+   "Push near-top-10 queries with internal links from high-traffic articles",
+   "Keep building citable content for AI as AI sessions grow"
+  ]
  },
  "notes": {
-  "vi": "clicks 50 → 48; impressions 7046 → 7153; ctr_pct 0.7 → 0.7; avg_position 13.1 → 12.7; queries_with_impressions 430 → 429; brand_clicks 17 → 16; page_one_queries 159 → 168; ga4_sessions 604 → 593.",
-  "en": "clicks 50 → 48; impressions 7046 → 7153; ctr_pct 0.7 → 0.7; avg_position 13.1 → 12.7; queries_with_impressions 430 → 429; brand_clicks 17 → 16; page_one_queries 159 → 168; ga4_sessions 604 → 593."
+  "vi": "Hiển thị tăng từ 7.046 lên 7.153 và vị trí trung bình cải thiện từ 13,1 lên 12,7; số truy vấn ở trang 1 tăng từ 159 lên 168. Click giảm nhẹ từ 50 xuống 48, CTR vẫn 0,7%. Phiên từ AI tăng từ 4 lên 6, Ahrefs ghi nhận 36 lượt AI nhắc tới site.",
+  "en": "Impressions rose from 7,046 to 7,153 and average position improved from 13.1 to 12.7; page-one queries grew from 159 to 168. Clicks dipped from 50 to 48 with CTR flat at 0.7%. AI sessions rose from 4 to 6 and Ahrefs counts 36 AI citations."
  },
  "commentary_input": {
   "report": "SEO (GSC + GA4)",
@@ -1986,7 +1999,15 @@
       "home cinema cost",
       1
      ]
-    ]
+    ],
+    "ahrefs": {
+     "domain_rating": 0,
+     "referring_domains": 854,
+     "backlinks": 886,
+     "organic_keywords": 1,
+     "organic_traffic": 1,
+     "ai_citations": 36
+    }
    },
    "previous": {
     "clicks": 50,
