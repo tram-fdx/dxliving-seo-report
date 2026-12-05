@@ -1,6 +1,6 @@
 {
  "description": "Lịch sử snapshot dữ liệu SEO theo ngày / Daily SEO data snapshot history. Mỗi ngày một file data/YYYY-MM-DD.json + bản HTML đóng băng archive/YYYY-MM-DD.html.",
- "latest": "2026-12-04",
+ "latest": "2026-12-05",
  "site": "dxliving.com",
  "snapshots": [
   {
@@ -667,6 +667,13 @@
    "report": "archive/2026-12-04.html",
    "label_vi": "GSC 49 click, 7,508 hiển thị · GA4 593 session",
    "label_en": "GSC 49 clicks, 7,508 impressions · GA4 593 sessions"
+  },
+  {
+   "date": "2026-12-05",
+   "data": "data/2026-12-05.json",
+   "report": "archive/2026-12-05.html",
+   "label_vi": "GSC 48 click, 7,314 hiển thị · GA4 607 session",
+   "label_en": "GSC 48 clicks, 7,314 impressions · GA4 607 sessions"
   }
  ]
 }
