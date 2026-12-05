@@ -987,14 +987,14 @@
   ]
  },
  "ahrefs": {
-  "read_at": "2026-12-03 (Ahrefs web)",
+  "read_at": "2026-12-05 (Ahrefs web)",
   "domain_rating": 0,
   "ahrefs_rank": 114805806,
-  "backlinks": 887,
-  "referring_domains": 855,
+  "backlinks": 886,
+  "referring_domains": 854,
   "organic_keywords": 1,
   "organic_traffic": 1,
-  "ai_citations": 34,
+  "ai_citations": 38,
   "cited_pages": 12,
   "source": "Ahrefs web (Chrome on Mac)"
  },
@@ -1917,13 +1917,26 @@
   }
  },
  "commentary": {
-  "vi": "clicks 49 → 48; impressions 7508 → 7314; ctr_pct 0.7 → 0.7; avg_position 12.5 → 12.3; queries_with_impressions 440 → 432; brand_clicks 16 → 16; page_one_queries 176 → 173; ga4_sessions 593 → 607.",
-  "en": "clicks 49 → 48; impressions 7508 → 7314; ctr_pct 0.7 → 0.7; avg_position 12.5 → 12.3; queries_with_impressions 440 → 432; brand_clicks 16 → 16; page_one_queries 176 → 173; ga4_sessions 593 → 607.",
-  "by": "template"
+  "vi": "Trong 28 ngày, Google cho 48 lượt nhấp (trước 49) và 7.314 lượt hiển thị (trước 7.508), vị trí trung bình cải thiện từ 12,5 lên 12,3. GA4 tăng lên 607 phiên (trước 593), tỷ lệ tương tác từ 20,4% lên 23,39%. Lượt nhấp vẫn chủ yếu từ tên thương hiệu (16/48), Ahrefs chỉ ghi nhận 1 từ khoá organic nhưng 38 trích dẫn AI. Nên tối ưu tiêu đề cho các trang trong 173 truy vấn trang 1 để nâng CTR 0,7%.",
+  "en": "Over 28 days Google gave 48 clicks (from 49) and 7,314 impressions (from 7,508), with average position improving from 12.5 to 12.3. GA4 rose to 607 sessions (from 593) and engagement rate from 20.4% to 23.39%. Clicks remain mostly branded (16 of 48); Ahrefs counts just 1 organic keyword but 38 AI citations. Rework titles for pages behind the 173 page-one queries to lift the 0.7% CTR.",
+  "by": "Claude (Mac)",
+  "rating": "ok",
+  "verdict_vi": "Tìm kiếm đi ngang, phiên và tương tác trên site nhích lên nhẹ.",
+  "verdict_en": "Search is flat while on-site sessions and engagement edged up.",
+  "actions_vi": [
+   "Viết lại title/meta cho các trang có truy vấn trang 1 nhưng CTR thấp (CTR chung 0,7%).",
+   "Tăng truy cập organic phi thương hiệu: 32/48 lượt nhấp, cần thêm bài cho từ khoá dịch vụ.",
+   "Xây backlink chất lượng để DR thoát mức 0."
+  ],
+  "actions_en": [
+   "Rewrite titles/meta for pages with page-one queries but low CTR (0.7% overall).",
+   "Grow non-brand organic traffic with more service-keyword articles.",
+   "Build quality backlinks to move DR off 0."
+  ]
  },
  "notes": {
-  "vi": "clicks 49 → 48; impressions 7508 → 7314; ctr_pct 0.7 → 0.7; avg_position 12.5 → 12.3; queries_with_impressions 440 → 432; brand_clicks 16 → 16; page_one_queries 176 → 173; ga4_sessions 593 → 607.",
-  "en": "clicks 49 → 48; impressions 7508 → 7314; ctr_pct 0.7 → 0.7; avg_position 12.5 → 12.3; queries_with_impressions 440 → 432; brand_clicks 16 → 16; page_one_queries 176 → 173; ga4_sessions 593 → 607."
+  "vi": "Trong 28 ngày, Google cho 48 lượt nhấp (trước 49) và 7.314 lượt hiển thị (trước 7.508), vị trí trung bình cải thiện từ 12,5 lên 12,3. GA4 tăng lên 607 phiên (trước 593), tỷ lệ tương tác từ 20,4% lên 23,39%. Lượt nhấp vẫn chủ yếu từ tên thương hiệu (16/48), Ahrefs chỉ ghi nhận 1 từ khoá organic nhưng 38 trích dẫn AI. Nên tối ưu tiêu đề cho các trang trong 173 truy vấn trang 1 để nâng CTR 0,7%.",
+  "en": "Over 28 days Google gave 48 clicks (from 49) and 7,314 impressions (from 7,508), with average position improving from 12.5 to 12.3. GA4 rose to 607 sessions (from 593) and engagement rate from 20.4% to 23.39%. Clicks remain mostly branded (16 of 48); Ahrefs counts just 1 organic keyword but 38 AI citations. Rework titles for pages behind the 173 page-one queries to lift the 0.7% CTR."
  },
  "commentary_input": {
   "report": "SEO (GSC + GA4)",
@@ -1984,7 +1997,15 @@
       "home cinema cost",
       1
      ]
-    ]
+    ],
+    "ahrefs": {
+     "domain_rating": 0,
+     "referring_domains": 854,
+     "backlinks": 886,
+     "organic_keywords": 1,
+     "organic_traffic": 1,
+     "ai_citations": 38
+    }
    },
    "previous": {
     "clicks": 49,
