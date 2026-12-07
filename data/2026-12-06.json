@@ -992,14 +992,14 @@
   ]
  },
  "ahrefs": {
-  "read_at": "2026-12-05 (Ahrefs web)",
+  "read_at": "2026-12-07 (Ahrefs web)",
   "domain_rating": 0,
   "ahrefs_rank": 114805806,
   "backlinks": 886,
   "referring_domains": 854,
   "organic_keywords": 1,
   "organic_traffic": 1,
-  "ai_citations": 38,
+  "ai_citations": 39,
   "cited_pages": 12,
   "source": "Ahrefs web (Chrome on Mac)"
  },
@@ -1917,13 +1917,26 @@
   }
  },
  "commentary": {
-  "vi": "clicks 48 → 49; impressions 7314 → 7704; ctr_pct 0.7 → 0.6; avg_position 12.3 → 11.9; queries_with_impressions 432 → 434; brand_clicks 16 → 16; page_one_queries 173 → 177; ga4_sessions 607 → 613.",
-  "en": "clicks 48 → 49; impressions 7314 → 7704; ctr_pct 0.7 → 0.6; avg_position 12.3 → 11.9; queries_with_impressions 432 → 434; brand_clicks 16 → 16; page_one_queries 173 → 177; ga4_sessions 607 → 613.",
-  "by": "template"
+  "vi": "Lượt hiển thị Google tăng từ 7.314 lên 7.704 và vị trí trung bình cải thiện từ 12,3 xuống 11,9; số truy vấn trang 1 lên 177 (từ 173). Click gần như đứng yên (49, lần trước 48), CTR giảm còn 0,6%. Nhiều click vẫn là tìm tên thương hiệu (16), và Ahrefs chỉ ghi 1 từ khoá organic.",
+  "en": "Google impressions rose from 7,314 to 7,704 and average position improved from 12.3 to 11.9; page-one queries reached 177 (from 173). Clicks barely moved (49 vs 48) and CTR slipped to 0.6%. Many clicks are still brand searches (16), and Ahrefs records only 1 organic keyword.",
+  "by": "Claude (Mac)",
+  "rating": "ok",
+  "verdict_vi": "SEO nhích lên về hiển thị và thứ hạng nhưng chưa chuyển thành click.",
+  "verdict_en": "SEO is edging up on visibility and rank but not yet turning into clicks.",
+  "actions_vi": [
+   "Viết lại title/meta cho các trang có nhiều hiển thị để kéo CTR lên trên 0,6%.",
+   "Đẩy các truy vấn gần trang 1 (vị trí 11–20) bằng link nội bộ từ bài mạnh.",
+   "Thêm CTA rõ trên trang để tăng key event (đang chỉ 1 từ 613 phiên)."
+  ],
+  "actions_en": [
+   "Rewrite titles/metas on high-impression pages to lift CTR above 0.6%.",
+   "Push near-page-one queries (positions 11–20) with internal links from strong articles.",
+   "Add clear CTAs to lift key events (just 1 from 613 sessions)."
+  ]
  },
  "notes": {
-  "vi": "clicks 48 → 49; impressions 7314 → 7704; ctr_pct 0.7 → 0.6; avg_position 12.3 → 11.9; queries_with_impressions 432 → 434; brand_clicks 16 → 16; page_one_queries 173 → 177; ga4_sessions 607 → 613.",
-  "en": "clicks 48 → 49; impressions 7314 → 7704; ctr_pct 0.7 → 0.6; avg_position 12.3 → 11.9; queries_with_impressions 432 → 434; brand_clicks 16 → 16; page_one_queries 173 → 177; ga4_sessions 607 → 613."
+  "vi": "Lượt hiển thị Google tăng từ 7.314 lên 7.704 và vị trí trung bình cải thiện từ 12,3 xuống 11,9; số truy vấn trang 1 lên 177 (từ 173). Click gần như đứng yên (49, lần trước 48), CTR giảm còn 0,6%. Nhiều click vẫn là tìm tên thương hiệu (16), và Ahrefs chỉ ghi 1 từ khoá organic.",
+  "en": "Google impressions rose from 7,314 to 7,704 and average position improved from 12.3 to 11.9; page-one queries reached 177 (from 173). Clicks barely moved (49 vs 48) and CTR slipped to 0.6%. Many clicks are still brand searches (16), and Ahrefs records only 1 organic keyword."
  },
  "commentary_input": {
   "report": "SEO (GSC + GA4)",
@@ -1984,7 +1997,15 @@
       "home cinema cost",
       1
      ]
-    ]
+    ],
+    "ahrefs": {
+     "domain_rating": 0,
+     "referring_domains": 854,
+     "backlinks": 886,
+     "organic_keywords": 1,
+     "organic_traffic": 1,
+     "ai_citations": 39
+    }
    },
    "previous": {
     "clicks": 48,
