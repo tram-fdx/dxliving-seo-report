@@ -1,7 +1,24 @@
 {
  "kind": "weekly",
- "latest": "2026-11-21",
+ "latest": "2026-12-04",
  "weeks": [
+  {
+   "id": "2026-12-04",
+   "vi": "28/11–04/12/2026",
+   "en": "28 Nov – 4 Dec 2026",
+   "start": "2026-11-28",
+   "end": "2026-12-04",
+   "compare_start": "2026-11-21",
+   "compare_end": "2026-11-27",
+   "scanned_on": "2026-12-07",
+   "sources": [
+    "Google Search Console (browser)",
+    "Google Analytics 4 (browser)",
+    "Ahrefs snapshot data/2026-12-04.json (dxliving-seo-report)"
+   ],
+   "notes_vi": "Chạy theo lịch 07/12. GSC clicks 14 xuống 11, impressions 2.295 lên 2.500; vị trí TB 11,9 lên 10,7 chủ yếu do cơ cấu mẫu. home-cinema-cost-australia 402 lên 844 impressions do gộp với bản -upgrade (452 xuống 27); cộng lại đi ngang 854 → 871. 'home theater renovation cost' 546 impressions ở vị trí 1,4, 0 click. 28 ngày: 49 click, 7.704 impressions. GA4 sessions 150 xuống 144 (Direct 94 lên 112, Organic Social 32 xuống 12), Organic Search 20 xuống 18, AI 1 lên 2, key events 0. Trích dẫn AI 31 lên 34 trên 12 trang (snapshot 04/12 vs 27/11), backlinks 887, referring domains 855.",
+   "notes_en": "Scheduled run on 7 Dec. GSC clicks 14 to 11, impressions 2,295 to 2,500; average position 11.9 to 10.7, mostly sample mix. home-cinema-cost-australia 402 to 844 impressions from consolidation with its -upgrade copy (452 to 27); combined flat at 854 to 871. 'home theater renovation cost' 546 impressions at position 1.4, 0 clicks. 28 days: 49 clicks, 7,704 impressions. GA4 sessions 150 to 144 (Direct 94 to 112, Organic Social 32 to 12), Organic Search 20 to 18, AI 1 to 2, key events 0. AI citations 31 to 34 across 12 pages (4 Dec snapshot vs 27 Nov), backlinks 887, referring domains 855."
+  },
   {
    "id": "2026-11-21",
    "vi": "15–21/11/2026",
