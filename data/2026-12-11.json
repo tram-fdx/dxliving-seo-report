@@ -1,0 +1,1806 @@
+{
+ "date": "2026-12-11",
+ "site": "dxliving.com",
+ "provenance": "Read directly from Chrome on Mac (GSC UI + GA4 UI + Ahrefs web UI) on 2026-12-11. No OpenSEO, no Supermetrics, no APIs, no estimated values. GSC CTR/position are as the UI displays them (1 decimal); GA4 daily series not read from the UI (empty, not estimated). technical_health is the latest Website Audit (measured_at shown), ai_visibility block carried from 2026-12-07 with score null.",
+ "windows": {
+  "gsc": "2026-11-11 → 2026-12-08",
+  "ga4": "2026-11-13 → 2026-12-10",
+  "ahrefs": "as of 2026-12-10"
+ },
+ "gsc_28d": {
+  "clicks": 58,
+  "impressions": 8290,
+  "ctr_pct": 0.7,
+  "avg_position": 11.0,
+  "queries_with_impressions": 427,
+  "brand_clicks": 22,
+  "brand_clicks_share_pct": 37.9,
+  "clicked_queries": [
+   {
+    "q": "dxliving",
+    "clicks": 12,
+    "impressions": 32,
+    "ctr_pct": 37.5,
+    "position": 3.7
+   },
+   {
+    "q": "dx living",
+    "clicks": 10,
+    "impressions": 40,
+    "ctr_pct": 25,
+    "position": 2.3
+   },
+   {
+    "q": "31 mcilwain drive mermaid waters",
+    "clicks": 3,
+    "impressions": 85,
+    "ctr_pct": 3.5,
+    "position": 9.5
+   },
+   {
+    "q": "dx company",
+    "clicks": 1,
+    "impressions": 1,
+    "ctr_pct": 100,
+    "position": 3.0
+   }
+  ],
+  "top_queries": [
+   {
+    "q": "home theater renovation cost",
+    "clicks": 0,
+    "impressions": 1525,
+    "ctr_pct": 0,
+    "position": 2.3
+   },
+   {
+    "q": "media room renovation cost",
+    "clicks": 0,
+    "impressions": 897,
+    "ctr_pct": 0,
+    "position": 3.8
+   },
+   {
+    "q": "how to interior design for developers",
+    "clicks": 0,
+    "impressions": 337,
+    "ctr_pct": 0,
+    "position": 4.7
+   },
+   {
+    "q": "interior design for property developers",
+    "clicks": 0,
+    "impressions": 157,
+    "ctr_pct": 0,
+    "position": 8.9
+   },
+   {
+    "q": "interior design tips for developers",
+    "clicks": 0,
+    "impressions": 155,
+    "ctr_pct": 0,
+    "position": 3.9
+   },
+   {
+    "q": "interior design for developers",
+    "clicks": 0,
+    "impressions": 113,
+    "ctr_pct": 0,
+    "position": 11.0
+   },
+   {
+    "q": "interior finishing",
+    "clicks": 0,
+    "impressions": 87,
+    "ctr_pct": 0,
+    "position": 18.5
+   },
+   {
+    "q": "31 mcilwain drive mermaid waters",
+    "clicks": 3,
+    "impressions": 85,
+    "ctr_pct": 3.5,
+    "position": 9.5
+   },
+   {
+    "q": "living room ideas australia",
+    "clicks": 0,
+    "impressions": 80,
+    "ctr_pct": 0,
+    "position": 15.6
+   },
+   {
+    "q": "living room design ideas 2026",
+    "clicks": 0,
+    "impressions": 75,
+    "ctr_pct": 0,
+    "position": 8.8
+   },
+   {
+    "q": "interior design for property development",
+    "clicks": 0,
+    "impressions": 72,
+    "ctr_pct": 0,
+    "position": 9.5
+   },
+   {
+    "q": "property development interior design",
+    "clicks": 0,
+    "impressions": 60,
+    "ctr_pct": 0,
+    "position": 8.1
+   },
+   {
+    "q": "modern living room",
+    "clicks": 0,
+    "impressions": 58,
+    "ctr_pct": 0,
+    "position": 21
+   },
+   {
+    "q": "3d rendering adelaide",
+    "clicks": 0,
+    "impressions": 58,
+    "ctr_pct": 0,
+    "position": 22.2
+   },
+   {
+    "q": "living room designs australia",
+    "clicks": 0,
+    "impressions": 57,
+    "ctr_pct": 0,
+    "position": 3.7
+   },
+   {
+    "q": "interior design equipment for developers",
+    "clicks": 0,
+    "impressions": 55,
+    "ctr_pct": 0,
+    "position": 4.3
+   },
+   {
+    "q": "architectural rendering adelaide",
+    "clicks": 0,
+    "impressions": 45,
+    "ctr_pct": 0,
+    "position": 27.3
+   },
+   {
+    "q": "design coordination",
+    "clicks": 0,
+    "impressions": 45,
+    "ctr_pct": 0,
+    "position": 34.7
+   },
+   {
+    "q": "modern living room ideas australia",
+    "clicks": 0,
+    "impressions": 42,
+    "ctr_pct": 0,
+    "position": 2.1
+   },
+   {
+    "q": "3d house visualisation adelaide",
+    "clicks": 0,
+    "impressions": 42,
+    "ctr_pct": 0,
+    "position": 22.1
+   },
+   {
+    "q": "dx living",
+    "clicks": 10,
+    "impressions": 40,
+    "ctr_pct": 25,
+    "position": 2.3
+   },
+   {
+    "q": "lounge room ideas australia",
+    "clicks": 0,
+    "impressions": 37,
+    "ctr_pct": 0,
+    "position": 9.5
+   },
+   {
+    "q": "3d coordination",
+    "clicks": 0,
+    "impressions": 37,
+    "ctr_pct": 0,
+    "position": 12.3
+   },
+   {
+    "q": "rendering apartment community",
+    "clicks": 0,
+    "impressions": 36,
+    "ctr_pct": 0,
+    "position": 27.7
+   },
+   {
+    "q": "living room trends australia 2026",
+    "clicks": 0,
+    "impressions": 34,
+    "ctr_pct": 0,
+    "position": 13.9
+   }
+  ],
+  "top_pages": [
+   {
+    "page": "/",
+    "clicks": 27,
+    "impressions": 156,
+    "ctr_pct": 17.3,
+    "position": 5.0
+   },
+   {
+    "page": "/articles/home-cinema-cost-australia",
+    "clicks": 5,
+    "impressions": 2332,
+    "ctr_pct": 0.2,
+    "position": 3.7
+   },
+   {
+    "page": "/about",
+    "clicks": 5,
+    "impressions": 101,
+    "ctr_pct": 5.0,
+    "position": 5.5
+   },
+   {
+    "page": "/articles/living-room-trends-australia",
+    "clicks": 3,
+    "impressions": 739,
+    "ctr_pct": 0.4,
+    "position": 10.5
+   },
+   {
+    "page": "/projects/31-mcilwain-drive",
+    "clicks": 3,
+    "impressions": 206,
+    "ctr_pct": 1.5,
+    "position": 9.1
+   },
+   {
+    "page": "/suppliers",
+    "clicks": 3,
+    "impressions": 41,
+    "ctr_pct": 7.3,
+    "position": 46.6
+   },
+   {
+    "page": "/articles/modern-house-design-2026-10-trends-shaping-homes",
+    "clicks": 3,
+    "impressions": 30,
+    "ctr_pct": 10.0,
+    "position": 7.0
+   },
+   {
+    "page": "/articles/interior-finishes-upgrade",
+    "clicks": 2,
+    "impressions": 235,
+    "ctr_pct": 0.9,
+    "position": 17.2
+   },
+   {
+    "page": "/model",
+    "clicks": 2,
+    "impressions": 120,
+    "ctr_pct": 1.7,
+    "position": 10.1
+   },
+   {
+    "page": "/studio",
+    "clicks": 2,
+    "impressions": 112,
+    "ctr_pct": 1.8,
+    "position": 18.8
+   },
+   {
+    "page": "/articles/pre-construction-visualisation-construction-readiness",
+    "clicks": 2,
+    "impressions": 33,
+    "ctr_pct": 6.1,
+    "position": 10.8
+   },
+   {
+    "page": "/contact",
+    "clicks": 2,
+    "impressions": 27,
+    "ctr_pct": 7.4,
+    "position": 13.3
+   },
+   {
+    "page": "/faq",
+    "clicks": 2,
+    "impressions": 18,
+    "ctr_pct": 11.1,
+    "position": 14.4
+   },
+   {
+    "page": "/apply",
+    "clicks": 2,
+    "impressions": 5,
+    "ctr_pct": 40.0,
+    "position": 7.4
+   },
+   {
+    "page": "/articles/3d-rendering-brisbane-upgrade",
+    "clicks": 1,
+    "impressions": 208,
+    "ctr_pct": 0.5,
+    "position": 50.1
+   },
+   {
+    "page": "/articles/3d-rendering-vs-vr-walkthrough",
+    "clicks": 1,
+    "impressions": 138,
+    "ctr_pct": 0.7,
+    "position": 13.3
+   },
+   {
+    "page": "/articles/photorealistic-vs-concept-render",
+    "clicks": 1,
+    "impressions": 112,
+    "ctr_pct": 0.9,
+    "position": 6.6
+   },
+   {
+    "page": "/modules",
+    "clicks": 1,
+    "impressions": 61,
+    "ctr_pct": 1.6,
+    "position": 7.0
+   },
+   {
+    "page": "/interiors",
+    "clicks": 1,
+    "impressions": 57,
+    "ctr_pct": 1.8,
+    "position": 7.9
+   },
+   {
+    "page": "/articles/home-lift-design",
+    "clicks": 1,
+    "impressions": 39,
+    "ctr_pct": 2.6,
+    "position": 17.5
+   },
+   {
+    "page": "/articles/3d-rendering-cost-australia",
+    "clicks": 1,
+    "impressions": 34,
+    "ctr_pct": 2.9,
+    "position": 10.9
+   },
+   {
+    "page": "/projects",
+    "clicks": 1,
+    "impressions": 25,
+    "ctr_pct": 4.0,
+    "position": 25.2
+   },
+   {
+    "page": "/prestige",
+    "clicks": 1,
+    "impressions": 22,
+    "ctr_pct": 4.5,
+    "position": 13.2
+   },
+   {
+    "page": "/articles/custom-home-selections-process-australia",
+    "clicks": 1,
+    "impressions": 11,
+    "ctr_pct": 9.1,
+    "position": 9.9
+   },
+   {
+    "page": "/articles/project-251-visualisation-overview",
+    "clicks": 1,
+    "impressions": 2,
+    "ctr_pct": 50.0,
+    "position": 6.5
+   }
+  ],
+  "page_one_queries": 178,
+  "top3_queries": 53,
+  "daily": [
+   {
+    "d": "2026-11-11",
+    "clicks": 1,
+    "impressions": 184
+   },
+   {
+    "d": "2026-11-12",
+    "clicks": 2,
+    "impressions": 196
+   },
+   {
+    "d": "2026-11-13",
+    "clicks": 1,
+    "impressions": 212
+   },
+   {
+    "d": "2026-11-14",
+    "clicks": 3,
+    "impressions": 179
+   },
+   {
+    "d": "2026-11-15",
+    "clicks": 1,
+    "impressions": 250
+   },
+   {
+    "d": "2026-11-16",
+    "clicks": 2,
+    "impressions": 226
+   },
+   {
+    "d": "2026-11-17",
+    "clicks": 3,
+    "impressions": 214
+   },
+   {
+    "d": "2026-11-18",
+    "clicks": 2,
+    "impressions": 226
+   },
+   {
+    "d": "2026-11-19",
+    "clicks": 2,
+    "impressions": 282
+   },
+   {
+    "d": "2026-11-20",
+    "clicks": 2,
+    "impressions": 224
+   },
+   {
+    "d": "2026-11-21",
+    "clicks": 0,
+    "impressions": 258
+   },
+   {
+    "d": "2026-11-22",
+    "clicks": 4,
+    "impressions": 260
+   },
+   {
+    "d": "2026-11-23",
+    "clicks": 1,
+    "impressions": 393
+   },
+   {
+    "d": "2026-11-24",
+    "clicks": 0,
+    "impressions": 340
+   },
+   {
+    "d": "2026-11-25",
+    "clicks": 2,
+    "impressions": 318
+   },
+   {
+    "d": "2026-11-26",
+    "clicks": 2,
+    "impressions": 412
+   },
+   {
+    "d": "2026-11-27",
+    "clicks": 5,
+    "impressions": 314
+   },
+   {
+    "d": "2026-11-28",
+    "clicks": 5,
+    "impressions": 316
+   },
+   {
+    "d": "2026-11-29",
+    "clicks": 0,
+    "impressions": 404
+   },
+   {
+    "d": "2026-11-30",
+    "clicks": 2,
+    "impressions": 479
+   },
+   {
+    "d": "2026-12-01",
+    "clicks": 2,
+    "impressions": 340
+   },
+   {
+    "d": "2026-12-02",
+    "clicks": 1,
+    "impressions": 355
+   },
+   {
+    "d": "2026-12-03",
+    "clicks": 1,
+    "impressions": 329
+   },
+   {
+    "d": "2026-12-04",
+    "clicks": 0,
+    "impressions": 277
+   },
+   {
+    "d": "2026-12-05",
+    "clicks": 2,
+    "impressions": 281
+   },
+   {
+    "d": "2026-12-06",
+    "clicks": 4,
+    "impressions": 312
+   },
+   {
+    "d": "2026-12-07",
+    "clicks": 5,
+    "impressions": 379
+   },
+   {
+    "d": "2026-12-08",
+    "clicks": 3,
+    "impressions": 330
+   }
+  ]
+ },
+ "gsc_rank_movement": {
+  "tracked": {
+   "3d house visualisation adelaide": {
+    "clicks": 0,
+    "impressions": 42,
+    "ctr_pct": 0,
+    "position": 22.1
+   },
+   "3d rendering company adelaide": {
+    "clicks": 0,
+    "impressions": 22,
+    "ctr_pct": 0,
+    "position": 53.0
+   },
+   "3d visualisation adelaide": {
+    "clicks": 0,
+    "impressions": 13,
+    "ctr_pct": 0,
+    "position": 63.3
+   },
+   "3d architectural rendering adelaide": {
+    "clicks": 0,
+    "impressions": 28,
+    "ctr_pct": 0,
+    "position": 29.3
+   },
+   "3d architectural visualisation adelaide": {
+    "clicks": 0,
+    "impressions": 20,
+    "ctr_pct": 0,
+    "position": 44.0
+   },
+   "3d rendering melbourne": {
+    "clicks": 0,
+    "impressions": 18,
+    "ctr_pct": 0,
+    "position": 21.4
+   },
+   "architectural rendering melbourne": {
+    "clicks": 0,
+    "impressions": 4,
+    "ctr_pct": 0,
+    "position": 18.0
+   },
+   "3d renders for property developers sydney": {
+    "clicks": 0,
+    "impressions": 5,
+    "ctr_pct": 0,
+    "position": 31.6
+   },
+   "3d architectural rendering melbourne": {
+    "clicks": 0,
+    "impressions": 4,
+    "ctr_pct": 0,
+    "position": 24.0
+   },
+   "3d rendering services melbourne": {
+    "clicks": 0,
+    "impressions": 6,
+    "ctr_pct": 0,
+    "position": 13.8
+   },
+   "dx model": {
+    "clicks": 0,
+    "impressions": 11,
+    "ctr_pct": 0,
+    "position": 3.7
+   },
+   "3d renders for developers sydney": {
+    "clicks": 0,
+    "impressions": 16,
+    "ctr_pct": 0,
+    "position": 36.6
+   },
+   "3d renders melbourne": {
+    "clicks": 0,
+    "impressions": 2,
+    "ctr_pct": 0,
+    "position": 10.5
+   },
+   "architectural rendering adelaide": {
+    "clicks": 0,
+    "impressions": 45,
+    "ctr_pct": 0,
+    "position": 27.3
+   },
+   "adelaide property developers": {
+    "clicks": 0,
+    "impressions": 17,
+    "ctr_pct": 0,
+    "position": 27.7
+   },
+   "3d renders for property developers melbourne": {
+    "clicks": 0,
+    "impressions": 3,
+    "ctr_pct": 0,
+    "position": 46.3
+   },
+   "developers adelaide": {
+    "clicks": 0,
+    "impressions": 2,
+    "ctr_pct": 0,
+    "position": 37.0
+   },
+   "knock down rebuild melbourne": null,
+   "3d renders for real estate melbourne": null,
+   "3d renders for builders melbourne": {
+    "clicks": 0,
+    "impressions": 1,
+    "ctr_pct": 0,
+    "position": 60.0
+   },
+   "3d renders for developers melbourne": {
+    "clicks": 0,
+    "impressions": 2,
+    "ctr_pct": 0,
+    "position": 69.0
+   },
+   "3d interior renders melbourne": {
+    "clicks": 0,
+    "impressions": 1,
+    "ctr_pct": 0,
+    "position": 82.0
+   },
+   "custom living space melbourne": null,
+   "interior finishing": {
+    "clicks": 0,
+    "impressions": 87,
+    "ctr_pct": 0,
+    "position": 18.5
+   }
+  }
+ },
+ "ga4_28d": {
+  "sessions": 609,
+  "engaged_sessions": 140,
+  "engagement_rate_pct": 22.99,
+  "key_events": 1,
+  "session_key_event_rate_pct": 0.16,
+  "users": 503,
+  "new_users": 484,
+  "returning_users": 20,
+  "avg_engagement_time": "0m 07s",
+  "events_per_session": 3.63,
+  "total_events": 2213,
+  "channel_breakdown": [
+   {
+    "name": "Direct",
+    "sessions": 400,
+    "engaged_sessions": 68,
+    "engagement_rate_pct": 17.0,
+    "key_events": 1
+   },
+   {
+    "name": "Organic Social",
+    "sessions": 110,
+    "engaged_sessions": 20,
+    "engagement_rate_pct": 18.2,
+    "key_events": 0
+   },
+   {
+    "name": "Organic Search",
+    "sessions": 79,
+    "engaged_sessions": 47,
+    "engagement_rate_pct": 59.5,
+    "key_events": 0
+   },
+   {
+    "name": "Unassigned",
+    "sessions": 9,
+    "engaged_sessions": 0,
+    "engagement_rate_pct": 0.0,
+    "key_events": 0
+   },
+   {
+    "name": "Referral",
+    "sessions": 8,
+    "engaged_sessions": 4,
+    "engagement_rate_pct": 50.0,
+    "key_events": 0
+   },
+   {
+    "name": "AI Assistant",
+    "sessions": 5,
+    "engaged_sessions": 1,
+    "engagement_rate_pct": 20.0,
+    "key_events": 0
+   }
+  ],
+  "source_medium_top": [
+   {
+    "name": "(direct) / (none)",
+    "sessions": 400,
+    "engaged_sessions": 68,
+    "engagement_rate_pct": 17.0,
+    "key_events": 1
+   },
+   {
+    "name": "google / organic",
+    "sessions": 69,
+    "engaged_sessions": 43,
+    "engagement_rate_pct": 62.3,
+    "key_events": 0
+   },
+   {
+    "name": "linkedin / social",
+    "sessions": 56,
+    "engaged_sessions": 0,
+    "engagement_rate_pct": 0.0,
+    "key_events": 0
+   },
+   {
+    "name": "facebook.com / referral",
+    "sessions": 18,
+    "engaged_sessions": 14,
+    "engagement_rate_pct": 77.8,
+    "key_events": 0
+   },
+   {
+    "name": "facebook / social",
+    "sessions": 17,
+    "engaged_sessions": 3,
+    "engagement_rate_pct": 17.6,
+    "key_events": 0
+   },
+   {
+    "name": "m.facebook.com / referral",
+    "sessions": 13,
+    "engaged_sessions": 0,
+    "engagement_rate_pct": 0.0,
+    "key_events": 0
+   },
+   {
+    "name": "(not set) / (not set)",
+    "sessions": 9,
+    "engaged_sessions": 0,
+    "engagement_rate_pct": 0.0,
+    "key_events": 0
+   },
+   {
+    "name": "bing / organic",
+    "sessions": 7,
+    "engaged_sessions": 3,
+    "engagement_rate_pct": 42.9,
+    "key_events": 0
+   },
+   {
+    "name": "creative-hub-eight-gray.vercel.app / referral",
+    "sessions": 7,
+    "engaged_sessions": 4,
+    "engagement_rate_pct": 57.1,
+    "key_events": 0
+   },
+   {
+    "name": "youtube / social",
+    "sessions": 5,
+    "engaged_sessions": 2,
+    "engagement_rate_pct": 40.0,
+    "key_events": 0
+   },
+   {
+    "name": "chatgpt.com / ai-assistant",
+    "sessions": 4,
+    "engaged_sessions": 1,
+    "engagement_rate_pct": 25.0,
+    "key_events": 0
+   },
+   {
+    "name": "cn.bing.com / referral",
+    "sessions": 2,
+    "engaged_sessions": 1,
+    "engagement_rate_pct": 50.0,
+    "key_events": 0
+   }
+  ],
+  "ai_assistant_channel": {
+   "sessions": 5,
+   "share_of_sessions_pct": 0.82,
+   "engaged_sessions": 1,
+   "engagement_rate_pct": 20.0,
+   "key_events": 0,
+   "sources": [
+    {
+     "name": "chatgpt.com",
+     "sessions": 4,
+     "engaged_sessions": 1,
+     "engagement_rate_pct": 25.0,
+     "key_events": 0
+    },
+    {
+     "name": "gemini.google.com",
+     "sessions": 1,
+     "engaged_sessions": 0,
+     "engagement_rate_pct": 0.0,
+     "key_events": 0
+    }
+   ]
+  },
+  "daily": []
+ },
+ "ahrefs": {
+  "read_at": "2026-12-11 (Ahrefs web, Site Explorer overview, data to 10 Dec 2026)",
+  "domain_rating": 0,
+  "url_rating": 4.5,
+  "ahrefs_rank": 115850402,
+  "backlinks": 889,
+  "backlinks_all_time": "1.1K (UI rounds)",
+  "referring_domains": 857,
+  "referring_domains_all_time": "1.1K (UI rounds)",
+  "organic_keywords": 2,
+  "organic_traffic": 1,
+  "ai_citations": 42,
+  "cited_pages": 12,
+  "ai_by_platform": {
+   "chatgpt": 16,
+   "copilot": 9,
+   "google_ai_overviews": 2,
+   "google_ai_mode": 7,
+   "gemini": 8,
+   "perplexity": 0,
+   "grok": 0
+  },
+  "ai_pages_by_platform": {
+   "chatgpt": 7,
+   "copilot": 8,
+   "google_ai_overviews": 2,
+   "google_ai_mode": 3,
+   "gemini": 3,
+   "perplexity": 0,
+   "grok": 0
+  },
+  "ai_note": "ai_citations = Ahrefs \"AI prompts, All platforms\" (42, 12 pages). Copilot and Grok are marked \"paused\" in Ahrefs.",
+  "crawled_pages": 176,
+  "source": "Ahrefs web (Chrome on Mac)"
+ },
+ "ai_visibility": {
+  "score": null,
+  "score_max": 100,
+  "framework": "searchfit-seo:ai-visibility",
+  "platforms_present": null,
+  "platforms_total": 6,
+  "cited_pages": null,
+  "dimensions_measured": null,
+  "dimensions_not_measured": [
+   "accuracy",
+   "sentiment",
+   "position"
+  ],
+  "not_measured_reason": "Requires Brand Radar prompt tracking; Ahrefs is signed out in Chrome on 13 Nov, so the tracked-prompt count was not read (null).",
+  "score_method": "Average of the 5 measurable dimensions x 10 = (5+1+10+0+1)/5 x 10 = 34.",
+  "score_change_explanation": "Not recomputed on 11 Dec (Brand Radar dimensions not re-read). null, not carried forward. Ahrefs AI-prompt counts read today are in ahrefs.ai_by_platform.",
+  "score_caveat": "The score is capped by two dimensions no on-site work will move: third_party_corpus at 0 and measurement at 1. Technical readiness is held at 10/10; the only on-site lever left is citation surface - currently 10 cited pages of 98 articles.",
+  "citation_surface_note": "Not re-read (Ahrefs signed out).",
+  "third_party_corpus_note": "Held at 0 and NOT re-checked today (29 Oct): no third-party SERP cross-check was run (last checked 11 Sep).",
+  "technical_readiness_method": "Held at 10/10. Re-measured on 29 Oct from the origin crawl: robots.txt 200 (430 bytes, unchanged; per-bot rules not re-read), sitemap 122 declared URLs / 98 articles, llms.txt 12,678 bytes and llms-full.txt 21,940 bytes both 200, FAQPage 98/98, /articles without an overlay. Homepage Organization + LocalBusiness types not re-measured (last confirmed 14 Oct).",
+  "brand_radar": {
+   "report_exists": null,
+   "prompts_tracked": null,
+   "ai_share_of_voice": null,
+   "reread_today": false,
+   "note": "Brand Radar not read on 13 Nov (Ahrefs signed out)."
+  },
+  "readiness": {
+   "measured_at": "2026-11-13 ICT",
+   "robots_txt_blocks_ai_bots": false,
+   "sitemap_complete": true,
+   "sitemap_url_count": 122,
+   "sitemap_article_count": 98,
+   "llms_txt": true,
+   "faq_schema_on_money_pages": true,
+   "organization_schema": true,
+   "localbusiness_schema_homepage": true,
+   "localbusiness_schema_sitewide": false,
+   "articles_render": true,
+   "signals_passing": null,
+   "signals_total": 7,
+   "reread_today": true,
+   "evidence": "Re-measured from the dxliving.com origin with cache no-store on 12 Nov: robots.txt 200 (430 bytes), sitemap 122 URLs / 98 articles. llms.txt and llms-full.txt were not re-fetched on 12 Nov (null).",
+   "sitemap_note": "Sitemap unchanged at 122 declared URLs / 98 articles (22,978 bytes).",
+   "articles_render_caveat": "RESOLVED. Re-checked on /articles after 15 s: zero site overlays, the centre element is an ordinary SECTION.",
+   "jsonld_note": "119 of 121 crawled pages carry JSON-LD (416 blocks, unchanged). The two without are /login and /start-interactive.",
+   "signals_re_measured_today": 5,
+   "localbusiness_schema_homepage_note": "Not re-measured on 27 Oct (the crawl counts blocks only); last confirmed 14 Oct."
+  },
+  "carried_from": "2026-12-07"
+ },
+ "technical_health": {
+  "measured_at": "2026-12-07",
+  "source": "dxl-seo-audit",
+  "health": 96,
+  "pages_crawled": 148,
+  "ttfb_mean_ms": 297.4,
+  "response_times": {
+   "site_mean_ms": 297.4
+  },
+  "orphan_articles": 0,
+  "thin_pages": 10
+ },
+ "errors": [
+  "ga4 daily series: not readable from GA4 UI explorer (date dimension unavailable); left empty",
+  "pipeline: GitHub Actions daily run failing since 2026-12-08 (8–10 Dec not scanned)"
+ ],
+ "previous": {
+  "date": "2026-12-07",
+  "gsc_28d": {
+   "clicks": 50,
+   "impressions": 7808,
+   "ctr_pct": 0.6,
+   "avg_position": 11.7,
+   "queries_with_impressions": 433,
+   "brand_clicks": 16,
+   "brand_clicks_share_pct": 32.0,
+   "clicked_queries": [
+    {
+     "q": "dxliving",
+     "clicks": 10,
+     "impressions": 31,
+     "ctr_pct": 32.26,
+     "position": 4
+    },
+    {
+     "q": "dx living",
+     "clicks": 6,
+     "impressions": 38,
+     "ctr_pct": 15.79,
+     "position": 2.2
+    },
+    {
+     "q": "31 mcilwain drive mermaid waters",
+     "clicks": 3,
+     "impressions": 89,
+     "ctr_pct": 3.37,
+     "position": 9.3
+    },
+    {
+     "q": "dx company",
+     "clicks": 1,
+     "impressions": 1,
+     "ctr_pct": 100,
+     "position": 3
+    }
+   ],
+   "top_queries": [
+    {
+     "q": "home theater renovation cost",
+     "clicks": 0,
+     "impressions": 1293,
+     "ctr_pct": 0,
+     "position": 2.3
+    },
+    {
+     "q": "media room renovation cost",
+     "clicks": 0,
+     "impressions": 818,
+     "ctr_pct": 0,
+     "position": 3.9
+    },
+    {
+     "q": "how to interior design for developers",
+     "clicks": 0,
+     "impressions": 347,
+     "ctr_pct": 0,
+     "position": 4.7
+    },
+    {
+     "q": "interior design for property developers",
+     "clicks": 0,
+     "impressions": 165,
+     "ctr_pct": 0,
+     "position": 8.6
+    },
+    {
+     "q": "interior design tips for developers",
+     "clicks": 0,
+     "impressions": 135,
+     "ctr_pct": 0,
+     "position": 3.7
+    },
+    {
+     "q": "interior design for developers",
+     "clicks": 0,
+     "impressions": 108,
+     "ctr_pct": 0,
+     "position": 10.5
+    },
+    {
+     "q": "31 mcilwain drive mermaid waters",
+     "clicks": 3,
+     "impressions": 89,
+     "ctr_pct": 3.37,
+     "position": 9.3
+    },
+    {
+     "q": "living room ideas australia",
+     "clicks": 0,
+     "impressions": 74,
+     "ctr_pct": 0,
+     "position": 15.7
+    },
+    {
+     "q": "interior design for property development",
+     "clicks": 0,
+     "impressions": 72,
+     "ctr_pct": 0,
+     "position": 9.2
+    },
+    {
+     "q": "interior finishing",
+     "clicks": 0,
+     "impressions": 72,
+     "ctr_pct": 0,
+     "position": 18.6
+    },
+    {
+     "q": "living room design ideas 2026",
+     "clicks": 0,
+     "impressions": 66,
+     "ctr_pct": 0,
+     "position": 8.9
+    },
+    {
+     "q": "property development interior design",
+     "clicks": 0,
+     "impressions": 61,
+     "ctr_pct": 0,
+     "position": 8.1
+    },
+    {
+     "q": "modern living room",
+     "clicks": 0,
+     "impressions": 55,
+     "ctr_pct": 0,
+     "position": 21.3
+    },
+    {
+     "q": "living room designs australia",
+     "clicks": 0,
+     "impressions": 54,
+     "ctr_pct": 0,
+     "position": 3.0
+    },
+    {
+     "q": "design coordination",
+     "clicks": 0,
+     "impressions": 53,
+     "ctr_pct": 0,
+     "position": 41.5
+    },
+    {
+     "q": "interior design equipment for developers",
+     "clicks": 0,
+     "impressions": 47,
+     "ctr_pct": 0,
+     "position": 4.4
+    },
+    {
+     "q": "modern living room ideas australia",
+     "clicks": 0,
+     "impressions": 44,
+     "ctr_pct": 0,
+     "position": 2.0
+    },
+    {
+     "q": "dx living",
+     "clicks": 6,
+     "impressions": 38,
+     "ctr_pct": 15.79,
+     "position": 2.2
+    },
+    {
+     "q": "3d house visualisation adelaide",
+     "clicks": 0,
+     "impressions": 38,
+     "ctr_pct": 0,
+     "position": 17.2
+    },
+    {
+     "q": "3d rendering adelaide",
+     "clicks": 0,
+     "impressions": 38,
+     "ctr_pct": 0,
+     "position": 21.7
+    },
+    {
+     "q": "lounge room ideas australia",
+     "clicks": 0,
+     "impressions": 36,
+     "ctr_pct": 0,
+     "position": 9.1
+    },
+    {
+     "q": "3d coordination",
+     "clicks": 0,
+     "impressions": 35,
+     "ctr_pct": 0,
+     "position": 12.3
+    },
+    {
+     "q": "architectural rendering adelaide",
+     "clicks": 0,
+     "impressions": 35,
+     "ctr_pct": 0,
+     "position": 26.6
+    },
+    {
+     "q": "living room trends australia 2026",
+     "clicks": 0,
+     "impressions": 33,
+     "ctr_pct": 0,
+     "position": 13.5
+    },
+    {
+     "q": "rendering apartment community",
+     "clicks": 0,
+     "impressions": 33,
+     "ctr_pct": 0,
+     "position": 31.6
+    }
+   ],
+   "top_pages": [
+    {
+     "page": "/",
+     "clicks": 22,
+     "impressions": 145,
+     "ctr_pct": 15.17,
+     "position": 3.9
+    },
+    {
+     "page": "/about",
+     "clicks": 4,
+     "impressions": 99,
+     "ctr_pct": 4.04,
+     "position": 5.5
+    },
+    {
+     "page": "/articles/home-cinema-cost-australia",
+     "clicks": 4,
+     "impressions": 2004,
+     "ctr_pct": 0.2,
+     "position": 3.8
+    },
+    {
+     "page": "/articles/living-room-trends-australia",
+     "clicks": 3,
+     "impressions": 712,
+     "ctr_pct": 0.42,
+     "position": 10.1
+    },
+    {
+     "page": "/articles/modern-house-design-2026-10-trends-shaping-homes",
+     "clicks": 3,
+     "impressions": 36,
+     "ctr_pct": 8.33,
+     "position": 9.6
+    },
+    {
+     "page": "/model",
+     "clicks": 3,
+     "impressions": 113,
+     "ctr_pct": 2.65,
+     "position": 10.1
+    },
+    {
+     "page": "/projects/31-mcilwain-drive",
+     "clicks": 3,
+     "impressions": 204,
+     "ctr_pct": 1.47,
+     "position": 9.1
+    },
+    {
+     "page": "/suppliers",
+     "clicks": 3,
+     "impressions": 37,
+     "ctr_pct": 8.11,
+     "position": 46.5
+    },
+    {
+     "page": "/apply",
+     "clicks": 2,
+     "impressions": 5,
+     "ctr_pct": 40.0,
+     "position": 7.4
+    },
+    {
+     "page": "/articles/project-251-visualisation-overview",
+     "clicks": 2,
+     "impressions": 3,
+     "ctr_pct": 66.67,
+     "position": 4.7
+    },
+    {
+     "page": "/contact",
+     "clicks": 2,
+     "impressions": 26,
+     "ctr_pct": 7.69,
+     "position": 26.2
+    },
+    {
+     "page": "/faq",
+     "clicks": 2,
+     "impressions": 18,
+     "ctr_pct": 11.11,
+     "position": 14.4
+    },
+    {
+     "page": "/studio",
+     "clicks": 2,
+     "impressions": 108,
+     "ctr_pct": 1.85,
+     "position": 19.8
+    },
+    {
+     "page": "/articles/3d-rendering-brisbane-upgrade",
+     "clicks": 1,
+     "impressions": 208,
+     "ctr_pct": 0.48,
+     "position": 50.1
+    },
+    {
+     "page": "/articles/3d-rendering-cost-australia",
+     "clicks": 1,
+     "impressions": 36,
+     "ctr_pct": 2.78,
+     "position": 10.8
+    },
+    {
+     "page": "/articles/3d-rendering-vs-vr-walkthrough",
+     "clicks": 1,
+     "impressions": 128,
+     "ctr_pct": 0.78,
+     "position": 12.9
+    },
+    {
+     "page": "/articles/home-lift-design",
+     "clicks": 1,
+     "impressions": 35,
+     "ctr_pct": 2.86,
+     "position": 17.0
+    },
+    {
+     "page": "/articles/interior-design-for-property-developers",
+     "clicks": 1,
+     "impressions": 1004,
+     "ctr_pct": 0.1,
+     "position": 7.6
+    },
+    {
+     "page": "/articles/interior-finishes-upgrade",
+     "clicks": 1,
+     "impressions": 189,
+     "ctr_pct": 0.53,
+     "position": 17.5
+    },
+    {
+     "page": "/articles/pre-construction-visualisation-construction-readiness",
+     "clicks": 1,
+     "impressions": 29,
+     "ctr_pct": 3.45,
+     "position": 10.9
+    },
+    {
+     "page": "/interiors",
+     "clicks": 1,
+     "impressions": 52,
+     "ctr_pct": 1.92,
+     "position": 8.2
+    },
+    {
+     "page": "/modules",
+     "clicks": 1,
+     "impressions": 58,
+     "ctr_pct": 1.72,
+     "position": 7.2
+    },
+    {
+     "page": "/prestige",
+     "clicks": 1,
+     "impressions": 20,
+     "ctr_pct": 5.0,
+     "position": 11.8
+    },
+    {
+     "page": "/projects",
+     "clicks": 1,
+     "impressions": 22,
+     "ctr_pct": 4.55,
+     "position": 26.3
+    },
+    {
+     "page": "/articles",
+     "clicks": 0,
+     "impressions": 44,
+     "ctr_pct": 0,
+     "position": 20.0
+    }
+   ],
+   "page_one_queries": 177,
+   "top3_queries": 53,
+   "daily": [
+    {
+     "d": "2026-11-08",
+     "clicks": 0,
+     "impressions": 180
+    },
+    {
+     "d": "2026-11-09",
+     "clicks": 3,
+     "impressions": 219
+    },
+    {
+     "d": "2026-11-10",
+     "clicks": 1,
+     "impressions": 140
+    },
+    {
+     "d": "2026-11-11",
+     "clicks": 1,
+     "impressions": 184
+    },
+    {
+     "d": "2026-11-12",
+     "clicks": 2,
+     "impressions": 196
+    },
+    {
+     "d": "2026-11-13",
+     "clicks": 1,
+     "impressions": 212
+    },
+    {
+     "d": "2026-11-14",
+     "clicks": 3,
+     "impressions": 179
+    },
+    {
+     "d": "2026-11-15",
+     "clicks": 1,
+     "impressions": 250
+    },
+    {
+     "d": "2026-11-16",
+     "clicks": 2,
+     "impressions": 226
+    },
+    {
+     "d": "2026-11-17",
+     "clicks": 3,
+     "impressions": 214
+    },
+    {
+     "d": "2026-11-18",
+     "clicks": 2,
+     "impressions": 226
+    },
+    {
+     "d": "2026-11-19",
+     "clicks": 2,
+     "impressions": 282
+    },
+    {
+     "d": "2026-11-20",
+     "clicks": 2,
+     "impressions": 224
+    },
+    {
+     "d": "2026-11-21",
+     "clicks": 0,
+     "impressions": 258
+    },
+    {
+     "d": "2026-11-22",
+     "clicks": 4,
+     "impressions": 260
+    },
+    {
+     "d": "2026-11-23",
+     "clicks": 1,
+     "impressions": 393
+    },
+    {
+     "d": "2026-11-24",
+     "clicks": 0,
+     "impressions": 340
+    },
+    {
+     "d": "2026-11-25",
+     "clicks": 2,
+     "impressions": 318
+    },
+    {
+     "d": "2026-11-26",
+     "clicks": 2,
+     "impressions": 412
+    },
+    {
+     "d": "2026-11-27",
+     "clicks": 5,
+     "impressions": 314
+    },
+    {
+     "d": "2026-11-28",
+     "clicks": 5,
+     "impressions": 316
+    },
+    {
+     "d": "2026-11-29",
+     "clicks": 0,
+     "impressions": 404
+    },
+    {
+     "d": "2026-11-30",
+     "clicks": 2,
+     "impressions": 479
+    },
+    {
+     "d": "2026-12-01",
+     "clicks": 2,
+     "impressions": 340
+    },
+    {
+     "d": "2026-12-02",
+     "clicks": 1,
+     "impressions": 355
+    },
+    {
+     "d": "2026-12-03",
+     "clicks": 1,
+     "impressions": 329
+    },
+    {
+     "d": "2026-12-04",
+     "clicks": 0,
+     "impressions": 277
+    },
+    {
+     "d": "2026-12-05",
+     "clicks": 2,
+     "impressions": 281
+    }
+   ]
+  },
+  "ga4_28d": {
+   "sessions": 618,
+   "engaged_sessions": 144,
+   "engagement_rate_pct": 23.3,
+   "key_events": 1,
+   "session_key_event_rate_pct": 0.16,
+   "users": 530,
+   "new_users": 521,
+   "returning_users": 17,
+   "avg_engagement_time": "0m 11s",
+   "events_per_session": 3.72,
+   "total_events": 2299,
+   "channel_breakdown": [
+    {
+     "name": "Direct",
+     "sessions": 391,
+     "engaged_sessions": 65,
+     "engagement_rate_pct": 16.6,
+     "key_events": 1
+    },
+    {
+     "name": "Organic Social",
+     "sessions": 134,
+     "engaged_sessions": 29,
+     "engagement_rate_pct": 21.6,
+     "key_events": 0
+    },
+    {
+     "name": "Organic Search",
+     "sessions": 76,
+     "engaged_sessions": 45,
+     "engagement_rate_pct": 59.2,
+     "key_events": 0
+    },
+    {
+     "name": "Unassigned",
+     "sessions": 9,
+     "engaged_sessions": 0,
+     "engagement_rate_pct": 0.0,
+     "key_events": 0
+    },
+    {
+     "name": "Referral",
+     "sessions": 6,
+     "engaged_sessions": 4,
+     "engagement_rate_pct": 66.7,
+     "key_events": 0
+    },
+    {
+     "name": "AI Assistant",
+     "sessions": 5,
+     "engaged_sessions": 1,
+     "engagement_rate_pct": 20.0,
+     "key_events": 0
+    }
+   ],
+   "source_medium_top": [
+    {
+     "name": "(direct) / (none)",
+     "sessions": 391,
+     "engaged_sessions": 65,
+     "engagement_rate_pct": 16.6,
+     "key_events": 1
+    },
+    {
+     "name": "google / organic",
+     "sessions": 65,
+     "engaged_sessions": 40,
+     "engagement_rate_pct": 61.5,
+     "key_events": 0
+    },
+    {
+     "name": "facebook / social",
+     "sessions": 57,
+     "engaged_sessions": 14,
+     "engagement_rate_pct": 24.6,
+     "key_events": 0
+    },
+    {
+     "name": "linkedin / social",
+     "sessions": 40,
+     "engaged_sessions": 0,
+     "engagement_rate_pct": 0.0,
+     "key_events": 0
+    },
+    {
+     "name": "facebook.com / referral",
+     "sessions": 15,
+     "engaged_sessions": 12,
+     "engagement_rate_pct": 80.0,
+     "key_events": 0
+    },
+    {
+     "name": "m.facebook.com / referral",
+     "sessions": 12,
+     "engaged_sessions": 0,
+     "engagement_rate_pct": 0.0,
+     "key_events": 0
+    },
+    {
+     "name": "(not set) / (not set)",
+     "sessions": 9,
+     "engaged_sessions": 0,
+     "engagement_rate_pct": 0.0,
+     "key_events": 0
+    },
+    {
+     "name": "youtube / social",
+     "sessions": 8,
+     "engaged_sessions": 2,
+     "engagement_rate_pct": 25.0,
+     "key_events": 0
+    },
+    {
+     "name": "bing / organic",
+     "sessions": 7,
+     "engaged_sessions": 3,
+     "engagement_rate_pct": 42.9,
+     "key_events": 0
+    },
+    {
+     "name": "creative-hub-eight-gray.vercel.app / referral",
+     "sessions": 6,
+     "engaged_sessions": 4,
+     "engagement_rate_pct": 66.7,
+     "key_events": 0
+    },
+    {
+     "name": "chatgpt.com / ai-assistant",
+     "sessions": 4,
+     "engaged_sessions": 1,
+     "engagement_rate_pct": 25.0,
+     "key_events": 0
+    },
+    {
+     "name": "cn.bing.com / referral",
+     "sessions": 2,
+     "engaged_sessions": 1,
+     "engagement_rate_pct": 50.0,
+     "key_events": 0
+    }
+   ],
+   "ai_assistant_channel": {
+    "sessions": 5,
+    "share_of_sessions_pct": 0.81,
+    "engaged_sessions": 1,
+    "engagement_rate_pct": 20.0,
+    "key_events": 0,
+    "sources": [
+     {
+      "name": "chatgpt.com",
+      "sessions": 4,
+      "engaged_sessions": 1,
+      "engagement_rate_pct": 25.0,
+      "key_events": 0
+     },
+     {
+      "name": "gemini.google.com",
+      "sessions": 1,
+      "engaged_sessions": 0,
+      "engagement_rate_pct": 0.0,
+      "key_events": 0
+     }
+    ]
+   },
+   "daily": [
+    {
+     "d": "2026-11-09",
+     "sessions": 24,
+     "users": 24
+    },
+    {
+     "d": "2026-11-10",
+     "sessions": 45,
+     "users": 43
+    },
+    {
+     "d": "2026-11-11",
+     "sessions": 31,
+     "users": 30
+    },
+    {
+     "d": "2026-11-12",
+     "sessions": 36,
+     "users": 36
+    },
+    {
+     "d": "2026-11-13",
+     "sessions": 50,
+     "users": 45
+    },
+    {
+     "d": "2026-11-14",
+     "sessions": 19,
+     "users": 19
+    },
+    {
+     "d": "2026-11-15",
+     "sessions": 13,
+     "users": 13
+    },
+    {
+     "d": "2026-11-16",
+     "sessions": 16,
+     "users": 15
+    },
+    {
+     "d": "2026-11-17",
+     "sessions": 17,
+     "users": 15
+    },
+    {
+     "d": "2026-11-18",
+     "sessions": 17,
+     "users": 16
+    },
+    {
+     "d": "2026-11-19",
+     "sessions": 17,
+     "users": 17
+    },
+    {
+     "d": "2026-11-20",
+     "sessions": 16,
+     "users": 16
+    },
+    {
+     "d": "2026-11-21",
+     "sessions": 12,
+     "users": 11
+    },
+    {
+     "d": "2026-11-22",
+     "sessions": 23,
+     "users": 18
+    },
+    {
+     "d": "2026-11-23",
+     "sessions": 15,
+     "users": 14
+    },
+    {
+     "d": "2026-11-24",
+     "sessions": 48,
+     "users": 40
+    },
+    {
+     "d": "2026-11-25",
+     "sessions": 27,
+     "users": 25
+    },
+    {
+     "d": "2026-11-26",
+     "sessions": 16,
+     "users": 15
+    },
+    {
+     "d": "2026-11-27",
+     "sessions": 10,
+     "users": 10
+    },
+    {
+     "d": "2026-11-28",
+     "sessions": 28,
+     "users": 27
+    },
+    {
+     "d": "2026-11-29",
+     "sessions": 11,
+     "users": 8
+    },
+    {
+     "d": "2026-11-30",
+     "sessions": 8,
+     "users": 7
+    },
+    {
+     "d": "2026-12-01",
+     "sessions": 27,
+     "users": 27
+    },
+    {
+     "d": "2026-12-02",
+     "sessions": 15,
+     "users": 15
+    },
+    {
+     "d": "2026-12-03",
+     "sessions": 15,
+     "users": 13
+    },
+    {
+     "d": "2026-12-04",
+     "sessions": 40,
+     "users": 40
+    },
+    {
+     "d": "2026-12-05",
+     "sessions": 11,
+     "users": 11
+    },
+    {
+     "d": "2026-12-06",
+     "sessions": 15,
+     "users": 15
+    }
+   ]
+  }
+ },
+ "commentary": {
+  "vi": "GSC 28 ngày (11/11–08/12): 58 click (+8 so với bản 07/12), 8.290 lượt hiển thị (+482), CTR 0,7 %, vị trí TB 11,0 (từ 11,7). Click thương hiệu 22/58 (37,9 %). Truy vấn hiển thị nhiều nhất vẫn là 'home theater renovation cost' (1.525, vị trí 2,3) nhưng 0 click — CTR ở các bài chi phí là điểm nghẽn. GA4 (13/11–10/12): 609 session (−9), tương tác 23,0 %, 1 key event; 5 phiên từ AI (chatgpt.com 4, gemini 1). Ahrefs: DR 0, 889 backlink, 857 RD; AI prompts 42 trên 12 trang (ChatGPT 16, Copilot 9, Gemini 8, AI Mode 7, AI Overviews 2). Pipeline GitHub Actions lỗi từ 08/12 nên 08–10/12 không có bản; ngày 11/12 đọc thủ công từ Chrome.",
+  "en": "GSC 28 days (11 Nov–8 Dec): 58 clicks (+8 vs the 7 Dec snapshot), 8,290 impressions (+482), CTR 0.7%, avg position 11.0 (from 11.7). Brand clicks 22/58 (37.9%). Top query by impressions is still 'home theater renovation cost' (1,525, pos 2.3) with 0 clicks — CTR on the cost articles is the bottleneck. GA4 (13 Nov–10 Dec): 609 sessions (−9), 23.0% engagement, 1 key event; 5 AI-assistant sessions (chatgpt.com 4, gemini 1). Ahrefs: DR 0, 889 backlinks, 857 RDs; 42 AI prompts across 12 pages (ChatGPT 16, Copilot 9, Gemini 8, AI Mode 7, AI Overviews 2). The GitHub Actions pipeline has failed since 8 Dec, so 8–10 Dec have no snapshot; 11 Dec was read manually in Chrome.",
+  "by": "Claude (Chrome read, Mac)"
+ },
+ "notes": {
+  "vi": "GSC 28 ngày (11/11–08/12): 58 click (+8 so với bản 07/12), 8.290 lượt hiển thị (+482), CTR 0,7 %, vị trí TB 11,0 (từ 11,7). Click thương hiệu 22/58 (37,9 %). Truy vấn hiển thị nhiều nhất vẫn là 'home theater renovation cost' (1.525, vị trí 2,3) nhưng 0 click — CTR ở các bài chi phí là điểm nghẽn. GA4 (13/11–10/12): 609 session (−9), tương tác 23,0 %, 1 key event; 5 phiên từ AI (chatgpt.com 4, gemini 1). Ahrefs: DR 0, 889 backlink, 857 RD; AI prompts 42 trên 12 trang (ChatGPT 16, Copilot 9, Gemini 8, AI Mode 7, AI Overviews 2). Pipeline GitHub Actions lỗi từ 08/12 nên 08–10/12 không có bản; ngày 11/12 đọc thủ công từ Chrome.",
+  "en": "GSC 28 days (11 Nov–8 Dec): 58 clicks (+8 vs the 7 Dec snapshot), 8,290 impressions (+482), CTR 0.7%, avg position 11.0 (from 11.7). Brand clicks 22/58 (37.9%). Top query by impressions is still 'home theater renovation cost' (1,525, pos 2.3) with 0 clicks — CTR on the cost articles is the bottleneck. GA4 (13 Nov–10 Dec): 609 sessions (−9), 23.0% engagement, 1 key event; 5 AI-assistant sessions (chatgpt.com 4, gemini 1). Ahrefs: DR 0, 889 backlinks, 857 RDs; 42 AI prompts across 12 pages (ChatGPT 16, Copilot 9, Gemini 8, AI Mode 7, AI Overviews 2). The GitHub Actions pipeline has failed since 8 Dec, so 8–10 Dec have no snapshot; 11 Dec was read manually in Chrome."
+ }
+}
