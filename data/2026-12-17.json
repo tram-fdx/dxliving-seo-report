@@ -817,41 +817,15 @@
   "daily": []
  },
  "ahrefs": {
-  "read_at": "2026-12-17 (Ahrefs web, Site Explorer overview, all-time daily chart)",
+  "read_at": "2026-12-17 (Ahrefs web)",
   "domain_rating": 0,
-  "url_rating": 4.5,
   "ahrefs_rank": 116834998,
-  "backlinks": 883,
-  "backlinks_all_time": "1.1K (UI rounds)",
-  "referring_domains": 852,
-  "referring_domains_all_time": "1.1K (UI rounds)",
+  "backlinks": 882,
+  "referring_domains": 851,
   "organic_keywords": 3,
-  "organic_keywords_top3": 1,
   "organic_traffic": 2,
   "ai_citations": 45,
   "cited_pages": 12,
-  "ai_by_platform": {
-   "chatgpt": 23,
-   "copilot": 9,
-   "google_ai_overviews": 1,
-   "google_ai_mode": 4,
-   "gemini": 8,
-   "perplexity": 0,
-   "grok": 0
-  },
-  "ai_pages_by_platform": {
-   "chatgpt": 7,
-   "copilot": 8,
-   "google_ai_overviews": 1,
-   "google_ai_mode": 3,
-   "gemini": 3,
-   "perplexity": 0,
-   "grok": 0
-  },
-  "ai_note": "ai_citations = Ahrefs \"AI prompts, All platforms\" (45, 12 pages). Copilot and Grok are marked \"paused\" in Ahrefs.",
-  "crawled_pages": null,
-  "crawled_pages_status": null,
-  "crawled_pages_note": "Crawled pages not re-read on 17 Dec (null, not carried forward).",
   "source": "Ahrefs web (Chrome on Mac)"
  },
  "ai_visibility": {
