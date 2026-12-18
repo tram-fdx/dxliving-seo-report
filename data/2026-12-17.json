@@ -817,14 +817,14 @@
   "daily": []
  },
  "ahrefs": {
-  "read_at": "2026-12-17 (Ahrefs web)",
+  "read_at": "2026-12-18 (Ahrefs web)",
   "domain_rating": 0,
-  "ahrefs_rank": 116834998,
-  "backlinks": 882,
-  "referring_domains": 851,
+  "ahrefs_rank": 116994935,
+  "backlinks": 879,
+  "referring_domains": 848,
   "organic_keywords": 3,
   "organic_traffic": 2,
-  "ai_citations": 45,
+  "ai_citations": 46,
   "cited_pages": 12,
   "source": "Ahrefs web (Chrome on Mac)"
  },
