@@ -1,7 +1,24 @@
 {
  "kind": "weekly",
- "latest": "2026-12-04",
+ "latest": "2026-12-19",
  "weeks": [
+  {
+   "id": "2026-12-19",
+   "vi": "13–19/12/2026",
+   "en": "13 – 19 Dec 2026",
+   "start": "2026-12-13",
+   "end": "2026-12-19",
+   "compare_start": "2026-12-06",
+   "compare_end": "2026-12-12",
+   "scanned_on": "2026-12-21",
+   "sources": [
+    "Google Search Console (browser)",
+    "Google Analytics 4 (browser)",
+    "Ahrefs snapshot data/2026-12-17.json as read on 17 Dec, commit 3bacc66 (dxliving-seo-report)"
+   ],
+   "notes_vi": "Chạy theo lịch 21/12. Cửa sổ GSC 13–19/12 (preset 7 ngày) vs 06–12/12. Clicks 15 xuống 10, impressions 2.413 lên 2.420, vị trí TB 12,7 → 12,8. home-cinema-cost-australia 687 → 504 impressions, 0 click; ensuite 15 → 135, powder room 7 → 73, wine cellar 161 → 289. 28 ngày: 52 click, 9.651 impressions. GA4 sessions 172 xuống 112 (LinkedIn 32 → 1, Direct 114 → 80), Organic Search 19 → 12, AI 0, key events 0. Trích dẫn AI 44 → 45 trên 12 trang (bản đọc 17/12 vs 12/12), backlinks 883, referring domains 852. GSC Generative AI 601 → 462 impressions. Tuần 05–11/12 chưa được đăng.",
+   "notes_en": "Scheduled run on 21 Dec. GSC window 13–19 Dec (7-day preset) vs 6–12 Dec. Clicks 15 to 10, impressions 2,413 to 2,420, average position 12.7 to 12.8. home-cinema-cost-australia 687 to 504 impressions, 0 clicks; ensuite 15 to 135, powder room 7 to 73, wine cellar 161 to 289. 28 days: 52 clicks, 9,651 impressions. GA4 sessions 172 to 112 (LinkedIn 32 to 1, Direct 114 to 80), Organic Search 19 to 12, AI 0, key events 0. AI citations 44 to 45 across 12 pages (17 Dec vs 12 Dec readings), backlinks 883, referring domains 852. GSC Generative AI 601 to 462 impressions. The 5–11 Dec week was never published."
+  },
   {
    "id": "2026-12-04",
    "vi": "28/11–04/12/2026",

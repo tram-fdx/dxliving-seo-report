@@ -1,0 +1,904 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><link rel="icon" type="image/svg+xml" href="https://tram-fdx.github.io/dxl-social-dashboard-site/fdx-favicon.svg">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DX Living — Weekly SEO + AEO Report (13 – 19 Dec 2026)</title>
+<style>
+:root{
+--bg-primary:#f5f6f8;--bg-card:#fff;--bg-header:#15161c;
+--text-primary:#1b1c20;--text-secondary:#6b7280;--text-on-dark:#fff;
+--positive:#1f9254;--negative:#d13438;--neutral:#6b7280;
+--gap:16px;--radius:10px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg-primary);color:var(--text-primary);line-height:1.5}
+.wrap{max-width:1400px;margin:0 auto;padding:var(--gap)}
+header.top{background:var(--bg-header);color:#fff;padding:22px 26px;border-radius:var(--radius);margin-bottom:var(--gap);display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:14px}
+header.top h1{font-size:20px;font-weight:650;letter-spacing:-.2px}
+header.top .sub{font-size:13px;color:#a5adba;margin-top:4px}
+.hdr-right{display:flex;align-items:center;gap:10px}
+.badge{font-size:12px;background:rgba(255,255,255,.12);padding:6px 12px;border-radius:20px;white-space:nowrap}
+/* Nút VI/EN ghim cố định — khớp dxliving-seo-report */
+.langsw{position:fixed;top:14px;right:16px;z-index:60;display:flex;background:#fff;
+  border:1px solid #e7e9ec;border-radius:999px;overflow:hidden;
+  box-shadow:0 1px 2px rgba(16,24,40,.04),0 1px 3px rgba(16,24,40,.06)}
+.langsw button{border:0;background:transparent;padding:7px 15px;font-size:12.5px;font-weight:800;
+  color:var(--text-secondary);cursor:pointer;letter-spacing:.4px;transition:.15s;line-height:1}
+.langsw button:not(.active):hover{background:#f5f6f8}
+.langsw button.active{background:#e0533d;color:#fff}
+/* Hàng chip trạng thái — khớp dxliving-seo-report */
+.chiprow{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:var(--gap)}
+.tagchip{font-size:12px;padding:4px 12px;border-radius:999px;background:#eef1f5;color:#374151;text-decoration:none;white-space:nowrap}
+.tagchip.on{background:#e8f6ef;color:#1f7a45}
+.tagchip.hist{background:#fdece8;color:#b42318}
+.tagchip.hist:hover,.tagchip.back:hover{filter:brightness(.96)}
+.tagchip.back{background:#eef2ff;color:#4338ca}
+/* Bộ chọn tuần */
+.picker{background:var(--bg-card);border-radius:var(--radius);padding:14px 18px;box-shadow:0 1px 3px rgba(0,0,0,.07);
+  margin-bottom:var(--gap);display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}
+.picker .plabel{font-size:13.5px;font-weight:600}
+.picker .pright{display:flex;align-items:center;gap:10px}
+.picker select{padding:6px 12px;border:1px solid #e5e7eb;border-radius:8px;font-size:13px;background:#fff;color:var(--text-primary)}
+.picker .pmeta{font-size:12px;color:var(--text-secondary)}
+.section-title{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:var(--text-secondary);margin:26px 0 10px}
+.kpi-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:var(--gap)}
+.kpi{background:var(--bg-card);border-radius:var(--radius);padding:16px 18px;box-shadow:0 1px 3px rgba(0,0,0,.07)}
+.kpi .lbl{font-size:11.5px;color:var(--text-secondary);text-transform:uppercase;letter-spacing:.5px}
+.kpi .val{font-size:26px;font-weight:700;margin:4px 0 2px}
+.kpi .chg{font-size:12.5px;font-weight:600}
+.kpi .prev{font-size:11.5px;color:var(--text-secondary)}
+.positive{color:var(--positive)}.negative{color:var(--negative)}.neutralc{color:var(--neutral)}
+.chart-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(380px,1fr));gap:var(--gap)}
+.card{background:var(--bg-card);border-radius:var(--radius);padding:18px 20px;box-shadow:0 1px 3px rgba(0,0,0,.07)}
+.card h3{font-size:14px;font-weight:650;margin-bottom:4px}
+.card .hint{font-size:12px;color:var(--text-secondary);margin-bottom:12px}
+.chartbox{width:100%}
+.chartbox svg{width:100%;height:auto;display:block;overflow:visible}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--text-secondary);margin-bottom:8px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.axis{font-size:9.5px;fill:#8b919c}
+.axlab{font-size:10px;fill:#6b7280}
+.grid{stroke:#eceef1;stroke-width:1}
+.dlbl{font-size:9.5px;fill:#4b5563;font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:13px}
+thead th{text-align:left;padding:9px 10px;border-bottom:2px solid #e5e7eb;color:var(--text-secondary);font-size:11.5px;text-transform:uppercase;letter-spacing:.4px;white-space:nowrap;cursor:pointer;user-select:none}
+thead th:hover{color:var(--text-primary);background:#fafafa}
+tbody td{padding:9px 10px;border-bottom:1px solid #f1f2f4;vertical-align:top}
+tbody tr:hover{background:#fafbfc}
+td.num,th.num{text-align:right}
+.tag{display:inline-block;font-size:11px;padding:2px 7px;border-radius:4px;font-weight:600}
+.tag.brand{background:#eef2ff;color:#4338ca}
+.tag.none{background:#f3f4f6;color:#6b7280}
+.tag.win{background:#e7f6ed;color:#1f7a45}
+.tag.risk{background:#fdecec;color:#b42318}
+.tag.op{background:#fff4e5;color:#b45309}
+.scroll{overflow-x:auto}
+.tabs{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
+.tabs button{border:1px solid #e5e7eb;background:#fff;padding:6px 12px;border-radius:20px;font-size:12.5px;cursor:pointer;color:var(--text-secondary)}
+.tabs button.active{background:var(--bg-header);color:#fff;border-color:var(--bg-header)}
+.note{background:#fffbeb;border:1px solid #fde68a;border-radius:var(--radius);padding:14px 18px;font-size:13px;margin-bottom:var(--gap)}
+.note b{color:#92400e}
+.note ul{margin:6px 0 0 18px}
+.note li{margin-bottom:4px}
+.rec{background:var(--bg-card);border-radius:var(--radius);padding:18px 20px;box-shadow:0 1px 3px rgba(0,0,0,.07)}
+.rec ol{margin-left:18px}
+.rec li{margin-bottom:12px;font-size:13.5px}
+.rec .why{color:var(--text-secondary);font-size:12.5px;display:block;margin-top:2px}
+.pri{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 7px;border-radius:4px;margin-right:6px;vertical-align:1px}
+.p1{background:#fdecec;color:#b42318}.p2{background:#fff4e5;color:#b45309}.p3{background:#eef2ff;color:#4338ca}
+.bullets{font-size:13.5px;margin-left:18px;line-height:1.75}
+footer{color:var(--text-secondary);font-size:12px;padding:18px 4px 30px}
+@media(max-width:768px){.kpi-row{grid-template-columns:repeat(2,1fr)}.chart-row{grid-template-columns:1fr}
+  .langsw{top:8px;right:8px}header.top{padding-top:46px}}
+@media print{body{background:#fff}.card,.kpi{box-shadow:none;border:1px solid #e5e7eb}.langsw{display:none}}
+</style>
+</head>
+<body>
+<div class="langsw">
+  <button id="btn-vi" onclick="setLang('vi')">VI</button>
+  <button id="btn-en" onclick="setLang('en')">EN</button>
+</div>
+
+<div class="wrap">
+
+<header class="top">
+  <div>
+    <h1 data-t="hdrTitle"></h1>
+    <div class="sub" data-t="hdrSub"></div>
+  </div>
+  <div class="hdr-right">
+    <span class="badge" data-t="hdrBadge"></span>
+  </div>
+</header>
+
+<div class="chiprow">
+  <span class="tagchip on" data-t="chipUpdated"></span>
+  <span class="tagchip" data-t="chipWindow"></span>
+  <a class="tagchip back" href="../index.html" data-t="chipBack28"></a>
+  <a class="tagchip hist" href="../history.html" data-t="chipHistory"></a>
+</div>
+
+<div class="picker">
+  <span class="plabel" data-t="pickLabel"></span>
+  <span class="pright">
+    <button class="dxcal" id="weekSel" title="Pick a day — opens its week"></button><script>/* dxCal: lịch bật ra cho ô ngày (Mon-first, mũi tên lên/xuống đổi tháng, Clear / Today).
+   Dùng: <button class="dxcal" data-value="YYYY-MM-DD" data-min=".." data-max=".."></button>
+   el.dxPick = function(dateStr){...}  (gọi khi chọn ngày) */
+(function () {
+  if (window.dxCal) return;
+  var css = '.dxcal{background:#c9a46a;color:#2c2620;border:0;border-radius:20px;padding:4px 12px;font:inherit;font-size:12px;font-weight:700;cursor:pointer}' +
+    '.dxcal:after{content:" \\25BE"}' +
+    '.dxpop{position:absolute;z-index:9999;background:#fff;color:#222;border:1px solid #d9d9d9;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:12px;width:268px;font:13px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;text-align:left}' +
+    '.dxpop .hd{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}' +
+    '.dxpop .hd b{font-size:14px;cursor:pointer}.dxpop .hd button{border:0;background:none;font-size:18px;cursor:pointer;padding:2px 8px;color:#444}' +
+    '.dxpop table{width:100%;border-collapse:collapse}.dxpop th{font-weight:600;color:#555;padding:4px 0;text-align:center;font-size:12px}' +
+    '.dxpop td{text-align:center;padding:1px}.dxpop td span{display:block;padding:6px 0;border-radius:4px;cursor:pointer;border:1px solid transparent}' +
+    '.dxpop td span:hover{background:#eef3ff}.dxpop td.o span{color:#aaa}.dxpop td.x span{color:#ccc;cursor:not-allowed;background:none}' +
+    '.dxpop td.t span{border-color:#555}.dxpop td.s span{background:#1a73e8;color:#fff}' +
+    '.dxpop .ft{display:flex;justify-content:space-between;margin-top:8px}.dxpop .ft a{color:#1a73e8;cursor:pointer;text-decoration:none}' +
+    '.dxpop select{font:inherit;margin-left:6px}';
+  var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
+  var M = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  var pad = function (n) { return (n < 10 ? '0' : '') + n; };
+  var iso = function (d) { return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); };
+  var show = function (v) { return v ? v.slice(8, 10) + '/' + v.slice(5, 7) + '/' + v.slice(0, 4) : 'Pick a date'; };
+  var pop = null;
+  function close() { if (pop) { pop.remove(); pop = null; } }
+  document.addEventListener('mousedown', function (e) { if (pop && !pop.contains(e.target) && !e.target.classList.contains('dxcal')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+  function open(el) {
+    close();
+    var val = el.dataset.value, mn = el.dataset.min || '', mx = el.dataset.max || '';
+    var cur = new Date((val || iso(new Date())) + 'T00:00:00'); cur.setDate(1);
+    pop = document.createElement('div'); pop.className = 'dxpop';
+    document.body.appendChild(pop);
+    var r = el.getBoundingClientRect();
+    pop.style.top = (window.scrollY + r.bottom + 6) + 'px';
+    pop.style.left = Math.max(8, Math.min(window.scrollX + r.right - 268, window.scrollX + document.documentElement.clientWidth - 284)) + 'px';
+    function pick(v) { el.dataset.value = v; el.textContent = show(v); close(); if (el.dxPick) el.dxPick(v); }
+    function draw() {
+      var y = cur.getFullYear(), m = cur.getMonth(), today = iso(new Date());
+      var start = new Date(y, m, 1), off = (start.getDay() + 6) % 7; start.setDate(1 - off);
+      var yrs = '', y0 = mn ? +mn.slice(0, 4) : y - 5, y1 = mx ? +mx.slice(0, 4) : y + 1;
+      for (var k = y1; k >= y0; k--) yrs += '<option' + (k === y ? ' selected' : '') + '>' + k + '</option>';
+      var h = '<div class="hd"><b>' + M[m] + '<select>' + yrs + '</select></b><span><button data-n="-1" title="Previous month">&#8593;</button><button data-n="1" title="Next month">&#8595;</button></span></div><table><tr>' +
+        ['M','T','W','T','F','S','S'].map(function (x) { return '<th>' + x + '</th>'; }).join('') + '</tr>';
+      for (var w = 0; w < 6; w++) {
+        h += '<tr>';
+        for (var i = 0; i < 7; i++) {
+          var d = new Date(start); d.setDate(start.getDate() + w * 7 + i);
+          var v = iso(d), c = [];
+          if (d.getMonth() !== m) c.push('o');
+          if ((mn && v < mn) || (mx && v > mx)) c.push('x');
+          if (v === today) c.push('t');
+          if (v === el.dataset.value) c.push('s');
+          h += '<td class="' + c.join(' ') + '"><span data-v="' + v + '">' + d.getDate() + '</span></td>';
+        }
+        h += '</tr>';
+      }
+      h += '</table><div class="ft"><a data-a="clear">Clear</a><a data-a="today">Today</a></div>';
+      pop.innerHTML = h;
+      pop.querySelector('select').onchange = function () { cur.setFullYear(+this.value); draw(); };
+      pop.querySelectorAll('.hd button').forEach(function (b) { b.onclick = function () { cur.setMonth(cur.getMonth() + (+b.dataset.n)); draw(); }; });
+      pop.querySelectorAll('td span').forEach(function (s) { s.onclick = function () { if (!s.parentNode.classList.contains('x')) pick(s.dataset.v); }; });
+      pop.querySelector('[data-a=clear]').onclick = function () { el.dataset.value = ''; el.textContent = show(''); close(); };
+      pop.querySelector('[data-a=today]').onclick = function () {
+        var t = iso(new Date()); if (mx && t > mx) t = mx; if (mn && t < mn) t = mn; pick(t);
+      };
+    }
+    draw();
+  }
+  window.dxCal = function (el) {
+    el.textContent = show(el.dataset.value);
+    el.onclick = function (e) { e.preventDefault(); pop ? close() : open(el); };
+  };
+  document.querySelectorAll('.dxcal').forEach(window.dxCal);
+})();
+</script>
+    <span class="pmeta" id="weekMeta"></span>
+  </span>
+</div>
+
+<div class="note" data-html="noteBlock"></div>
+
+<div class="section-title" data-t="secGsc"></div>
+<div class="kpi-row" id="kpi-gsc"></div>
+
+<div class="section-title" data-t="sec28"></div>
+<div class="kpi-row" id="kpi-28"></div>
+
+<div class="section-title" data-t="secGa4"></div>
+<div class="kpi-row" id="kpi-ga4"></div>
+
+<div class="section-title" data-t="secCharts"></div>
+<div class="chart-row">
+  <div class="card">
+    <h3 data-t="c1t"></h3>
+    <div class="hint" data-t="c1h"></div>
+    <div class="chartbox" id="chartDaily"></div>
+  </div>
+  <div class="card">
+    <h3 data-t="c2t"></h3>
+    <div class="hint" data-t="c2h"></div>
+    <div class="chartbox" id="chartArticles"></div>
+  </div>
+</div>
+<div class="chart-row">
+  <div class="card">
+    <h3 data-t="c3t"></h3>
+    <div class="hint" data-t="c3h"></div>
+    <div class="chartbox" id="chartChannel"></div>
+  </div>
+  <div class="card">
+    <h3 data-t="c4t"></h3>
+    <div class="hint" data-t="c4h"></div>
+    <div class="chartbox" id="chartQueries"></div>
+  </div>
+</div>
+
+<div class="section-title" data-t="secTracked"></div>
+<div class="card scroll">
+  <div class="hint" data-html="trackedHint" style="margin-bottom:12px"></div>
+  <table id="tblTracked"></table>
+</div>
+
+<div class="section-title" data-t="secQueries"></div>
+<div class="card scroll">
+  <div class="tabs" id="qTabs">
+    <button data-f="all" class="active" data-t="tabAll"></button>
+    <button data-f="op" data-t="tabOp"></button>
+    <button data-f="up" data-t="tabUp"></button>
+    <button data-f="down" data-t="tabDown"></button>
+    <button data-f="lost" data-t="tabLost"></button>
+  </div>
+  <table id="tblQueries"></table>
+</div>
+
+<div class="section-title" data-t="secAeo"></div>
+<div class="chart-row">
+  <div class="card scroll">
+    <h3 data-t="srcTitle"></h3>
+    <div class="hint" data-t="srcHint"></div>
+    <table id="tblSrc"></table>
+  </div>
+  <div class="card scroll">
+    <h3 data-t="aeoTitle"></h3>
+    <div class="hint" data-t="aeoHint"></div>
+    <table id="tblAI"></table>
+    <ul class="bullets" data-html="aeoList" style="margin-top:14px"></ul>
+  </div>
+</div>
+
+<div class="section-title" data-t="secPages"></div>
+<div class="card scroll">
+  <div class="hint" data-html="pagesHint" style="margin-bottom:12px"></div>
+  <table id="tblPages"></table>
+</div>
+
+<div class="section-title" data-t="secRecs"></div>
+<div class="rec"><ol id="recList"></ol></div>
+
+<footer data-t="footer"></footer>
+
+</div>
+
+<script>
+const COLORS=['#4C72B0','#DD8452','#55A868','#C44E52','#8172B3','#937860'];
+
+/* ==================== DATA (ngôn ngữ trung tính) ====================
+   Cửa sổ thật: GSC 13–19/12 vs 06–12/12 (CN–T7, preset 7 ngày của GSC, trễ 2 ngày). GA4 căn theo đúng cửa sổ đó.
+   Ahrefs + trích dẫn AI: bản đọc 17/12 của data/2026-12-17.json, so với data/2026-12-12.json. */
+const GSC7={clicks:10,clicksPrev:15,impr:2420,imprPrev:2413,ctr:0.4,ctrPrev:0.6,pos:12.8,posPrev:12.7};
+const GSC28={clicks:52,clicksPrev:37,impr:9651,imprPrev:5349,ctr:0.5,ctrPrev:0.7,pos:12.2,posPrev:16.2};
+const GA4={sessions:112,sessionsPrev:172,organic:12,organicPrev:19,ai:0,aiPrev:0,keyEvents:0,keyEventsPrev:0};
+
+const DAILY=[["Nov 22", 4, 260], ["Nov 23", 1, 393], ["Nov 24", 0, 340], ["Nov 25", 2, 318], ["Nov 26", 2, 412], ["Nov 27", 5, 314], ["Nov 28", 5, 316], ["Nov 29", 0, 404], ["Nov 30", 2, 479], ["Dec 1", 2, 340], ["Dec 2", 1, 355], ["Dec 3", 1, 329], ["Dec 4", 0, 277], ["Dec 5", 2, 281], ["Dec 6", 4, 312], ["Dec 7", 5, 379], ["Dec 8", 3, 330], ["Dec 9", 1, 331], ["Dec 10", 1, 402], ["Dec 11", 1, 324], ["Dec 12", 0, 335], ["Dec 13", 2, 426], ["Dec 14", 4, 496], ["Dec 15", 1, 319], ["Dec 16", 1, 317], ["Dec 17", 1, 303], ["Dec 18", 1, 277], ["Dec 19", 0, 282]];
+const ART_DAILY=[["13/12", 403], ["14/12", 473], ["15/12", 290], ["16/12", 302], ["17/12", 294], ["18/12", 263], ["19/12", 264]];
+const CHANNELS=[["Direct", 80], ["Organic Social", 13], ["Organic Search", 12], ["Unassigned", 6], ["Paid Search", 1]];
+
+const SRC=[
+["(direct) / (none)", 80, 71.43, "Direct"],
+["google / organic", 11, 9.82, "Organic Search"],
+["facebook.com / referral", 8, 7.14, "Organic Social"],
+["(not set)", 6, 5.36, "Unassigned"],
+["m.facebook.com / referral", 4, 3.57, "Organic Social"],
+["duckduckgo / organic", 1, 0.89, "Organic Search"],
+["google / cpc", 1, 0.89, "Paid Search"],
+["linkedin / social", 1, 0.89, "Organic Social"]
+];
+
+/* Ahrefs — bản đọc ngày 17/12 của snapshot data/2026-12-17.json (commit 3bacc66), so với data/2026-12-12.json. Không có snapshot 18 hay 19/12. */
+const AHREFS={dr:0,drPrev:0,backlinks:883,backlinksPrev:888,refdomains:852,refdomainsPrev:856,
+  orgKeywords:3,orgTraffic:2,aiTotal:45,aiTotalPrev:44,citedPages:12,citedPagesPrev:12};
+// [platform, responses, prev, cited pages]
+const AI_PLATFORMS=[
+["ChatGPT", 23, 19, 7],
+["Copilot", 9, 9, 8],
+["Gemini", 8, 8, 3],
+["Google AI Mode", 4, 7, 3],
+["Google AI Overviews", 1, 1, 1],
+["Perplexity", 0, 0, 0],
+["Grok", 0, 0, 0]
+];
+
+// [query, clicks7, clicksPrev, impr7, imprPrev, pos7, posPrev]
+const QUERIES=[
+["dxliving", 2, 2, 7, 2, 6.4, 2],
+["dx homes", 1, 0, 3, 0, 2.3, null],
+["home theater renovation cost", 0, 0, 326, 386, 3.3, 2.4],
+["media room renovation cost", 0, 0, 116, 233, 3.6, 3.1],
+["ensuite", 0, 0, 69, 11, 8.9, 7.8],
+["wine cellar construction", 0, 0, 62, 13, 29.9, 30.8],
+["how to build a cellar in australia", 0, 0, 61, 32, 15.8, 20.3],
+["built in wine cellar", 0, 0, 60, 48, 39.1, 31.8],
+["interior finishing", 0, 0, 41, 46, 13.2, 14.6],
+["how to interior design for developers", 0, 0, 34, 54, 4.8, 4.6],
+["living room designs australia", 0, 0, 31, 27, 8.6, 9.7],
+["design coordination", 0, 0, 31, 11, 21.8, 31.6],
+["living room ideas australia", 0, 0, 29, 31, 16, 15.5],
+["sauna design ideas 2026", 0, 0, 29, 1, 10.3, 2],
+["powder room", 0, 0, 27, 3, 8.1, 4.3],
+["interior design for developers", 0, 0, 25, 35, 13, 14.2],
+["31 mcilwain drive mermaid waters", 0, 0, 21, 12, 9.3, 9],
+["contemporary house designs", 0, 0, 21, 0, 31.1, null],
+["interior design tips for developers", 0, 0, 19, 47, 5.1, 5.4],
+["3d house visualisation adelaide", 0, 0, 19, 14, 10.9, 37.3],
+["3d rendering adelaide", 0, 0, 17, 34, 14.4, 19.1],
+["interior design equipment for developers", 0, 0, 16, 33, 5.2, 5.2],
+["construction design coordination", 0, 0, 16, 5, 32.1, 27.6],
+["demolition permit victoria", 0, 0, 14, 8, 36, 36.6],
+["home lift options for multi-storey dwellings", 0, 0, 13, 12, 14.4, 17.3],
+["interior design property development", 0, 0, 13, 5, 12.1, 14.2],
+["interior design for property developers", 0, 0, 12, 17, 10.8, 9.5],
+["lounge room ideas australia", 0, 0, 12, 16, 10.9, 14.9],
+["3d renders adelaide", 0, 0, 12, 16, 15.1, 26.6],
+["living room design ideas 2026", 0, 0, 12, 14, 9.3, 7.3],
+["residential bim modeling", 0, 0, 12, 3, 6.5, 1],
+["unit development designs melbourne", 0, 0, 12, 0, 16.1, null],
+["3d coordination", 0, 0, 11, 12, 10.1, 9.8],
+["rendering apartment community", 0, 0, 11, 12, 14.4, 17.8],
+["dx living", 0, 5, 11, 10, 2.3, 2],
+["ensuit", 0, 0, 10, 0, 8.5, null],
+["i live in australia. help me find wine cabinet options with top energy efficiency.", 0, 0, 9, 0, 3.3, null],
+["cladding scope coordination", 0, 0, 9, 0, 13.8, null],
+["in ground wine cellar construction", 0, 0, 9, 0, 14.3, null],
+["architectural rendering adelaide", 0, 0, 8, 14, 14.6, 28.4],
+["3d architectural rendering adelaide", 0, 0, 8, 13, 16.6, 29.8],
+["dx", 0, 0, 8, 7, 14.1, 22.1],
+["design coordination in construction", 0, 0, 8, 1, 11.8, 5],
+["best contemporary house design", 0, 0, 8, 0, 27.9, null],
+["3d rendering service adelaide", 0, 0, 7, 8, 9.7, 11.3],
+["how to design a butler's pantry", 0, 0, 7, 5, 68.1, 71.8],
+["en suite", 0, 0, 7, 1, 10.7, 5],
+["3d architectural animation adelaide", 0, 0, 7, 1, 11.3, 11],
+["interior property design", 0, 0, 7, 1, 19.9, 13],
+["residential bim services", 0, 0, 6, 11, 44.8, 36.2],
+["3d architectural visualisation adelaide", 0, 0, 6, 6, 10.5, 51],
+["bim vs 3d modelling", 0, 0, 6, 4, 23.2, 22.8],
+["knockdown rebuild council permits labrador", 0, 0, 6, 3, 34.7, 14.3],
+["onsuite", 0, 0, 6, 1, 9, 8],
+["powder room ideas australia", 0, 0, 6, 1, 23.7, 18],
+["rendering adelaide", 0, 0, 6, 1, 34.7, 10],
+["wine cellar constructions", 0, 0, 6, 0, 11.7, null],
+["3d rendering company adelaide", 0, 0, 4, 10, 4.5, 56.4],
+["property development interior design", 0, 0, 4, 8, 4.8, 16.9],
+["living room trends australia 2026", 0, 0, 3, 12, 10.7, 11.8],
+["interior design for property development", 0, 0, 3, 8, 11.3, 10.3],
+["types of finishes", 0, 0, 3, 8, 67, 65.3],
+["31 mcilwain drive, mermaid waters, qld 4218", 0, 0, 2, 12, 11, 9.4],
+["compare the interior finishes across different premium models.", 0, 0, 2, 11, 1.5, 2.5],
+["premium interior finishes", 0, 0, 1, 17, 5, 7.4],
+["australian interior design trends", 0, 0, 1, 15, 6, 25.9],
+["premium developer finishes", 0, 0, 1, 8, 13, 6.8],
+["knockdown rebuild council permits pacific pines", 0, 0, 0, 8, null, 21.6],
+["fence height regulations tasmania", 0, 0, 0, 6, null, 28],
+["concept render", 0, 0, 0, 5, null, 1.8],
+["adelaide temperature control wine cellar", 0, 0, 0, 5, null, 13.6],
+["high end finishes", 0, 0, 0, 4, null, 19.3],
+["architect home lift planning", 0, 0, 0, 4, null, 22.5],
+["dx luxury", 0, 0, 0, 4, null, 29],
+["wine cellar fit out", 0, 0, 0, 4, null, 44]
+];
+
+const TRACKED=[
+["dx living", "branded", 0, 11, 2.3, 2],
+["dxliving", "branded", 2, 7, 6.4, 2],
+["architectural visualisation australia", "none", 0, 0, null, null],
+["3d architectural rendering australia", "none", 0, 0, null, null],
+["3d rendering services australia", "none", 0, 0, null, null],
+["3d house rendering", "none", 0, 0, null, null],
+["photorealistic rendering services", "none", 0, 0, null, null],
+["interior rendering services australia", "none", 0, 0, null, null],
+["bim home design", "none", 0, 0, null, null],
+["bim modelling services australia", "none", 0, 0, null, null],
+["luxury home design australia", "none", 0, 0, null, null],
+["modern house design australia", "none", 0, 0, null, null],
+["modern house design 2026", "none", 0, 0, null, null],
+["vr home walkthrough", "none", 0, 0, null, null],
+["virtual reality home design", "none", 0, 0, null, null],
+["3d home design australia", "none", 0, 0, null, null],
+["home design perth", "none", 0, 0, null, null],
+["custom home design australia", "none", 0, 0, null, null]
+];
+
+// [url, clicks7, clicksPrev, impr7, imprPrev, pos7, posPrev, suffixKey]
+const PAGES=[
+["/articles/home-cinema-cost-australia", 0, 2, 504, 687, 3.7, 3.1],
+["/articles/wine-cellar-design-australia", 0, 0, 289, 161, 22.9, 24.4],
+["/articles/living-room-trends-australia", 0, 0, 147, 182, 10.4, 12.7],
+["/articles/design-coordination-in-construction", 0, 0, 137, 44, 14.3, 19.7],
+["/articles/ensuite-design-australia", 2, 0, 135, 15, 8.8, 9.6],
+["/articles/interior-design-for-property-developers", 0, 0, 128, 237, 9.5, 8.5],
+["/articles/3d-rendering-company-adelaide", 0, 0, 106, 139, 16.5, 28.5],
+["/articles/interior-finishes-upgrade", 0, 1, 79, 138, 14.3, 13.7],
+["/articles/powder-room-design-australia", 1, 0, 73, 7, 7.9, 7],
+["/articles/boundary-fence-height-requirements", 0, 0, 62, 129, 7.5, 19.9],
+["/articles/contemporary-houses-a-practical-guide-upgrade", 1, 0, 60, 17, 20.9, 10],
+["/articles/home-sauna-design-australia", 0, 0, 46, 1, 10, 2],
+["/articles/how-3d-coordination-reduces-design-conflicts-before-construction", 0, 0, 45, 51, 17.7, 15],
+["/articles/knockdown-rebuild-permit-victoria", 0, 0, 43, 38, 20.4, 16.8],
+["/articles/butlers-pantry-design", 0, 0, 34, 50, 37.6, 29.4],
+["/articles/walk-in-wardrobe-design-australia", 0, 0, 32, 0, 27.6, null],
+["/articles/dual-occupancy-3d-renders-melbourne", 0, 0, 27, 21, 28.6, 47.4],
+["/articles/photorealistic-vs-concept-render", 0, 1, 26, 42, 4.1, 6.9],
+["/articles/apartment-rendering-community-developments", 0, 0, 26, 20, 8.5, 14.5],
+["/articles/plunge-pool-design-australia", 0, 0, 25, 2, 14.2, 5],
+["/articles/residential-bim-modelling-services-australia", 0, 0, 24, 17, 15.6, 22.9],
+["/articles/bim-3d-4d-5d-explained-what-s-the-real-difference", 0, 0, 24, 5, 8.1, 8.4],
+["/articles/interior-design-for-property-developers-upgrade", 0, 0, 20, 19, 2.9, 3.6],
+["/articles/outdoor-fire-pit-table-australia", 0, 0, 18, 15, 7.1, 6.5],
+["/articles/outdoor-kitchen-design-australia", 0, 0, 17, 5, 15.5, 37],
+["/articles/home-lift-design", 0, 0, 15, 17, 16.2, 17.5],
+["/articles/3d-rendering-vs-vr-walkthrough", 0, 0, 12, 18, 13, 15.8],
+["/articles/bim-vs-3d-rendering", 0, 0, 11, 19, 15.5, 9.6],
+["/articles/pre-construction-visualisation-construction-readiness", 0, 1, 10, 11, 10.5, 14.6],
+["/articles/3d-rendering-services-melbourne", 0, 0, 10, 11, 28.5, 20.8],
+["/articles", 0, 0, 9, 13, 19.8, 30.5, "indexPage"],
+["/articles/garden-boundary-gate-fence-design", 0, 0, 8, 13, 10.8, 15],
+["/articles/3d-rendering-cost-australia", 0, 0, 7, 5, 13, 8],
+["/articles/3d-rendering-adelaide", 0, 0, 7, 3, 9.7, 27.3],
+["/articles/residential-property-developers-adelaide", 0, 0, 6, 4, 13.3, 24.8],
+["/articles/house-renovation-3d-design-adelaide", 0, 0, 6, 2, 6, 7.5],
+["/articles/3d-rendering-brisbane", 0, 0, 3, 1, 4.3, 6],
+["/articles/architectural-visualisation-adelaide", 1, 0, 2, 1, 5, 10],
+["/articles/home-cinema-cost-australia-upgrade", 0, 0, 1, 2, 4, 7.5],
+["/articles/home-lift-australia", 0, 0, 0, 14, null, 14.4],
+["/articles/bim-3d-4d-5d-explained", 0, 0, 0, 8, null, 10.4],
+["/articles/virtual-reality-in-australia-home-design", 0, 0, 0, 7, null, 15.3],
+["/articles/how-to-choose-custom-home-builders-in-south-australia", 0, 0, 0, 6, null, 10.8],
+["/articles/custom-home-selections-process-australia", 0, 1, 0, 5, null, 8.8]
+];
+
+const REC_PRI=[1, 1, 1, 2, 2, 2, 2, 3];
+
+function renderAI(){
+  const el=document.getElementById('tblAI'); if(!el)return;
+  buildTable(el,
+   [{label:T('thPlatform')},{label:T('thResponses'),num:true},{label:T('thPrevWk'),num:true},{label:T('thCitedPages'),num:true}],
+   AI_PLATFORMS.map(p=>({sort:[p[0],p[1],p[2],p[3]],
+     cells:[esc(p[0]),nf(p[1]),arrowNum(p[1],p[2]),nf(p[3])]})),1);
+}
+
+/* ==================== I18N ==================== */
+const I18N={
+vi:{
+docTitle:`DX Living — Báo cáo SEO + AEO tuần (13–19/12/2026)`,
+hdrTitle:'DX Living — Báo cáo SEO + AEO tuần',
+hdrSub:`dxliving.com · Tuần 13–19/12/2026 so với 06–12/12/2026 · Nguồn: Google Search Console + GA4 đọc trực tiếp từ trình duyệt, Ahrefs + trích dẫn AI lấy từ snapshot ngày data/2026-12-17.json (bản đọc 17/12)`,
+hdrBadge:`Tạo ngày 21/12/2026`,
+chipUpdated:`📅 Cập nhật: 21/12/2026`,
+chipWindow:`📊 Tuần đang xem: 13–19/12/2026`,
+chipBack28:'← Báo cáo 28 ngày',
+chipHistory:'🗂 Lịch sử dữ liệu theo ngày →',
+pickLabel:'Chọn tuần để mở báo cáo của tuần đó',
+weekOnly:'tuần đã lưu',weeksStored:'tuần đã lưu',latestWord:'mới nhất',
+pickNote:'Mỗi tuần được đóng băng thành một bản riêng — số liệu không bao giờ được tính lại.',
+noteBlock:`<b>Lưu ý về dữ liệu (đọc trước khi kết luận)</b><ul> <li><b>Cửa sổ tuần này là CN 13/12 – T7 19/12</b>, đúng preset 7 ngày mới nhất của GSC (lần này chỉ trễ 2 ngày), so với 06–12/12. GA4 dùng đúng cửa sổ đó. Tuần trước đó trên trang này là 28/11–04/12: báo cáo 05–11/12 đã dựng ngày 14/12 nhưng chưa được đăng lên trang.</li> <li><b>Clicks 15 → 10 nhưng bảng truy vấn chỉ cộng được 3</b> (dxliving 2, dx homes 1); tuần trước cộng được 7. 7 click còn lại thuộc truy vấn ít lượt mà GSC ẩn đi. Cộng theo trang ra 19 click, vì GSC đếm theo trang khác với đếm theo toàn site — tổng đúng là 10.</li> <li><b>Vị trí TB gần như đứng yên (12,7 → 12,8) nhưng bên trong có hai chiều ngược nhau.</b> Bài home cinema tụt 3,1 → 3,7 với ít impressions hơn (687 → 504), và wine-cellar-design-australia thêm impressions ở vị trí sâu (161 → 289 ở 22,9). Ngược lại cụm Adelaide và boundary-fence tốt lên một phần vì các truy vấn vị trí sâu rơi khỏi mẫu.</li> <li><b>Vị trí 28 ngày 16,2 → 12,2 chủ yếu do cơ cấu mẫu</b>: cụm chi phí home cinema ở vị trí 2–3 chiếm nhiều impressions hơn, không phải toàn site lên hạng.</li> <li><b>Snapshot Ahrefs:</b> không có file ngày 18 hay 19/12. Dùng bản đọc 17/12 của data/2026-12-17.json (45 trích dẫn), so với data/2026-12-12.json. File đó sau này đã bị ghi đè bằng các lần đọc 18/12 (46) và 21/12 (47); lần đọc 21/12 nằm ngoài tuần nên không dùng.</li> <li>Tracking trang GA4 vẫn chạy: Pages and screens ra đường dẫn thật; Landing page (not set) chỉ 9/112 sessions.</li> <li>Không có thứ hạng trong câu trả lời AI (Brand Radar theo dõi 0 prompt). AEO đo bằng trích dẫn AI của Ahrefs và session từ AI trong GA4, thêm báo cáo Generative AI (beta) của GSC — không cái nào là thứ hạng.</li> </ul>`,
+secGsc:'1. Tổng quan — Google Search Console (7 ngày)',
+sec28:`Bối cảnh 28 ngày (22/11–19/12 vs 25/10–21/11)`,
+secGa4:`Tổng quan — GA4 (13–19/12)`,
+secCharts:'Biểu đồ',
+secTracked:'2. Từ khóa theo dõi (tracked set — qua GSC)',
+secQueries:'3. Từ khóa phát sinh & cơ hội',
+secAeo:'4. Hiện diện AEO — AI citations (Ahrefs) + traffic từ AI (GA4)',
+secPages:'5. Trang bài viết có traffic (GSC, 7 ngày)',
+secRecs:'6. Gợi ý cải thiện (ưu tiên theo dữ liệu tuần này)',
+kClicks:'Clicks',kImpr:'Impressions',kCtr:'CTR',kPos:'Vị trí TB',
+kClicks28:'Clicks 28 ngày',kImpr28:'Impressions 28 ngày',kCtr28:'CTR 28 ngày',kPos28:'Vị trí TB 28 ngày',
+kSessions:'Tổng sessions',kOrganic:'Organic Search sessions',kAi:'Sessions từ AI',kKey:'Key events',
+noCompare:'Không so sánh được',ga4Outage:'GA4 mất tracking 27/07–14/08',
+sessNote:`Direct 80 · Organic Social 13 · Organic Search 12 · Unassigned 6 · Paid Search 1`,sessPrev:`Kỳ trước: 172`,organicNote:`6 engaged · ER 50% · 53s · 0 key event`,organicPrev:`Kỳ trước: 19`,
+aiNote:`Không có session từ trợ lý AI`,aiPrev:`Kỳ trước: 0`,
+keyNote:`0 key event trên 112 sessions`,keyPrev:`Kỳ trước: 0`,
+prevLabel:'Kỳ trước:',posUnit:' vị trí',ppUnit:' đ.p.trăm',
+c1t:'Clicks & Impressions theo ngày — 28 ngày',
+c1h:`28 ngày (22/11–19/12) có 52 click và 9.651 impressions, so với 37 click và 5.349 impressions của 28 ngày trước. Trong tuần: cao nhất 496 impressions và 4 click ngày 14/12; từ 15/12 còn 277–319 impressions/ngày, không có click ngày 19/12.`,
+c2t:'Bài viết (/articles) — impressions theo ngày, 7 ngày',
+c2h:`/articles: 2.289 impressions, 5 click, vị trí TB 12,9 (tuần trước 2.248 impressions, 6 click, vị trí 12,6). Bài home-cinema-cost-australia giảm 183 impressions nhưng các bài wine cellar, ensuite, design coordination và powder room bù lại. Ngày cao nhất 473 impressions (14/12).`,
+c3t:`GA4 — sessions theo kênh (13–19/12)`,
+c3h:`112 sessions, giảm từ 172 (−34,9%). Direct 114 → 80, Organic Social 36 → 13, Organic Search 19 → 12, Referral 3 → 0, Unassigned 0 → 6, Paid Search 0 → 1. Engaged sessions chỉ giảm 27 → 23, nên tỷ lệ tương tác 15,7% → 20,5%.`,
+c4t:'Top truy vấn theo impressions (7 ngày)',
+c4h:`"home theater renovation cost" 386 → 326 impressions (vị trí 2,4 → 3,3) và "media room renovation cost" 233 → 116 (3,1 → 3,6): 442 impressions trong top 4, 0 click. Truy vấn mới nổi: "ensuite" 11 → 69 ở 8,9, "wine cellar construction" 13 → 62 ở 29,9, "how to build a cellar in australia" 32 → 61 ở 15,8, "powder room" 3 → 27 ở 8,1.`,
+lgImpr:'Impressions (cột, trục phải)',lgClicks:'Clicks (đường, trục trái)',
+lgThis:'Impressions tuần này',lgPrev:'Tuần trước',
+axClicks:'Clicks',axImpr:'Impr.',sessionsWord:'sessions',
+trackedHint:`<b>16/18 từ khóa theo dõi vẫn bằng 0 impression.</b> Chỉ hai từ thương hiệu có hiển thị: "dx living" 10 → 11 impressions nhưng 5 → 0 click, vị trí 2 → 2,3; "dxliving" 2 → 7 impressions, giữ 2 click, vị trí 2 → 6,4. Mẫu rất nhỏ. Gần nhất với bộ theo dõi là "residential bim modeling" 12 impressions ở 6,5 — không khớp đúng từ khóa nào.`,
+thTracked:'Từ khóa theo dõi',thStatus:'Trạng thái',thPos7:'Vị trí (7 ngày)',thPosDelta:'Thay đổi vs tuần trước',
+thImpr:'Impressions',thClicks:'Clicks',thQuery:'Truy vấn',thImprDelta:'Δ Impressions',thPos:'Vị trí',
+thPosD:'Δ Vị trí',thPage:'Trang bài viết',thImprD:'Δ Impr',thCtr:'CTR',
+thSource:'Nguồn / phương tiện',thSessions:'Sessions',thPctTotal:'% tổng',thChannel:'Kênh',
+thPlatform:'Nền tảng AI',thResponses:'Số câu trả lời trích dẫn',thPrevWk:`Δ vs 12/12`,thCitedPages:'Số trang được trích',
+tabAll:'Tất cả',tabOp:'Cơ hội (vị trí 5–20)',tabUp:'Tăng hiển thị',tabDown:'Giảm hiển thị',tabLost:'Mất hiển thị',
+tagBrand:'branded',tagNone:'chưa có hiển thị',tagOp:'cơ hội',tagLost:'mất hiển thị',tagUp:'tăng',tagStage:'stage',tagNew:'mất lại',
+srcTitle:'Nguồn / phương tiện (session source / medium)',
+srcHint:`8 nguồn có session trong tuần (bảng GA4 có 11 dòng; 3 dòng còn lại có 0 session tuần này). <b>google / organic 18 → 11</b>, bing 1 → 0, duckduckgo 0 → 1. <b>AI: 0 session</b> (tuần trước cũng 0). linkedin / social 32 → 1, tức hơn nửa mức giảm chung; 32 session tuần trước không có session nào engaged. facebook.com 3 → 8, m.facebook.com 1 → 4. (not set) 0 → 6. google / cpc 0 → 1. Tổng các dòng = 112 = tổng GA4.`,
+aeoTitle:'AI citations — Ahrefs (số liệu thật, không phải proxy)',
+aeoHint:`Số lần dxliving.com được trích dẫn trong câu trả lời AI, từ snapshot Ahrefs data/2026-12-17.json (bản đọc 17/12), so với data/2026-12-12.json (đọc 12/12). Hai lần đọc cách nhau 5 ngày, không phải trọn tuần. Đây KHÔNG phải thứ hạng trong câu trả lời AI (Brand Radar theo dõi 0 prompt). Copilot và Grok bị Ahrefs đánh dấu tạm dừng.`,
+aeoList:`<li><b>45 phản hồi AI</b> trích dẫn dxliving.com trên <b>12 trang</b> — so với 44 phản hồi và 12 trang ngày 12/12. ChatGPT 19 → 23, Google AI Mode 7 → 4, các nền tảng khác không đổi.</li> <li><b>GA4 ghi 0 session từ AI</b> cả tuần này lẫn tuần trước.</li> <li><b>GSC — Generative AI (beta), tính năng AI trong Google Search: 601 → 462 impressions, 3 → 1 click.</b> Tuần 29/11–05/12 là 895. home-cinema-cost-australia chiếm 302/462 (tuần trước 440), 0 click. Click duy nhất thuộc contemporary-houses-a-practical-guide-upgrade.</li> <li>Backlinks 888 → 883, referring domains 856 → 852, DR vẫn <b>0</b>; organic keywords (Ahrefs) 2 → 3.</li>`,
+pagesHint:`Toàn bộ /articles cộng lại: <b>2.289 impressions, 5 click, vị trí TB 12,9</b> (tuần trước 2.248 impressions, 6 click, vị trí 12,6). <b>Tăng:</b> ensuite-design-australia 15 → 135 ở 8,8 với 2 click; wine-cellar-design-australia 161 → 289 ở 22,9; design-coordination-in-construction 44 → 137 ở 14,3; powder-room-design-australia 7 → 73 ở 7,9 với 1 click; home-sauna-design-australia 1 → 46 ở 10; walk-in-wardrobe-design-australia 0 → 32 ở 27,6. <b>Giảm:</b> home-cinema-cost-australia 687 → 504 (2 → 0 click); interior-design-for-property-developers 237 → 128; interior-finishes-upgrade 138 → 79; boundary-fence-height-requirements 129 → 62 (vị trí 19,9 → 7,5 vì các truy vấn sâu biến mất, không phải lên hạng). <b>Mất hiển thị:</b> home-lift-australia 14 → 0; bim-3d-4d-5d-explained 8 → 0 trong khi bản what-s-the-real-difference 5 → 24. Bài có click: ensuite 2; powder room, contemporary-houses-upgrade và architectural-visualisation-adelaide mỗi bài 1.`,
+indexPage:' (trang danh sách)',
+footer:`Nguồn: Google Search Console (sc-domain:dxliving.com, gồm báo cáo Generative AI beta) và Google Analytics 4 (property 513249954 – DX LIVING) đọc trực tiếp từ trình duyệt ngày 21/12/2026 cho cửa sổ 13–19/12; Ahrefs và trích dẫn AI lấy từ snapshot data/2026-12-17.json (bản đọc 17/12, commit 3bacc66), so với data/2026-12-12.json. Không dùng Supermetrics, không dùng OpenSEO, không dùng API Ahrefs.`,
+recs:[
+["Bài home cinema: 504 impressions, 0 click, và đang tụt hạng", "\"home theater renovation cost\" 326 impressions, vị trí 2,4 → 3,3; \"media room renovation cost\" 116, vị trí 3,1 → 3,6; cả bài 2 → 0 click. GSC ghi 302 impressions của bài nằm trong tính năng AI của Google, 0 click — nhiều khả năng câu trả lời AI đã đáp ứng luôn người tìm. Đưa khoảng giá AUD vào title/meta, và thêm thứ mà AI không tóm tắt được (bảng giá theo hạng mục, công cụ ước tính, ảnh dự án)."],
+["Key events 0 trên 112 sessions — thêm một tuần nữa", "GA4 key events bằng 0 cả tuần này lẫn tuần trước. /contact có 4 lượt xem với thời gian tương tác TB 1 phút 07 giây và 1 click từ Google, nhưng không ghi được chuyển đổi nào. Tạo sự kiện gửi form và đánh dấu là key event."],
+["Các bài theo phòng đã vào trang 1 — đẩy tiếp ngay", "ensuite-design-australia 15 → 135 impressions ở 8,8 (2 click), powder-room-design-australia 7 → 73 ở 7,9 (1 click), home-sauna-design-australia 1 → 46 ở 10. Đây là 3 trong 5 click của /articles. Link chéo giữa ba bài và walk-in-wardrobe (32 ở 27,6), và link từ các trang interiors/projects."],
+["Hầm rượu: nhiều hiển thị nhưng ở trang 2–3", "wine-cellar-design-australia 161 → 289 impressions ở 22,9, 0 click. \"how to build a cellar in australia\" 61 ở 15,8 là gần nhất; \"wine cellar construction\" 62 ở 29,9 và \"built in wine cellar\" 60 ở 39,1. Thêm một mục trả lời thẳng câu hỏi xây hầm (các bước, chi phí, nhiệt độ/độ ẩm) và internal link."],
+["Interior design cho developers mất gần nửa hiển thị", "interior-design-for-property-developers 237 → 128 impressions, vị trí 8,5 → 9,5; \"interior design tips for developers\" 47 → 19, \"how to interior design for developers\" 54 → 34. Bản -upgrade vẫn hiển thị song song (20 ở 2,9). Kiểm tra canonical/301 của hai URL và gộp về một."],
+["Adelaide lên trang 2, nhưng trên ít impressions hơn", "3d-rendering-company-adelaide vị trí 28,5 → 16,5 trong khi impressions 139 → 106; \"3d rendering adelaide\" 19,1 → 14,4 trên 34 → 17. Một phần là do truy vấn sâu rơi khỏi mẫu, chưa phải thắng lợi chắc chắn. Giữ nguyên trang, thêm internal link từ trang chủ/studio và kiểm tra lại sau 2 tuần."],
+["\"dx living\" 5 → 0 click dù vẫn ở vị trí ~2", "11 impressions ở 2,3 mà không có click; \"dxliving\" 2 → 6,4. Mức giảm 5 click này bằng đúng mức giảm click toàn site, dù mẫu nhỏ. Tìm thử \"dx living\" trên Google ở Úc để xem kết quả nào đứng trên, và kiểm tra title/meta trang chủ."],
+["Thêm báo cáo Generative AI của GSC vào snapshot hằng ngày", "Trích dẫn AI trên Ahrefs gần như đứng yên (44 → 45, 12 trang) và GA4 có 0 session AI, nhưng GSC cho thấy impressions trong tính năng AI của Google giảm 895 → 601 → 462 qua ba tuần. Ghi số này hằng ngày, và ngừng ghi đè snapshot cũ bằng lần đọc mới."]
+]},
+en:{
+docTitle:`DX Living — Weekly SEO + AEO Report (13 – 19 Dec 2026)`,
+hdrTitle:'DX Living — Weekly SEO + AEO Report',
+hdrSub:`dxliving.com · 13 – 19 Dec 2026 vs 6 – 12 Dec 2026 · Source: Google Search Console + GA4 read directly in the browser, Ahrefs + AI citations from the daily snapshot data/2026-12-17.json (17 Dec reading)`,
+hdrBadge:`Generated 21 Dec 2026`,
+chipUpdated:`📅 Updated: 21 Dec 2026`,
+chipWindow:`📊 Week shown: 13 – 19 Dec 2026`,
+chipBack28:'← 28-day report',
+chipHistory:'🗂 Daily data history →',
+pickLabel:'Pick a week to open its report',
+weekOnly:'stored week',weeksStored:'stored weeks',latestWord:'latest',
+pickNote:'Each week is frozen as its own copy — no figure is ever recomputed.',
+noteBlock:`<b>Data caveats (read before drawing conclusions)</b><ul> <li><b>This week's window is Sun 13 – Sat 19 Dec</b>, GSC's own latest 7-day preset (only 2 days of lag this time), against 6 – 12 Dec. GA4 uses the same window. The previous week stored on this site is 28 Nov – 4 Dec: the 5 – 11 Dec report was built on 14 Dec but never published here.</li> <li><b>Clicks fell from 15 to 10, but the query table only accounts for 3</b> (dxliving 2, dx homes 1); last week it accounted for 7. The other 7 come from low-volume queries GSC withholds. Adding up the page table gives 19 clicks, because GSC counts by page differently from by site — the correct total is 10.</li> <li><b>The average position barely moved (12.7 to 12.8), but it hides two opposite movements.</b> The home-cinema article slipped 3.1 to 3.7 on fewer impressions (687 to 504), and wine-cellar-design-australia added impressions at deep positions (161 to 289 at 22.9). Against that, the Adelaide cluster and the boundary-fence article improved, partly because deep-position queries dropped out of the sample.</li> <li><b>The 28-day position move from 16.2 to 12.2 is mostly sample mix</b>: the home-cinema cost cluster at positions 2–3 carries a larger share of impressions. It is not a site-wide ranking gain.</li> <li><b>Ahrefs snapshot:</b> there is no file for 18 or 19 Dec. This page uses the 17 Dec reading of data/2026-12-17.json (45 citations), compared with data/2026-12-12.json. That file was later overwritten with readings from 18 Dec (46) and 21 Dec (47); the 21 Dec reading falls outside the week and is not used.</li> <li>GA4 page tracking still works: Pages and screens shows real paths, and Landing page (not set) is only 9 of 112 sessions.</li> <li>There is no AI-answer rank (Brand Radar tracks 0 prompts). AEO is measured by Ahrefs AI citations and GA4 AI-referral sessions, plus GSC's Generative AI report (beta) — none of them is a rank.</li> </ul>`,
+secGsc:'1. Overview — Google Search Console (7 days)',
+sec28:`28-day context (22 Nov – 19 Dec vs 25 Oct – 21 Nov)`,
+secGa4:`Overview — GA4 (13 – 19 Dec)`,
+secCharts:'Charts',
+secTracked:'2. Tracked keywords (via GSC)',
+secQueries:'3. Emerging queries & opportunities',
+secAeo:'4. AEO presence — AI citations (Ahrefs) + AI traffic (GA4)',
+secPages:'5. Article pages with traffic (GSC, 7 days)',
+secRecs:'6. Recommendations (prioritised from this week’s data)',
+kClicks:'Clicks',kImpr:'Impressions',kCtr:'CTR',kPos:'Avg. position',
+kClicks28:'Clicks, 28 days',kImpr28:'Impressions, 28 days',kCtr28:'CTR, 28 days',kPos28:'Avg. position, 28 days',
+kSessions:'Total sessions',kOrganic:'Organic Search sessions',kAi:'Sessions from AI',kKey:'Key events',
+noCompare:'Not comparable',ga4Outage:'GA4 tracking down 27 Jul–14 Aug',
+sessNote:`Direct 80 · Organic Social 13 · Organic Search 12 · Unassigned 6 · Paid Search 1`,sessPrev:`Previous: 172`,organicNote:`6 engaged · ER 50% · 53s · 0 key events`,organicPrev:`Previous: 19`,
+aiNote:`No AI-assistant sessions`,aiPrev:`Previous: 0`,
+keyNote:`0 key events on 112 sessions`,keyPrev:`Previous: 0`,
+prevLabel:'Prior period:',posUnit:' positions',ppUnit:' pp',
+c1t:'Daily clicks & impressions — 28 days',
+c1h:`28 days (22 Nov – 19 Dec) had 52 clicks and 9,651 impressions, against 37 clicks and 5,349 impressions in the prior 28 days. This week: peak of 496 impressions and 4 clicks on 14 Dec; from 15 Dec impressions ran at 277–319 a day, with no clicks on 19 Dec.`,
+c2t:'Articles (/articles) — daily impressions, 7 days',
+c2h:`/articles: 2,289 impressions, 5 clicks, average position 12.9 (last week 2,248 impressions, 6 clicks, position 12.6). home-cinema-cost-australia lost 183 impressions, but the wine cellar, ensuite, design coordination and powder room articles made up for it. Peak day 473 impressions (14 Dec).`,
+c3t:`GA4 — sessions by channel (13 – 19 Dec)`,
+c3h:`112 sessions, down from 172 (−34.9%). Direct 114 to 80, Organic Social 36 to 13, Organic Search 19 to 12, Referral 3 to 0, Unassigned 0 to 6, Paid Search 0 to 1. Engaged sessions only fell 27 to 23, so the engagement rate rose 15.7% to 20.5%.`,
+c4t:'Top queries by impressions (7 days)',
+c4h:`"home theater renovation cost" went 386 to 326 impressions (position 2.4 to 3.3) and "media room renovation cost" 233 to 116 (3.1 to 3.6): 442 impressions in the top 4, 0 clicks. Emerging: "ensuite" 11 to 69 at 8.9, "wine cellar construction" 13 to 62 at 29.9, "how to build a cellar in australia" 32 to 61 at 15.8, "powder room" 3 to 27 at 8.1.`,
+lgImpr:'Impressions (bars, right axis)',lgClicks:'Clicks (line, left axis)',
+lgThis:'Impressions this week',lgPrev:'Prior week',
+axClicks:'Clicks',axImpr:'Impr.',sessionsWord:'sessions',
+trackedHint:`<b>16 of 18 tracked keywords still have 0 impressions.</b> Only the two brand terms show: "dx living" 10 to 11 impressions but 5 to 0 clicks, position 2 to 2.3; "dxliving" 2 to 7 impressions, still 2 clicks, position 2 to 6.4. Very small samples. The nearest non-brand match is "residential bim modeling" (12 impressions at 6.5) — not an exact tracked keyword.`,
+thTracked:'Tracked keyword',thStatus:'Status',thPos7:'Position (7 days)',thPosDelta:'Change vs prior week',
+thImpr:'Impressions',thClicks:'Clicks',thQuery:'Query',thImprDelta:'Δ Impressions',thPos:'Position',
+thPosD:'Δ Position',thPage:'Article page',thImprD:'Δ Impr',thCtr:'CTR',
+thSource:'Source / medium',thSessions:'Sessions',thPctTotal:'% of total',thChannel:'Channel',
+thPlatform:'AI platform',thResponses:'Citing responses',thPrevWk:`Δ vs 12 Dec`,thCitedPages:'Cited pages',
+tabAll:'All',tabOp:'Opportunities (pos. 5–20)',tabUp:'Gaining impressions',tabDown:'Losing impressions',tabLost:'Lost visibility',
+tagBrand:'branded',tagNone:'no impressions',tagOp:'opportunity',tagLost:'lost visibility',tagUp:'gaining',tagStage:'staging',tagNew:'lost again',
+srcTitle:'Source / medium (session source / medium)',
+srcHint:`8 sources had sessions this week (the GA4 table has 11 rows; the other 3 had 0 sessions this week). <b>google / organic 18 to 11</b>, bing 1 to 0, duckduckgo 0 to 1. <b>AI: 0 sessions</b> (also 0 last week). linkedin / social 32 to 1, which is over half of the total drop; none of last week's 32 were engaged. facebook.com 3 to 8, m.facebook.com 1 to 4. (not set) 0 to 6. google / cpc 0 to 1. Rows sum to 112 = GA4 total.`,
+aeoTitle:'AI citations — Ahrefs (measured, not a proxy)',
+aeoHint:`How often dxliving.com is cited in AI answers, from the Ahrefs snapshot data/2026-12-17.json (17 Dec reading), compared with data/2026-12-12.json (read on 12 Dec). The two readings are 5 days apart, not a full week. This is NOT an AI-answer rank (Brand Radar tracks 0 prompts). Ahrefs marks Copilot and Grok as paused.`,
+aeoList:`<li><b>45 AI responses</b> cite dxliving.com across <b>12 pages</b> — against 44 responses and 12 pages on 12 Dec. ChatGPT 19 to 23, Google AI Mode 7 to 4, the other platforms unchanged.</li> <li><b>GA4 recorded 0 AI sessions</b> this week and last.</li> <li><b>GSC — Generative AI (beta), AI features in Google Search: 601 to 462 impressions, 3 to 1 clicks.</b> The week of 29 Nov – 5 Dec had 895. home-cinema-cost-australia accounts for 302 of 462 (440 last week), 0 clicks. The one click went to contemporary-houses-a-practical-guide-upgrade.</li> <li>Backlinks 888 to 883, referring domains 856 to 852, DR still <b>0</b>; Ahrefs organic keywords 2 to 3.</li>`,
+pagesHint:`All /articles combined: <b>2,289 impressions, 5 clicks, average position 12.9</b> (last week 2,248 impressions, 6 clicks, position 12.6). <b>Up:</b> ensuite-design-australia 15 to 135 at 8.8 with 2 clicks; wine-cellar-design-australia 161 to 289 at 22.9; design-coordination-in-construction 44 to 137 at 14.3; powder-room-design-australia 7 to 73 at 7.9 with 1 click; home-sauna-design-australia 1 to 46 at 10; walk-in-wardrobe-design-australia 0 to 32 at 27.6. <b>Down:</b> home-cinema-cost-australia 687 to 504 (2 to 0 clicks); interior-design-for-property-developers 237 to 128; interior-finishes-upgrade 138 to 79; boundary-fence-height-requirements 129 to 62 (position 19.9 to 7.5 because deep queries disappeared, not a ranking gain). <b>Lost visibility:</b> home-lift-australia 14 to 0; bim-3d-4d-5d-explained 8 to 0 while its what-s-the-real-difference version went 5 to 24. Articles with clicks: ensuite 2; powder room, contemporary-houses-upgrade and architectural-visualisation-adelaide 1 each.`,
+indexPage:' (index page)',
+footer:`Sources: Google Search Console (sc-domain:dxliving.com, including the Generative AI beta report) and Google Analytics 4 (property 513249954 – DX LIVING) read directly in the browser on 21 Dec 2026 for the 13 – 19 Dec window; Ahrefs and AI citations from the snapshot data/2026-12-17.json (17 Dec reading, commit 3bacc66), compared with data/2026-12-12.json. No Supermetrics, no OpenSEO, no Ahrefs API.`,
+recs:[
+["Home-cinema article: 504 impressions, 0 clicks, and slipping", "\"home theater renovation cost\" had 326 impressions, position 2.4 to 3.3; \"media room renovation cost\" 116, position 3.1 to 3.6; the article as a whole went 2 to 0 clicks. GSC puts 302 of its impressions in Google's AI features, with 0 clicks — the AI answer is probably satisfying searchers on its own. Put an AUD price range in the title/meta, and add something an AI answer cannot summarise away (itemised price table, estimator, project photos)."],
+["Key events 0 on 112 sessions — another week", "GA4 key events were 0 this week and last. /contact had 4 views with a 1m 07s average engagement time and 1 click from Google, yet no conversion is recorded. Create a form-submit event and mark it as a key event."],
+["The room-by-room articles have reached page 1 — push them now", "ensuite-design-australia 15 to 135 impressions at 8.8 (2 clicks), powder-room-design-australia 7 to 73 at 7.9 (1 click), home-sauna-design-australia 1 to 46 at 10. They earned 3 of the 5 /articles clicks. Cross-link the three with walk-in-wardrobe (32 at 27.6), and link to them from the interiors/projects pages."],
+["Wine cellars: plenty of visibility, but on pages 2–3", "wine-cellar-design-australia 161 to 289 impressions at 22.9, 0 clicks. \"how to build a cellar in australia\" (61 at 15.8) is closest; \"wine cellar construction\" is 62 at 29.9 and \"built in wine cellar\" 60 at 39.1. Add a section that answers the how-to-build question directly (steps, cost, temperature/humidity) and internal links."],
+["Interior design for developers lost almost half its visibility", "interior-design-for-property-developers 237 to 128 impressions, position 8.5 to 9.5; \"interior design tips for developers\" 47 to 19, \"how to interior design for developers\" 54 to 34. The -upgrade copy still shows alongside it (20 at 2.9). Check the canonical/301 on both URLs and consolidate to one."],
+["Adelaide moved to page 2, but on fewer impressions", "3d-rendering-company-adelaide went from position 28.5 to 16.5 while impressions fell 139 to 106; \"3d rendering adelaide\" 19.1 to 14.4 on 34 to 17. Part of this is deep queries leaving the sample, so it is not a confirmed win. Leave the page as is, add internal links from the homepage/studio page, and re-check in two weeks."],
+["\"dx living\" 5 to 0 clicks while still around position 2", "11 impressions at 2.3 and no clicks; \"dxliving\" went from 2 to 6.4. The 5-click loss equals the whole site's drop in clicks, though the sample is small. Search \"dx living\" on Google in Australia to see what ranks above, and check the homepage title/meta."],
+["Add GSC's Generative AI report to the daily snapshot", "Ahrefs AI citations are nearly flat (44 to 45, 12 pages) and GA4 has 0 AI sessions, but GSC shows impressions in Google's AI features falling 895 to 601 to 462 over three weeks. Record this number daily, and stop overwriting old snapshots with later readings."]
+]}};
+
+/* ==================== HELPERS ==================== */
+let LANG='vi';
+const T=k=>I18N[LANG][k];
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const nf=n=>LANG==='vi'?n.toLocaleString('vi-VN'):n.toLocaleString('en-US');
+const dec=(n,d=1)=>LANG==='vi'?n.toFixed(d).replace('.',','):n.toFixed(d);
+function pct(cur,prev){if(!prev)return null;return (cur-prev)/prev*100;}
+
+function kpiCard(label,value,prev,opt={}){
+  let chg='',cls='neutralc';
+  if(opt.invert&&prev!=null){
+    const d=value-prev;
+    cls=d<0?'positive':d>0?'negative':'neutralc';
+    chg=(d>0?'+':d<0?'−':'')+dec(Math.abs(d))+T('posUnit');
+  } else if(opt.pp&&prev!=null){
+    const d=value-prev;
+    cls=d>0?'positive':d<0?'negative':'neutralc';
+    chg=(d>0?'+':d<0?'−':'')+dec(Math.abs(d))+T('ppUnit');
+  } else if(!opt.raw&&prev!=null){
+    const p=pct(value,prev);
+    cls=p>0?'positive':p<0?'negative':'neutralc';
+    chg=(p>0?'+':p<0?'−':'')+dec(Math.abs(p))+'%';
+  } else { chg=opt.note||''; }
+  const disp=opt.suffix!=null?dec(value)+opt.suffix:nf(value);
+  const prevTxt=prev!=null?(T('prevLabel')+' '+(opt.suffix!=null?dec(prev)+opt.suffix:nf(prev))):(opt.prevNote||'');
+  return `<div class="kpi"><div class="lbl">${esc(label)}</div><div class="val">${disp}</div>
+  <div class="chg ${cls}">${chg}</div><div class="prev">${esc(prevTxt)}</div></div>`;
+}
+
+function renderKPIs(){
+  document.getElementById('kpi-gsc').innerHTML=
+   kpiCard(T('kClicks'),GSC7.clicks,GSC7.clicksPrev)+
+   kpiCard(T('kImpr'),GSC7.impr,GSC7.imprPrev)+
+   kpiCard(T('kCtr'),GSC7.ctr,GSC7.ctrPrev,{suffix:'%',pp:true})+
+   kpiCard(T('kPos'),GSC7.pos,GSC7.posPrev,{suffix:'',invert:true});
+  document.getElementById('kpi-28').innerHTML=
+   kpiCard(T('kClicks28'),GSC28.clicks,GSC28.clicksPrev)+
+   kpiCard(T('kImpr28'),GSC28.impr,GSC28.imprPrev)+
+   kpiCard(T('kCtr28'),GSC28.ctr,GSC28.ctrPrev,{suffix:'%',pp:true})+
+   kpiCard(T('kPos28'),GSC28.pos,GSC28.posPrev,{suffix:'',invert:true});
+  document.getElementById('kpi-ga4').innerHTML=
+   kpiCard(T('kSessions'),GA4.sessions,null,{raw:true,note:T('sessNote'),prevNote:T('sessPrev')})+
+   kpiCard(T('kOrganic'),GA4.organic,null,{raw:true,note:T('organicNote'),prevNote:T('organicPrev')})+
+   kpiCard(T('kAi'),GA4.ai,null,{raw:true,note:T('aiNote'),prevNote:T('aiPrev')})+
+   kpiCard(T('kKey'),GA4.keyEvents,null,{raw:true,note:T('keyNote'),prevNote:T('keyPrev')});
+}
+
+/* ==================== CHARTS (SVG thuần / pure SVG) ==================== */
+function niceMax(v){if(v<=0)return 1;const p=Math.pow(10,Math.floor(Math.log10(v)));const n=v/p;
+  const s=n<=1?1:n<=1.5?1.5:n<=2?2:n<=3?3:n<=4?4:n<=5?5:n<=7.5?7.5:10;return s*p;}
+function legend(items){return '<div class="legend">'+items.map(i=>
+  `<span><i style="background:${i.c}"></i>${esc(i.t)}</span>`).join('')+'</div>';}
+
+function comboChart(el,rows){
+  const W=760,H=300,mL=44,mR=46,mT=14,mB=52;
+  const iw=W-mL-mR, ih=H-mT-mB;
+  const maxI=niceMax(Math.max(...rows.map(r=>r[2])));
+  const maxC=niceMax(Math.max(...rows.map(r=>r[1])));
+  const bw=iw/rows.length, bar=bw*0.62;
+  let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(T('c1t'))}">`;
+  for(let i=0;i<=4;i++){const y=mT+ih-ih*i/4;
+    s+=`<line class="grid" x1="${mL}" y1="${y}" x2="${mL+iw}" y2="${y}"/>`;
+    s+=`<text class="axis" x="${mL-7}" y="${y+3.5}" text-anchor="end">${Math.round(maxC*i/4)}</text>`;
+    s+=`<text class="axis" x="${mL+iw+7}" y="${y+3.5}">${Math.round(maxI*i/4)}</text>`;}
+  rows.forEach((r,i)=>{const h=ih*r[2]/maxI;const x=mL+i*bw+(bw-bar)/2;
+    s+=`<rect x="${x.toFixed(1)}" y="${(mT+ih-h).toFixed(1)}" width="${bar.toFixed(1)}" height="${Math.max(h,0).toFixed(1)}" fill="#4C72B0" opacity=".28" rx="2"><title>${esc(r[0])}: ${r[2]} ${esc(T('kImpr').toLowerCase())}</title></rect>`;});
+  const pts=rows.map((r,i)=>[mL+i*bw+bw/2, mT+ih-ih*r[1]/maxC]);
+  s+=`<polyline fill="none" stroke="#DD8452" stroke-width="2.2" stroke-linejoin="round" points="${pts.map(p=>p[0].toFixed(1)+','+p[1].toFixed(1)).join(' ')}"/>`;
+  pts.forEach((p,i)=>{s+=`<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="2.8" fill="#DD8452"><title>${esc(rows[i][0])}: ${rows[i][1]} ${esc(T('kClicks').toLowerCase())}</title></circle>`;});
+  rows.forEach((r,i)=>{if(i%2)return;const x=mL+i*bw+bw/2;
+    s+=`<text class="axis" transform="translate(${x.toFixed(1)},${mT+ih+13}) rotate(-45)" text-anchor="end">${esc(r[0])}</text>`;});
+  s+=`<text class="axlab" x="${mL}" y="${mT-3}" text-anchor="middle">${esc(T('axClicks'))}</text>`;
+  s+=`<text class="axlab" x="${mL+iw}" y="${mT-3}" text-anchor="middle">${esc(T('axImpr'))}</text>`;
+  s+='</svg>';
+  el.innerHTML=legend([{c:'#4C72B0',t:T('lgImpr')},{c:'#DD8452',t:T('lgClicks')}])+s;
+}
+
+function barChart(el,rows,color){
+  const W=560,H=280,mL=40,mR=12,mT=22,mB=34;
+  const iw=W-mL-mR, ih=H-mT-mB;
+  const max=niceMax(Math.max(...rows.map(r=>r[1])));
+  const bw=iw/rows.length, bar=Math.min(bw*0.6,54);
+  let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(T('c2t'))}">`;
+  for(let i=0;i<=4;i++){const y=mT+ih-ih*i/4;
+    s+=`<line class="grid" x1="${mL}" y1="${y}" x2="${mL+iw}" y2="${y}"/>`;
+    s+=`<text class="axis" x="${mL-7}" y="${y+3.5}" text-anchor="end">${Math.round(max*i/4)}</text>`;}
+  rows.forEach((r,i)=>{const h=ih*r[1]/max;const x=mL+i*bw+(bw-bar)/2;const y=mT+ih-h;
+    s+=`<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${bar.toFixed(1)}" height="${Math.max(h,0).toFixed(1)}" fill="${color}" rx="3"><title>${esc(r[0])}: ${r[1]}</title></rect>`;
+    s+=`<text class="dlbl" x="${(x+bar/2).toFixed(1)}" y="${(y-5).toFixed(1)}" text-anchor="middle">${r[1]}</text>`;
+    s+=`<text class="axis" x="${(mL+i*bw+bw/2).toFixed(1)}" y="${mT+ih+15}" text-anchor="middle">${esc(r[0])}</text>`;});
+  s+='</svg>';el.innerHTML=s;
+}
+
+function donutChart(el,rows){
+  const S=250,cx=125,cy=125,rO=100,rI=60;
+  const total=rows.reduce((a,r)=>a+r[1],0);
+  let a0=-Math.PI/2,s=`<svg viewBox="0 0 ${S} ${S}" role="img" aria-label="${esc(T('c3t'))}">`;
+  rows.forEach((r,i)=>{
+    const ang=r[1]/total*Math.PI*2, a1=a0+ang, big=ang>Math.PI?1:0;
+    const p=(rr,a)=>[(cx+rr*Math.cos(a)).toFixed(2),(cy+rr*Math.sin(a)).toFixed(2)];
+    const [x0,y0]=p(rO,a0),[x1,y1]=p(rO,a1),[x2,y2]=p(rI,a1),[x3,y3]=p(rI,a0);
+    s+=`<path d="M${x0},${y0} A${rO},${rO} 0 ${big},1 ${x1},${y1} L${x2},${y2} A${rI},${rI} 0 ${big},0 ${x3},${y3} Z" fill="${COLORS[i%COLORS.length]}" stroke="#fff" stroke-width="2"><title>${esc(r[0])}: ${r[1]} (${dec(r[1]/total*100)}%)</title></path>`;
+    if(r[1]/total>0.05){const [lx,ly]=p((rO+rI)/2,a0+ang/2);
+      s+=`<text x="${lx}" y="${+ly+4}" text-anchor="middle" style="font-size:12px;font-weight:700;fill:#fff">${r[1]}</text>`;}
+    a0=a1;});
+  s+=`<text x="${cx}" y="${cy-2}" text-anchor="middle" style="font-size:24px;font-weight:700;fill:#1b1c20">${total}</text>`;
+  s+=`<text x="${cx}" y="${cy+16}" text-anchor="middle" style="font-size:11px;fill:#6b7280">${esc(T('sessionsWord'))}</text></svg>`;
+  el.innerHTML=legend(rows.map((r,i)=>({c:COLORS[i%COLORS.length],t:`${r[0]} — ${r[1]} (${dec(r[1]/total*100)}%)`})))+
+    `<div style="max-width:280px;margin:0 auto">${s}</div>`;
+}
+
+function groupedBarChart(el,rows){
+  const n=rows.length,rowH=30,mT=10,mB=26,mL=232,mR=44,W=760;
+  const H=mT+mB+n*rowH, iw=W-mL-mR;
+  const max=niceMax(Math.max(...rows.map(r=>Math.max(r[1],r[2]))));
+  let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(T('c4t'))}">`;
+  for(let i=0;i<=4;i++){const x=mL+iw*i/4;
+    s+=`<line class="grid" x1="${x}" y1="${mT}" x2="${x}" y2="${mT+n*rowH}"/>`;
+    s+=`<text class="axis" x="${x}" y="${mT+n*rowH+15}" text-anchor="middle">${Math.round(max*i/4)}</text>`;}
+  rows.forEach((r,i)=>{
+    const y=mT+i*rowH, h=9;
+    const w1=iw*r[1]/max, w2=iw*r[2]/max;
+    s+=`<text class="axis" x="${mL-8}" y="${y+rowH/2+3}" text-anchor="end" style="font-size:10px;fill:#374151">${esc(r[0].length>36?r[0].slice(0,34)+'…':r[0])}</text>`;
+    s+=`<rect x="${mL}" y="${y+4}" width="${Math.max(w1,0).toFixed(1)}" height="${h}" fill="#4C72B0" rx="2"><title>${esc(T('lgThis'))}: ${r[1]}</title></rect>`;
+    s+=`<rect x="${mL}" y="${y+15}" width="${Math.max(w2,0).toFixed(1)}" height="${h}" fill="#c3cad6" rx="2"><title>${esc(T('lgPrev'))}: ${r[2]}</title></rect>`;
+    s+=`<text class="dlbl" x="${(mL+Math.max(w1,w2)+6).toFixed(1)}" y="${y+rowH/2+3.5}">${r[1]} / ${r[2]}</text>`;});
+  s+='</svg>';
+  el.innerHTML=legend([{c:'#4C72B0',t:T('lgThis')},{c:'#c3cad6',t:T('lgPrev')}])+s;
+}
+
+function renderCharts(){
+  comboChart(document.getElementById('chartDaily'),DAILY);
+  barChart(document.getElementById('chartArticles'),ART_DAILY,'#55A868');
+  donutChart(document.getElementById('chartChannel'),CHANNELS);
+  groupedBarChart(document.getElementById('chartQueries'),
+    QUERIES.filter(q=>q[3]>0).slice(0,12).map(q=>[q[0],q[3],q[4]]));
+}
+
+/* ==================== TABLES ==================== */
+function arrowPos(cur,prev){
+  if(cur==null||prev==null)return '<span class="neutralc">—</span>';
+  const d=cur-prev;
+  if(Math.abs(d)<0.05)return '<span class="neutralc">→ '+dec(0)+'</span>';
+  return d<0?`<span class="positive">▲ ${dec(Math.abs(d))}</span>`:`<span class="negative">▼ ${dec(d)}</span>`;
+}
+function arrowNum(cur,prev){
+  const d=cur-prev;
+  if(d===0)return '<span class="neutralc">0</span>';
+  return d>0?`<span class="positive">+${d}</span>`:`<span class="negative">${d}</span>`;
+}
+function buildTable(el,cols,rows,sortIdx){
+  let dir=-1,idx=sortIdx;
+  function draw(){
+    const sorted=[...rows].sort((a,b)=>{
+      const x=a.sort[idx],y=b.sort[idx];
+      if(x==null)return 1; if(y==null)return -1;
+      return x<y?-dir:x>y?dir:0;
+    });
+    el.innerHTML='<thead><tr>'+cols.map((c,i)=>
+      `<th class="${c.num?'num':''}" data-i="${i}">${esc(c.label)}${i===idx?(dir===-1?' ▼':' ▲'):''}</th>`).join('')+'</tr></thead><tbody>'+
+      sorted.map(r=>'<tr>'+r.cells.map((c,i)=>`<td class="${cols[i].num?'num':''}">${c}</td>`).join('')+'</tr>').join('')+'</tbody>';
+    el.querySelectorAll('th').forEach(th=>th.onclick=()=>{
+      const i=+th.dataset.i; if(i===idx)dir=-dir; else{idx=i;dir=-1;} draw();
+    });
+  }
+  draw();
+}
+
+let currentFilter='all';
+
+function renderTables(){
+  // Tracked
+  buildTable(document.getElementById('tblTracked'),
+   [{label:T('thTracked')},{label:T('thStatus')},{label:T('thPos7'),num:true},{label:T('thPosDelta'),num:true},{label:T('thImpr'),num:true},{label:T('thClicks'),num:true}],
+   TRACKED.map(t=>({
+     sort:[t[0],t[1],t[4]==null?999:t[4],t[4]==null?0:(t[4]-t[5]),t[3],t[2]],
+     cells:[esc(t[0]),
+       t[1]==='branded'?`<span class="tag brand">${T('tagBrand')}</span>`:t[1]==='lost'?`<span class="tag risk">${T('tagNew')}</span>`:`<span class="tag none">${T('tagNone')}</span>`,
+       t[4]==null?'—':dec(t[4]),
+       arrowPos(t[4],t[5]),
+       nf(t[3]),nf(t[2])]
+   })),4);
+
+  // Queries
+  const qRows=QUERIES.map(q=>{
+    const brand=/dxliving|dx living/i.test(q[0]);
+    const lost=q[3]===0&&q[4]>0;
+    const op=!brand&&q[3]>0&&q[5]!=null&&q[5]>=5&&q[5]<=20;
+    const up=q[3]>q[4], down=q[3]<q[4]&&q[3]>0;
+    let tags=[];
+    if(brand)tags.push(`<span class="tag brand">${T('tagBrand')}</span>`);
+    if(op)tags.push(`<span class="tag op">${T('tagOp')}</span>`);
+    if(lost)tags.push(`<span class="tag risk">${T('tagLost')}</span>`);
+    else if(up)tags.push(`<span class="tag win">${T('tagUp')}</span>`);
+    return {f:{all:1,op:op?1:0,up:up?1:0,down:down?1:0,lost:lost?1:0},
+      sort:[q[0],q[3],q[3]-q[4],q[5]==null?999:q[5],q[1],0],
+      cells:[esc(q[0])+' '+tags.join(' '),nf(q[3]),arrowNum(q[3],q[4]),
+        q[5]==null?'—':dec(q[5]),arrowPos(q[5],q[6]),nf(q[1])]};
+  });
+  const qCols=[{label:T('thQuery')},{label:T('thImpr'),num:true},{label:T('thImprDelta'),num:true},{label:T('thPos'),num:true},{label:T('thPosD'),num:true},{label:T('thClicks'),num:true}];
+  buildTable(document.getElementById('tblQueries'),qCols,qRows.filter(r=>r.f[currentFilter]),1);
+
+  // Pages
+  buildTable(document.getElementById('tblPages'),
+   [{label:T('thPage')},{label:T('thImpr'),num:true},{label:T('thImprD'),num:true},{label:T('thClicks'),num:true},{label:T('thCtr'),num:true},{label:T('thPos'),num:true},{label:T('thPosD'),num:true}],
+   PAGES.map(p=>({
+     sort:[p[0],p[3],p[3]-p[4],p[1],p[3]?p[1]/p[3]:0,p[5]==null?999:p[5],0],
+     cells:[(/^stage\./.test(p[0])?`<span class="tag risk">${T('tagStage')}</span> `:'')+esc(p[0])+(p[7]?T(p[7]):''),
+       nf(p[3]),arrowNum(p[3],p[4]),nf(p[1]),
+       dec(p[3]?p[1]/p[3]*100:0)+'%',
+       p[5]==null?'—':dec(p[5]),arrowPos(p[5],p[6])]
+   })),1);
+
+  // Source / medium
+  buildTable(document.getElementById('tblSrc'),
+   [{label:T('thSource')},{label:T('thSessions'),num:true},{label:T('thPctTotal'),num:true},{label:T('thChannel')}],
+   SRC.map(s=>({sort:[s[0],s[1],s[1],s[3]],
+     cells:[(/ai-assistant/.test(s[0])?'<span class="tag op">AI</span> ':'')+esc(s[0]),nf(s[1]),dec(s[2],2)+'%',esc(s[3])]})),1);
+}
+
+function renderRecs(){
+  document.getElementById('recList').innerHTML=I18N[LANG].recs.map((r,i)=>
+   `<li><span class="pri p${REC_PRI[i]}">P${REC_PRI[i]}</span><b>${esc(r[0])}</b><span class="why">${esc(r[1])}</span></li>`).join('');
+}
+
+/* ==================== WEEK PICKER ====================
+   Cùng bất biến với báo cáo ngày: bộ chọn ĐIỀU HƯỚNG, không tính lại số.
+   Same invariant as the daily report: the picker NAVIGATES, it never recomputes. */
+const THIS_WEEK='2026-12-19';                       // id tuần = ngày kết thúc / week id = end date
+let WEEKS=[{"id": "2026-12-19", "vi": "13–19/12/2026", "en": "13 – 19 Dec 2026"}, {"id": "2026-12-04", "vi": "28/11–04/12/2026", "en": "28 Nov – 4 Dec 2026"}, {"id": "2026-11-21", "vi": "15–21/11/2026", "en": "15 – 21 Nov 2026"}, {"id": "2026-11-20", "vi": "14–20/11/2026", "en": "14 – 20 Nov 2026"}, {"id": "2026-11-13", "vi": "7–13/11/2026", "en": "7 – 13 Nov 2026"}, {"id": "2026-10-16", "vi": "10–16/10/2026", "en": "10 – 16 Oct 2026"}, {"id": "2026-10-09", "vi": "03–09/10/2026", "en": "3 – 9 Oct 2026"}, {"id": "2026-10-02", "vi": "26/09–02/10/2026", "en": "26 Sep – 2 Oct 2026"}, {"id": "2026-09-25", "vi": "19–25/09/2026", "en": "19–25 Sep 2026"}, {"id": "2026-09-18", "vi": "12–18/09/2026", "en": "12–18 Sep 2026"}, {"id": "2026-09-11", "vi": "05–11/09/2026", "en": "5–11 Sep 2026"}, {"id": "2026-09-04", "vi": "29/08–04/09/2026", "en": "29 Aug – 4 Sep 2026"}, {"id": "2026-08-28", "vi": "22–28/08/2026", "en": "22–28 Aug 2026"}, {"id": "2026-08-22", "vi": "16–22/08/2026", "en": "16–22 Aug 2026"}];  // fallback khi fetch lỗi
+
+function gotoWeek(id){
+  if(!id||id===THIS_WEEK)return;
+  location.href=id+'.html';
+}
+function renderPicker(){
+  const sel=document.getElementById('weekSel'),meta=document.getElementById('weekMeta');
+  if(!sel)return;
+  const ids=WEEKS.map(w=>w.id).sort(),st=w=>w.start||(()=>{const d=new Date(w.id+'T00:00:00Z');d.setUTCDate(d.getUTCDate()-6);return d.toISOString().slice(0,10)})();
+  sel.dataset.value=THIS_WEEK;sel.dataset.max=ids[ids.length-1];sel.dataset.min=st(WEEKS.find(w=>w.id===ids[0])||{id:ids[0]});
+  if(window.dxCal)dxCal(sel);
+  sel.dxPick=v=>{const w=WEEKS.find(w=>st(w)<=v&&v<=w.id)||WEEKS.slice().sort((a,b)=>a.id.localeCompare(b.id)).find(w=>w.id>=v)||WEEKS[0];if(w.id===THIS_WEEK){sel.dataset.value=THIS_WEEK;sel.textContent=(LANG==='vi'?w.vi:w.en);return;}gotoWeek(w.id)};
+  { const w=WEEKS.find(w=>w.id===THIS_WEEK); if(w) sel.textContent=(LANG==='vi'?w.vi:w.en); }
+  const n=WEEKS.length;
+  meta.textContent=`${n} ${n===1?T('weekOnly'):T('weeksStored')} · ${T('latestWord')}: `+
+    (LANG==='vi'?WEEKS[0].vi:WEEKS[0].en)+' — '+T('pickNote');
+}
+(async()=>{
+  try{
+    const r=await fetch('index.json',{cache:'no-store'});
+    if(!r.ok)return;
+    const j=await r.json();
+    if(Array.isArray(j.weeks)&&j.weeks.length){
+      WEEKS=j.weeks.slice().sort((a,b)=>b.id.localeCompare(a.id));
+      renderPicker();
+    }
+  }catch(e){/* mở từ ổ đĩa hoặc chưa có manifest — giữ fallback */}
+})();
+
+/* ==================== LANGUAGE ==================== */
+function setLang(l){
+  LANG=l;
+  document.documentElement.lang=l;
+  document.title=T('docTitle');
+  document.querySelectorAll('[data-t]').forEach(e=>{e.textContent=T(e.dataset.t);});
+  document.querySelectorAll('[data-html]').forEach(e=>{e.innerHTML=T(e.dataset.html);});
+  document.getElementById('btn-vi').classList.toggle('active',l==='vi');
+  document.getElementById('btn-en').classList.toggle('active',l==='en');
+  document.body.classList.toggle('lang-vi',l==='vi');
+  document.body.classList.toggle('lang-en',l==='en');
+  try{localStorage.setItem('dxl-lang-v2',l);}catch(e){}
+  renderKPIs();renderCharts();renderTables();renderRecs();renderPicker();renderAI();
+}
+
+document.querySelectorAll('#qTabs button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('#qTabs button').forEach(x=>x.classList.remove('active'));
+  b.classList.add('active');currentFilter=b.dataset.f;renderTables();
+});
+
+let saved='vi';
+try{saved='en';}catch(e){}
+setLang(saved==='en'?'en':'vi');
+</script>
+</body>
+</html>
