@@ -1,6 +1,6 @@
 {
  "description": "Lịch sử snapshot dữ liệu SEO theo ngày / Daily SEO data snapshot history. Mỗi ngày một file data/YYYY-MM-DD.json + bản HTML đóng băng archive/YYYY-MM-DD.html.",
- "latest": "2026-12-23",
+ "latest": "2026-12-25",
  "site": "dxliving.com",
  "snapshots": [
   {
@@ -312,424 +312,431 @@
    "report": "archive/2026-09-24.html"
   },
   {
-   "date": "2026-09-25",
    "data": "data/2026-09-25.json",
-   "report": "archive/2026-09-25.html",
+   "date": "2026-09-25",
+   "label_en": "RE-RUN · One-day step · GSC 26 Aug–22 Sep: clicks held at 34, impressions 1,087 to 1,034, position 31.1 to 29.1 (9 weak queries left the table), the DAYS tab is now stored as day-grain; GA4 28 Aug–24 Sep: key events 1 to 3 but engagement 36.87% to 33.90%, and Session source/medium WAS read this time (the earlier publish left it null); Ahrefs spam almost stopped (+2/+2), AI-cited pages 8 to 9; URLs absent from sitemap 2 to 0, hub-only articles 25 to 23; the /articles overlay is on day 29",
    "label_vi": "RE-RUN · Bước một ngày · GSC 26/8–22/9: click giữ 34, impressions 1.087 → 1.034, vị trí 31,1 → 29,1 (do 9 truy vấn yếu rời bảng), tab DAYS nay lưu theo ngày; GA4 28/8–24/9: key event 1 → 3 nhưng tương tác 36,87% → 33,90%, và bảng Session source/medium lần này ĐỌC ĐƯỢC (lần đăng trước để null); Ahrefs spam gần như dừng (+2/+2), trang được AI trích dẫn 8 → 9; URL ngoài sitemap 2 → 0, bài chỉ qua hub 25 → 23; lớp phủ /articles ngày thứ 29",
-   "label_en": "RE-RUN · One-day step · GSC 26 Aug–22 Sep: clicks held at 34, impressions 1,087 to 1,034, position 31.1 to 29.1 (9 weak queries left the table), the DAYS tab is now stored as day-grain; GA4 28 Aug–24 Sep: key events 1 to 3 but engagement 36.87% to 33.90%, and Session source/medium WAS read this time (the earlier publish left it null); Ahrefs spam almost stopped (+2/+2), AI-cited pages 8 to 9; URLs absent from sitemap 2 to 0, hub-only articles 25 to 23; the /articles overlay is on day 29"
+   "report": "archive/2026-09-25.html"
   },
   {
-   "date": "2026-09-26",
    "data": "data/2026-09-26.json",
-   "report": "archive/2026-09-26.html",
+   "date": "2026-09-26",
+   "label_en": "Audit Health 93→95 · hub-only articles 23→0 and FAQPage 73→82 of 95 (86.3%) · clicks pinned at 34 for a fourth scan, impressions 1,034→1,013, position 29.1→28.0 · GA4 sessions 584→558 but engagement 33.90%→34.59%, key events held at 3 · AI citations 12→14 · /articles overlay day 30",
    "label_vi": "Health audit 93→95 · bài chỉ vào được qua hub 23→0 và FAQPage 73→82/95 (86,3%) · click ghim 34 lần thứ tư, impressions 1.034→1.013, vị trí 29,1→28,0 · GA4 sessions 584→558 nhưng tương tác 33,90%→34,59%, key event giữ 3 · trích dẫn AI 12→14 · lớp phủ /articles ngày thứ 30",
-   "label_en": "Audit Health 93→95 · hub-only articles 23→0 and FAQPage 73→82 of 95 (86.3%) · clicks pinned at 34 for a fourth scan, impressions 1,034→1,013, position 29.1→28.0 · GA4 sessions 584→558 but engagement 33.90%→34.59%, key events held at 3 · AI citations 12→14 · /articles overlay day 30"
+   "report": "archive/2026-09-26.html"
   },
   {
-   "date": "2026-09-28",
    "data": "data/2026-09-28.json",
-   "report": "archive/2026-09-28.html",
+   "date": "2026-09-28",
+   "label_en": "Clicks 34→31 · position 26.6 · +44 spam backlinks · AI citations 17",
    "label_vi": "Click 34→31 · vị trí 26,6 · backlink rác +44 · trích dẫn AI 17",
-   "label_en": "Clicks 34→31 · position 26.6 · +44 spam backlinks · AI citations 17"
+   "report": "archive/2026-09-28.html"
   },
   {
-   "date": "2026-09-29",
    "data": "data/2026-09-29.json",
-   "report": "archive/2026-09-29.html",
+   "date": "2026-09-29",
+   "label_en": "/articles overlay removed after 32 days · GSC 32 clicks / 1,051 impressions / position 26.0 · AI visibility 30 → 28",
    "label_vi": "Lớp phủ /articles đã gỡ sau 32 ngày · GSC 32 click / 1.051 impression / vị trí 26,0 · AI visibility 30 → 28",
-   "label_en": "/articles overlay removed after 32 days · GSC 32 clicks / 1,051 impressions / position 26.0 · AI visibility 30 → 28"
+   "report": "archive/2026-09-29.html"
   },
   {
-   "date": "2026-09-30",
    "data": "data/2026-09-30.json",
-   "report": "archive/2026-09-30.html",
+   "date": "2026-09-30",
+   "label_en": "30 Sep 2026 — GSC 31 Aug→27 Sep · GA4 2 Sep→29 Sep",
    "label_vi": "30/09/2026 — GSC 31/08→27/09 · GA4 02/09→29/09",
-   "label_en": "30 Sep 2026 — GSC 31 Aug→27 Sep · GA4 2 Sep→29 Sep"
+   "report": "archive/2026-09-30.html"
   },
   {
-   "date": "2026-10-01",
    "data": "data/2026-10-01.json",
-   "report": "archive/2026-10-01.html",
+   "date": "2026-10-01",
+   "label_en": "1 Oct 2026 — GSC & GA4 not readable (Google sign-out); Ahrefs + origin crawl read live",
    "label_vi": "1/10/2026 — GSC & GA4 không đọc được (Google đăng xuất); Ahrefs + crawl gốc đọc trực tiếp",
-   "label_en": "1 Oct 2026 — GSC & GA4 not readable (Google sign-out); Ahrefs + origin crawl read live"
+   "report": "archive/2026-10-01.html"
   },
   {
-   "date": "2026-10-02",
    "data": "data/2026-10-02.json",
-   "report": "archive/2026-10-02.html",
+   "date": "2026-10-02",
+   "label_en": "2 Oct 2026 — GSC 1 Sep→28 Sep · GA4 4 Sep→1 Oct (Google signed back in, two-day step)",
    "label_vi": "2/10/2026 — GSC 01/09→28/09 · GA4 04/09→01/10 (Google đăng nhập lại, bước hai ngày)",
-   "label_en": "2 Oct 2026 — GSC 1 Sep→28 Sep · GA4 4 Sep→1 Oct (Google signed back in, two-day step)"
+   "report": "archive/2026-10-02.html"
   },
   {
-   "date": "2026-10-03",
    "data": "data/2026-10-03.json",
-   "report": "archive/2026-10-03.html",
+   "date": "2026-10-03",
+   "label_en": "3 Oct 2026 — GSC 2 Sep→29 Sep · GA4 5 Sep→2 Oct (every source readable, one-day step; FAQPage 95/95, faster TTFB)",
    "label_vi": "3/10/2026 — GSC 02/09→29/09 · GA4 05/09→02/10 (mọi nguồn đọc được, bước một ngày; FAQPage 95/95, TTFB nhanh hơn)",
-   "label_en": "3 Oct 2026 — GSC 2 Sep→29 Sep · GA4 5 Sep→2 Oct (every source readable, one-day step; FAQPage 95/95, faster TTFB)"
+   "report": "archive/2026-10-03.html"
   },
   {
-   "date": "2026-10-05",
    "data": "data/2026-10-05.json",
-   "report": "archive/2026-10-05.html",
+   "date": "2026-10-05",
+   "label_en": "Update 5 Oct 2026 (two-day step from 3 Oct): GSC 22 clicks / 778 impressions, GA4 597 sessions",
    "label_vi": "Cập nhật 05/10/2026 (bước 2 ngày từ 03/10): GSC 22 click / 778 hiển thị, GA4 597 phiên",
-   "label_en": "Update 5 Oct 2026 (two-day step from 3 Oct): GSC 22 clicks / 778 impressions, GA4 597 sessions"
+   "report": "archive/2026-10-05.html"
   },
   {
-   "date": "2026-10-06",
    "data": "data/2026-10-06.json",
-   "report": "archive/2026-10-06.html",
+   "date": "2026-10-06",
+   "label_en": "Update 6 Oct 2026 (one-day step from 5 Oct): GSC 22 clicks / 763 impressions, GA4 599 sessions",
    "label_vi": "Cập nhật 06/10/2026 (bước 1 ngày từ 05/10): GSC 22 click / 763 hiển thị, GA4 599 phiên",
-   "label_en": "Update 6 Oct 2026 (one-day step from 5 Oct): GSC 22 clicks / 763 impressions, GA4 599 sessions"
+   "report": "archive/2026-10-06.html"
   },
   {
-   "date": "2026-10-07",
    "data": "data/2026-10-07.json",
-   "report": "archive/2026-10-07.html",
+   "date": "2026-10-07",
+   "label_en": "Update 7 Oct 2026 (one-day step from 6 Oct): GSC 22 clicks / 748 impressions, GA4 600 sessions",
    "label_vi": "Cập nhật 07/10/2026 (bước 1 ngày từ 06/10): GSC 22 click / 748 hiển thị, GA4 600 phiên",
-   "label_en": "Update 7 Oct 2026 (one-day step from 6 Oct): GSC 22 clicks / 748 impressions, GA4 600 sessions"
+   "report": "archive/2026-10-07.html"
   },
   {
-   "date": "2026-10-08",
    "data": "data/2026-10-08.json",
-   "report": "archive/2026-10-08.html",
+   "date": "2026-10-08",
+   "label_en": "8 Oct update: GSC window did not slide (22 clicks, 748 impr.), GA4 616 sessions, indexed 91/143, AI 12 responses, RD 881",
    "label_vi": "Cập nhật 8/10: GSC không trượt (22 click, 748 impr.), GA4 616 phiên, indexed 91/143, AI 12 phản hồi, RD 881",
-   "label_en": "8 Oct update: GSC window did not slide (22 clicks, 748 impr.), GA4 616 sessions, indexed 91/143, AI 12 responses, RD 881"
+   "report": "archive/2026-10-08.html"
   },
   {
-   "date": "2026-10-09",
    "data": "data/2026-10-09.json",
-   "report": "archive/2026-10-09.html",
+   "date": "2026-10-09",
+   "label_en": "9 Oct update: GSC 19 clicks, position 14.6; GA4 635 sessions; template link gone",
    "label_vi": "Cập nhật 9/10: GSC 19 click, vị trí 14,6; GA4 635 phiên; liên kết template biến mất",
-   "label_en": "9 Oct update: GSC 19 clicks, position 14.6; GA4 635 sessions; template link gone"
+   "report": "archive/2026-10-09.html"
   },
   {
-   "date": "2026-10-12",
    "data": "data/2026-10-12.json",
-   "report": "archive/2026-10-12.html",
+   "date": "2026-10-12",
+   "label_en": "12 Oct: GSC 22 clicks, 673 impressions; GA4 644 sessions; Ahrefs RD 881, AI 13; Site Audit 99",
    "label_vi": "12/10: GSC 22 click, 673 impression; GA4 644 phiên; Ahrefs RD 881, AI 13; Site Audit 99",
-   "label_en": "12 Oct: GSC 22 clicks, 673 impressions; GA4 644 sessions; Ahrefs RD 881, AI 13; Site Audit 99"
+   "report": "archive/2026-10-12.html"
   },
   {
-   "date": "2026-10-13",
    "data": "data/2026-10-13.json",
-   "report": "archive/2026-10-13.html",
+   "date": "2026-10-13",
+   "label_en": "13 Oct: GSC 24 clicks, 673 impressions; GA4 660 sessions; Ahrefs RD 881, AI 14; indexed 87/146; internal links 2,711",
    "label_vi": "13/10: GSC 24 click, 673 impression; GA4 660 phiên; Ahrefs RD 881, AI 14; indexed 87/146; liên kết nội bộ 2.711",
-   "label_en": "13 Oct: GSC 24 clicks, 673 impressions; GA4 660 sessions; Ahrefs RD 881, AI 14; indexed 87/146; internal links 2,711"
+   "report": "archive/2026-10-13.html"
   },
   {
-   "date": "2026-10-14",
    "data": "data/2026-10-14.json",
-   "report": "archive/2026-10-14.html",
+   "date": "2026-10-14",
+   "label_en": "14 Oct 2026",
    "label_vi": "14/10/2026",
-   "label_en": "14 Oct 2026"
+   "report": "archive/2026-10-14.html"
   },
   {
-   "date": "2026-10-15",
    "data": "data/2026-10-15.json",
-   "report": "archive/2026-10-15.html",
+   "date": "2026-10-15",
+   "label_en": "15 Oct: GSC 25 clicks, 730 impressions; GA4 683 sessions, 9 key events; Ahrefs RD 877, AI 14; indexed 87/146; internal links 2,690",
    "label_vi": "15/10: GSC 25 click, 730 impression; GA4 683 phiên, 9 key event; Ahrefs RD 877, AI 14; indexed 87/146; liên kết nội bộ 2.690",
-   "label_en": "15 Oct: GSC 25 clicks, 730 impressions; GA4 683 sessions, 9 key events; Ahrefs RD 877, AI 14; indexed 87/146; internal links 2,690"
+   "report": "archive/2026-10-15.html"
   },
   {
-   "date": "2026-10-16",
    "data": "data/2026-10-16.json",
-   "report": "archive/2026-10-16.html",
+   "date": "2026-10-16",
+   "label_en": "GSC 25 clicks · 707 impressions · GA4 706 sessions · 118/118 pages under 1 s",
    "label_vi": "GSC 25 click · 707 impression · GA4 706 phiên · 118/118 trang dưới 1 giây",
-   "label_en": "GSC 25 clicks · 707 impressions · GA4 706 sessions · 118/118 pages under 1 s"
+   "report": "archive/2026-10-16.html"
   },
   {
-   "date": "2026-10-18",
    "data": "data/2026-10-18.json",
-   "report": "archive/2026-10-18.html",
+   "date": "2026-10-18",
+   "label_en": "AI Visibility 30 · GSC 26 clicks / 816 impressions",
    "label_vi": "AI Visibility 30 · GSC 26 click / 816 impression",
-   "label_en": "AI Visibility 30 · GSC 26 clicks / 816 impressions"
+   "report": "archive/2026-10-18.html"
   },
   {
-   "date": "2026-10-20",
    "data": "data/2026-10-20.json",
-   "report": "archive/2026-10-20.html",
+   "date": "2026-10-20",
+   "label_en": "GSC 26 clicks · 951 impressions · GA4 673 sessions · AI 18 responses",
    "label_vi": "GSC 26 click · 951 impression · GA4 673 phiên · AI 18 phản hồi",
-   "label_en": "GSC 26 clicks · 951 impressions · GA4 673 sessions · AI 18 responses"
+   "report": "archive/2026-10-20.html"
   },
   {
-   "date": "2026-10-21",
    "data": "data/2026-10-21.json",
-   "report": "archive/2026-10-21.html",
+   "date": "2026-10-21",
+   "label_en": "GSC 28 clicks · 1,017 impressions · GA4 669 sessions · AI 19 responses",
    "label_vi": "GSC 28 click · 1.017 impression · GA4 669 phiên · AI 19 phản hồi",
-   "label_en": "GSC 28 clicks · 1,017 impressions · GA4 669 sessions · AI 19 responses"
+   "report": "archive/2026-10-21.html"
   },
   {
-   "date": "2026-10-22",
    "data": "data/2026-10-22.json",
-   "report": "archive/2026-10-22.html",
+   "date": "2026-10-22",
+   "label_en": "GSC 29 clicks · 1,174 impressions · GA4 672 sessions · AI 21 responses",
    "label_vi": "GSC 29 click · 1.174 impression · GA4 672 phiên · AI 21 phản hồi",
-   "label_en": "GSC 29 clicks · 1,174 impressions · GA4 672 sessions · AI 21 responses"
+   "report": "archive/2026-10-22.html"
   },
   {
-   "date": "2026-10-23",
    "data": "data/2026-10-23.json",
-   "report": "archive/2026-10-23.html",
+   "date": "2026-10-23",
+   "label_en": "GSC 28 clicks · 1,231 impressions · GA4 668 sessions · AI 22 responses",
    "label_vi": "GSC 28 click · 1.231 impression · GA4 668 phiên · AI 22 phản hồi",
-   "label_en": "GSC 28 clicks · 1,231 impressions · GA4 668 sessions · AI 22 responses"
+   "report": "archive/2026-10-23.html"
   },
   {
-   "date": "2026-10-26",
    "data": "data/2026-10-26.json",
-   "report": "archive/2026-10-26.html",
+   "date": "2026-10-26",
+   "label_en": "GSC 24 clicks · 1,411 impressions · GA4 699 sessions · AI 26 responses",
    "label_vi": "GSC 24 click · 1.411 impression · GA4 699 phiên · AI 26 phản hồi",
-   "label_en": "GSC 24 clicks · 1,411 impressions · GA4 699 sessions · AI 26 responses"
+   "report": "archive/2026-10-26.html"
   },
   {
-   "date": "2026-10-27",
    "data": "data/2026-10-27.json",
-   "report": "archive/2026-10-27.html",
+   "date": "2026-10-27",
+   "label_en": "GSC 23 clicks · 1,424 impressions · GA4 689 sessions · AI 29 responses · 2 new articles",
    "label_vi": "GSC 23 click · 1.424 impression · GA4 689 phiên · AI 29 phản hồi · 2 bài mới",
-   "label_en": "GSC 23 clicks · 1,424 impressions · GA4 689 sessions · AI 29 responses · 2 new articles"
+   "report": "archive/2026-10-27.html"
   },
   {
-   "date": "2026-10-28",
    "data": "data/2026-10-28.json",
-   "report": "archive/2026-10-28.html",
+   "date": "2026-10-28",
+   "label_en": "GSC 22 clicks · 1,501 impressions · GA4 698 sessions · AI 29 responses · 1 new article",
    "label_vi": "GSC 22 click · 1.501 impression · GA4 698 phiên · AI 29 phản hồi · 1 bài mới",
-   "label_en": "GSC 22 clicks · 1,501 impressions · GA4 698 sessions · AI 29 responses · 1 new article"
+   "report": "archive/2026-10-28.html"
   },
   {
-   "date": "2026-10-29",
    "data": "data/2026-10-29.json",
-   "report": "archive/2026-10-29.html",
+   "date": "2026-10-29",
+   "label_en": "SEO 29 Oct 2026 · GSC + Ahrefs read live, GA4 overview only",
    "label_vi": "SEO 29/10/2026 · GSC + Ahrefs đọc trực tiếp, GA4 chỉ tổng quan",
-   "label_en": "SEO 29 Oct 2026 · GSC + Ahrefs read live, GA4 overview only"
+   "report": "archive/2026-10-29.html"
   },
   {
-   "date": "2026-11-04",
    "data": "data/2026-11-04.json",
-   "report": "archive/2026-11-04.html",
+   "date": "2026-11-04",
+   "label_en": "SEO 4 Nov 2026 · GSC + GA4 read live; Ahrefs not readable",
    "label_vi": "SEO 04/11/2026 · GSC + GA4 đọc trực tiếp; Ahrefs không đọc được",
-   "label_en": "SEO 4 Nov 2026 · GSC + GA4 read live; Ahrefs not readable"
+   "report": "archive/2026-11-04.html"
   },
   {
-   "date": "2026-11-05",
    "data": "data/2026-11-05.json",
-   "report": "archive/2026-11-05.html",
+   "date": "2026-11-05",
+   "label_en": "GSC 25 clicks · GA4 666 sessions · Ahrefs readable (DR 0, 867 RD) · LinkedIn not readable",
    "label_vi": "GSC 25 click · GA4 666 phiên · Ahrefs đọc được (DR 0, 867 RD) · LinkedIn không đọc được",
-   "label_en": "GSC 25 clicks · GA4 666 sessions · Ahrefs readable (DR 0, 867 RD) · LinkedIn not readable"
+   "report": "archive/2026-11-05.html"
   },
   {
-   "date": "2026-11-11",
    "data": "data/2026-11-11.json",
-   "report": "archive/2026-11-11.html",
+   "date": "2026-11-11",
+   "label_en": "Ahrefs and LinkedIn unreadable",
    "label_vi": "Ahrefs và LinkedIn không đọc được",
-   "label_en": "Ahrefs and LinkedIn unreadable"
+   "report": "archive/2026-11-11.html"
   },
   {
-   "date": "2026-11-12",
    "data": "data/2026-11-12.json",
-   "report": "archive/2026-11-12.html",
+   "date": "2026-11-12",
+   "label_en": "Ahrefs and LinkedIn unreadable",
    "label_vi": "Ahrefs và LinkedIn không đọc được",
-   "label_en": "Ahrefs and LinkedIn unreadable"
+   "report": "archive/2026-11-12.html"
   },
   {
-   "date": "2026-11-13",
    "data": "data/2026-11-13.json",
-   "report": "archive/2026-11-13.html",
+   "date": "2026-11-13",
+   "label_en": "13 Nov 2026 (GSC+GA4+crawl; Ahrefs/LinkedIn not readable)",
    "label_vi": "13/11/2026 (GSC+GA4+crawl; Ahrefs/LinkedIn không đọc được)",
-   "label_en": "13 Nov 2026 (GSC+GA4+crawl; Ahrefs/LinkedIn not readable)"
+   "report": "archive/2026-11-13.html"
   },
   {
-   "date": "2026-11-15",
    "data": "data/2026-11-15.json",
-   "report": "archive/2026-11-15.html",
+   "date": "2026-11-15",
+   "label_en": "Impressions and position up, CTR stuck at 0.6%",
    "label_vi": "Hiển thị và vị trí tăng, CTR vẫn 0,6%",
-   "label_en": "Impressions and position up, CTR stuck at 0.6%"
+   "report": "archive/2026-11-15.html"
   },
   {
-   "date": "2026-11-16",
    "data": "data/2026-11-16.json",
-   "report": "archive/2026-11-16.html",
+   "date": "2026-11-16",
+   "label_en": "Clicks flat at 26, GA4 sessions up to 676",
    "label_vi": "Click đứng yên 26, phiên GA4 tăng lên 676",
-   "label_en": "Clicks flat at 26, GA4 sessions up to 676"
+   "report": "archive/2026-11-16.html"
   },
   {
-   "date": "2026-11-17",
    "data": "data/2026-11-17.json",
-   "report": "archive/2026-11-17.html",
+   "date": "2026-11-17",
+   "label_en": "Impressions and position up, CTR still low",
    "label_vi": "Hiển thị và vị trí tăng, CTR vẫn thấp",
-   "label_en": "Impressions and position up, CTR still low"
+   "report": "archive/2026-11-17.html"
   },
   {
-   "date": "2026-11-18",
    "data": "data/2026-11-18.json",
-   "report": "archive/2026-11-18.html",
+   "date": "2026-11-18",
+   "label_en": "GSC 27 clicks, 4,327 impressions · GA4 663 sessions",
    "label_vi": "GSC 27 click, 4,327 hiển thị · GA4 663 session",
-   "label_en": "GSC 27 clicks, 4,327 impressions · GA4 663 sessions"
+   "report": "archive/2026-11-18.html"
   },
   {
-   "date": "2026-11-19",
    "data": "data/2026-11-19.json",
-   "report": "archive/2026-11-19.html",
+   "date": "2026-11-19",
+   "label_en": "Clicks and rankings up slightly, CTR stuck at 0.6%",
    "label_vi": "Click và thứ hạng nhích lên, CTR vẫn 0,6%",
-   "label_en": "Clicks and rankings up slightly, CTR stuck at 0.6%"
+   "report": "archive/2026-11-19.html"
   },
   {
-   "date": "2026-11-20",
    "data": "data/2026-11-20.json",
-   "report": "archive/2026-11-20.html",
+   "date": "2026-11-20",
+   "label_en": "GSC 32 clicks, 4,572 impressions · GA4 633 sessions",
    "label_vi": "GSC 32 click, 4,572 hiển thị · GA4 633 session",
-   "label_en": "GSC 32 clicks, 4,572 impressions · GA4 633 sessions"
+   "report": "archive/2026-11-20.html"
   },
   {
-   "date": "2026-11-21",
    "data": "data/2026-11-21.json",
-   "report": "archive/2026-11-21.html",
+   "date": "2026-11-21",
+   "label_en": "GSC 34 clicks, 4,724 impressions · GA4 623 sessions",
    "label_vi": "GSC 34 click, 4,724 hiển thị · GA4 623 session",
-   "label_en": "GSC 34 clicks, 4,724 impressions · GA4 623 sessions"
+   "report": "archive/2026-11-21.html"
   },
   {
-   "date": "2026-11-22",
    "data": "data/2026-11-22.json",
-   "report": "archive/2026-11-22.html",
+   "date": "2026-11-22",
+   "label_en": "GSC 35 clicks, 4,904 impressions · GA4 620 sessions",
    "label_vi": "GSC 35 click, 4,904 hiển thị · GA4 620 session",
-   "label_en": "GSC 35 clicks, 4,904 impressions · GA4 620 sessions"
+   "report": "archive/2026-11-22.html"
   },
   {
-   "date": "2026-11-23",
    "data": "data/2026-11-23.json",
-   "report": "archive/2026-11-23.html",
+   "date": "2026-11-23",
+   "label_en": "Impressions pass 5,000, 133 page-one queries",
    "label_vi": "Hiển thị vượt 5.000, 133 truy vấn trang 1",
-   "label_en": "Impressions pass 5,000, 133 page-one queries"
+   "report": "archive/2026-11-23.html"
   },
   {
-   "date": "2026-11-24",
    "data": "data/2026-11-24.json",
-   "report": "archive/2026-11-24.html",
+   "date": "2026-11-24",
+   "label_en": "GSC 36 clicks, 5,246 impressions · GA4 609 sessions",
    "label_vi": "GSC 36 click, 5,246 hiển thị · GA4 609 session",
-   "label_en": "GSC 36 clicks, 5,246 impressions · GA4 609 sessions"
+   "report": "archive/2026-11-24.html"
   },
   {
-   "date": "2026-11-25",
    "data": "data/2026-11-25.json",
-   "report": "archive/2026-11-25.html",
+   "date": "2026-11-25",
+   "label_en": "GSC 40 clicks, 5,404 impressions · GA4 626 sessions",
    "label_vi": "GSC 40 click, 5,404 hiển thị · GA4 626 session",
-   "label_en": "GSC 40 clicks, 5,404 impressions · GA4 626 sessions"
+   "report": "archive/2026-11-25.html"
   },
   {
-   "date": "2026-11-26",
    "data": "data/2026-11-26.json",
-   "report": "archive/2026-11-26.html",
+   "date": "2026-11-26",
+   "label_en": "GSC 40 clicks, 5,682 impressions · GA4 624 sessions",
    "label_vi": "GSC 40 click, 5,682 hiển thị · GA4 624 session",
-   "label_en": "GSC 40 clicks, 5,682 impressions · GA4 624 sessions"
+   "report": "archive/2026-11-26.html"
   },
   {
-   "date": "2026-11-27",
    "data": "data/2026-11-27.json",
-   "report": "archive/2026-11-27.html",
+   "date": "2026-11-27",
+   "label_en": "Impressions up, clicks flat at 40",
    "label_vi": "Hiển thị tăng, clicks đứng ở 40",
-   "label_en": "Impressions up, clicks flat at 40"
+   "report": "archive/2026-11-27.html"
   },
   {
-   "date": "2026-11-28",
    "data": "data/2026-11-28.json",
-   "report": "archive/2026-11-28.html",
+   "date": "2026-11-28",
+   "label_en": "GSC 41 clicks, 6,178 impressions · GA4 598 sessions",
    "label_vi": "GSC 41 click, 6,178 hiển thị · GA4 598 session",
-   "label_en": "GSC 41 clicks, 6,178 impressions · GA4 598 sessions"
+   "report": "archive/2026-11-28.html"
   },
   {
-   "date": "2026-11-29",
    "data": "data/2026-11-29.json",
-   "report": "archive/2026-11-29.html",
+   "date": "2026-11-29",
+   "label_en": "Clicks 48 (+7), position 14.3; CTR still 0.7%",
    "label_vi": "Click 48 (+7), vị trí 14,3; CTR vẫn 0,7%",
-   "label_en": "Clicks 48 (+7), position 14.3; CTR still 0.7%"
+   "report": "archive/2026-11-29.html"
   },
   {
-   "date": "2026-11-30",
    "data": "data/2026-11-30.json",
-   "report": "archive/2026-11-30.html",
+   "date": "2026-11-30",
+   "label_en": "Clicks up to 52, mostly brand",
    "label_vi": "Click tăng lên 52, chủ yếu từ thương hiệu",
-   "label_en": "Clicks up to 52, mostly brand"
+   "report": "archive/2026-11-30.html"
   },
   {
-   "date": "2026-12-01",
    "data": "data/2026-12-01.json",
-   "report": "archive/2026-12-01.html",
+   "date": "2026-12-01",
+   "label_en": "Impressions up, clicks flat, CTR low at 0.7%",
    "label_vi": "Hiển thị tăng, click đi ngang, CTR thấp 0,7%",
-   "label_en": "Impressions up, clicks flat, CTR low at 0.7%"
+   "report": "archive/2026-12-01.html"
   },
   {
-   "date": "2026-12-03",
    "data": "data/2026-12-03.json",
-   "report": "archive/2026-12-03.html",
+   "date": "2026-12-03",
+   "label_en": "Clicks flat, position improves to 13.1",
    "label_vi": "Click đi ngang, vị trí cải thiện lên 13,1",
-   "label_en": "Clicks flat, position improves to 13.1"
+   "report": "archive/2026-12-03.html"
   },
   {
-   "date": "2026-12-04",
    "data": "data/2026-12-04.json",
-   "report": "archive/2026-12-04.html",
+   "date": "2026-12-04",
+   "label_en": "GSC 49 clicks, 7,508 impressions · GA4 593 sessions",
    "label_vi": "GSC 49 click, 7,508 hiển thị · GA4 593 session",
-   "label_en": "GSC 49 clicks, 7,508 impressions · GA4 593 sessions"
+   "report": "archive/2026-12-04.html"
   },
   {
-   "date": "2026-12-05",
    "data": "data/2026-12-05.json",
-   "report": "archive/2026-12-05.html",
+   "date": "2026-12-05",
+   "label_en": "48 clicks, GA4 sessions up to 607",
    "label_vi": "Nhấp 48, phiên GA4 tăng lên 607",
-   "label_en": "48 clicks, GA4 sessions up to 607"
+   "report": "archive/2026-12-05.html"
   },
   {
-   "date": "2026-12-06",
    "data": "data/2026-12-06.json",
-   "report": "archive/2026-12-06.html",
+   "date": "2026-12-06",
+   "label_en": "Impressions up, position 11.9, clicks still low",
    "label_vi": "Hiển thị tăng, vị trí 11,9, click vẫn thấp",
-   "label_en": "Impressions up, position 11.9, clicks still low"
+   "report": "archive/2026-12-06.html"
   },
   {
-   "date": "2026-12-07",
    "data": "data/2026-12-07.json",
-   "report": "archive/2026-12-07.html",
+   "date": "2026-12-07",
+   "label_en": "GSC 50 clicks, 7,808 impressions · GA4 618 sessions",
    "label_vi": "GSC 50 click, 7,808 hiển thị · GA4 618 session",
-   "label_en": "GSC 50 clicks, 7,808 impressions · GA4 618 sessions"
+   "report": "archive/2026-12-07.html"
   },
   {
-   "date": "2026-12-11",
    "data": "data/2026-12-11.json",
-   "report": "archive/2026-12-11.html",
+   "date": "2026-12-11",
+   "label_en": "GSC 58 clicks, 8,290 impressions · GA4 609 sessions (read in Chrome)",
    "label_vi": "GSC 58 click, 8.290 hiển thị · GA4 609 session (đọc từ Chrome)",
-   "label_en": "GSC 58 clicks, 8,290 impressions · GA4 609 sessions (read in Chrome)"
+   "report": "archive/2026-12-11.html"
   },
   {
-   "date": "2026-12-12",
    "data": "data/2026-12-12.json",
-   "report": "archive/2026-12-12.html",
+   "date": "2026-12-12",
+   "label_en": "GSC 57 clicks, 8,643 impressions · GA4 569 sessions (read in Chrome)",
    "label_vi": "GSC 57 click, 8.643 hiển thị · GA4 569 session (đọc từ Chrome)",
-   "label_en": "GSC 57 clicks, 8,643 impressions · GA4 569 sessions (read in Chrome)"
+   "report": "archive/2026-12-12.html"
   },
   {
-   "date": "2026-12-13",
    "data": "data/2026-12-13.json",
-   "report": "archive/2026-12-13.html",
+   "date": "2026-12-13",
+   "label_en": "GSC 57 clicks, 8,755 impressions · GA4 572 sessions (read in Chrome)",
    "label_vi": "GSC 57 click, 8.755 hiển thị · GA4 572 session (đọc từ Chrome)",
-   "label_en": "GSC 57 clicks, 8,755 impressions · GA4 572 sessions (read in Chrome)"
+   "report": "archive/2026-12-13.html"
   },
   {
-   "date": "2026-12-17",
    "data": "data/2026-12-17.json",
-   "report": "archive/2026-12-17.html",
+   "date": "2026-12-17",
+   "label_en": "GSC 57 clicks, 9,357 impressions · GA4 577 sessions (read in Chrome)",
    "label_vi": "GSC 57 click, 9.357 hiển thị · GA4 577 session (đọc từ Chrome)",
-   "label_en": "GSC 57 clicks, 9,357 impressions · GA4 577 sessions (read in Chrome)"
+   "report": "archive/2026-12-17.html"
   },
   {
-   "date": "2026-12-22",
    "data": "data/2026-12-22.json",
-   "report": "archive/2026-12-22.html",
+   "date": "2026-12-22",
+   "label_en": "GSC 49 clicks, 9,720 impressions · GA4 603 sessions (read in Chrome)",
    "label_vi": "GSC 49 click, 9.720 hiển thị · GA4 603 session (đọc từ Chrome)",
-   "label_en": "GSC 49 clicks, 9,720 impressions · GA4 603 sessions (read in Chrome)"
+   "report": "archive/2026-12-22.html"
   },
   {
-   "date": "2026-12-23",
    "data": "data/2026-12-23.json",
-   "report": "index.html",
+   "date": "2026-12-23",
+   "label_en": "GSC 49 clicks, 9,720 impressions (window not rolled) · GA4 576 sessions (read in Chrome)",
    "label_vi": "GSC 49 click, 9.720 hiển thị (cửa sổ chưa dịch) · GA4 576 session (đọc từ Chrome)",
-   "label_en": "GSC 49 clicks, 9,720 impressions (window not rolled) · GA4 576 sessions (read in Chrome)"
+   "report": "archive/2026-12-23.html"
+  },
+  {
+   "data": "data/2026-12-25.json",
+   "date": "2026-12-25",
+   "label_en": "GSC 48 clicks, 9,672 impressions · GA4 597 sessions (read in Chrome)",
+   "label_vi": "GSC 48 click, 9.672 hiển thị · GA4 597 session (đọc từ Chrome)",
+   "report": "index.html"
   }
  ]
 }
