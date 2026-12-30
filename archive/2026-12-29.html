@@ -1,0 +1,353 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><link rel="icon" type="image/svg+xml" href="https://tram-fdx.github.io/dxl-social-dashboard-site/fdx-favicon.svg"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DX Living — SEO Report</title><style>
+:root{--cream:#f4f1ea;--card:#fffdf8;--ink:#2c2620;--muted:#6f665a;--accent:#b8935a;--line:#e3dccd;--green:#5a8f5a;--amber:#c99a3f;--red:#c05a4a;--blue:#5a7a9f}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.5;padding:0 0 60px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+header.top{background:linear-gradient(135deg,#2c2620,#413a2e);color:#f6f1e7;padding:28px 0 24px;border-bottom:4px solid var(--accent)}
+header.top .wrap{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:12px}
+h1{margin:0;font-size:23px}.sub{color:#cfc3ad;font-size:13px;margin-top:6px}
+.pill{display:inline-block;background:var(--accent);color:#2c2620;font-weight:700;padding:3px 11px;border-radius:20px;font-size:12px}
+.lt{display:inline-flex;border:1px solid #6b6152;border-radius:20px;overflow:hidden;margin-bottom:8px}.lt button{background:transparent;color:#cfc3ad;border:0;padding:5px 14px;font-size:12px;font-weight:700;cursor:pointer}.lt button.on{background:var(--accent);color:#2c2620}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:18px 0}
+h2{font-size:15px;margin:0 0 12px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}.lab{font-size:12px;color:var(--muted)}.val{font-size:24px;font-weight:700}.kpi .sub{color:var(--muted);font-size:11.5px;margin:0}
+table{width:100%;border-collapse:collapse;font-size:12.5px}td,th{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--muted);font-weight:600;background:var(--card)}
+td.n,th.n{text-align:right}.scroll{max-height:440px;overflow:auto}.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}@media(max-width:800px){.two{grid-template-columns:1fr}}
+.note{font-size:14px}.note small,.muted{color:var(--muted)}
+.banner{background:#fdf4e3;border-bottom:1px solid #f0dcb4;color:#b7791f;font-size:12.5px;padding:9px 18px;text-align:center;font-weight:600}
+body.en .vi,body:not(.en) .en{display:none}a{color:#96733f}
+</style></head><body><div id="archive-banner" style="background:#fdf4e3;border-bottom:1px solid #f0dcb4;color:#b7791f;font-size:12.5px;padding:9px 18px;text-align:center;font-weight:600;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">🗃 Bản lưu ngày 29/12/2026 — dashboard này đã đóng băng, không cập nhật nữa. <a href="../index.html" style="color:#b4451f">Xem bản mới nhất</a> · <a href="../history.html" style="color:#b4451f">Lịch sử dữ liệu theo ngày</a><span style="opacity:.6"> · </span>Archived copy of 2026-12-29 — frozen, no longer updated.</div>
+<header class="top"><div class="wrap"><div><h1>DX Living — SEO Report</h1><div class="sub">dxliving.com · <span class="vi">Cập nhật tự động</span><span class="en">Updated automatically</span></div></div>
+<div style="text-align:right"><div class="lt"><button data-l="en" class="on">EN</button><button data-l="vi">VI</button></div><br>
+<button class="dxcal" id="dxd" data-value="2026-12-29" data-max="2026-12-29" title="Pick any day">2026-12-29</button><script>/* dxCal: lịch bật ra cho ô ngày (Mon-first, mũi tên lên/xuống đổi tháng, Clear / Today).
+   Dùng: <button class="dxcal" data-value="YYYY-MM-DD" data-min=".." data-max=".."></button>
+   el.dxPick = function(dateStr){...}  (gọi khi chọn ngày) */
+(function () {
+  if (window.dxCal) return;
+  var css = '.dxcal{background:#c9a46a;color:#2c2620;border:0;border-radius:20px;padding:4px 12px;font:inherit;font-size:12px;font-weight:700;cursor:pointer}' +
+    '.dxcal:after{content:" \\25BE"}' +
+    '.dxpop{position:absolute;z-index:9999;background:#fff;color:#222;border:1px solid #d9d9d9;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:12px;width:268px;font:13px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;text-align:left}' +
+    '.dxpop .hd{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}' +
+    '.dxpop .hd b{font-size:14px;cursor:pointer}.dxpop .hd button{border:0;background:none;font-size:18px;cursor:pointer;padding:2px 8px;color:#444}' +
+    '.dxpop table{width:100%;border-collapse:collapse}.dxpop th{font-weight:600;color:#555;padding:4px 0;text-align:center;font-size:12px}' +
+    '.dxpop td{text-align:center;padding:1px}.dxpop td span{display:block;padding:6px 0;border-radius:4px;cursor:pointer;border:1px solid transparent}' +
+    '.dxpop td span:hover{background:#eef3ff}.dxpop td.o span{color:#aaa}.dxpop td.x span{color:#ccc;cursor:not-allowed;background:none}' +
+    '.dxpop td.t span{border-color:#555}.dxpop td.s span{background:#1a73e8;color:#fff}' +
+    '.dxpop .ft{display:flex;justify-content:space-between;margin-top:8px}.dxpop .ft a{color:#1a73e8;cursor:pointer;text-decoration:none}' +
+    '.dxpop select{font:inherit;margin-left:6px}';
+  var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
+  var M = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  var pad = function (n) { return (n < 10 ? '0' : '') + n; };
+  var iso = function (d) { return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); };
+  var show = function (v) { return v ? v.slice(8, 10) + '/' + v.slice(5, 7) + '/' + v.slice(0, 4) : 'Pick a date'; };
+  var pop = null;
+  function close() { if (pop) { pop.remove(); pop = null; } }
+  document.addEventListener('mousedown', function (e) { if (pop && !pop.contains(e.target) && !e.target.classList.contains('dxcal')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+  function open(el) {
+    close();
+    var val = el.dataset.value, mn = el.dataset.min || '', mx = el.dataset.max || '';
+    var cur = new Date((val || iso(new Date())) + 'T00:00:00'); cur.setDate(1);
+    pop = document.createElement('div'); pop.className = 'dxpop';
+    document.body.appendChild(pop);
+    var r = el.getBoundingClientRect();
+    pop.style.top = (window.scrollY + r.bottom + 6) + 'px';
+    pop.style.left = Math.max(8, Math.min(window.scrollX + r.right - 268, window.scrollX + document.documentElement.clientWidth - 284)) + 'px';
+    function pick(v) { el.dataset.value = v; el.textContent = show(v); close(); if (el.dxPick) el.dxPick(v); }
+    function draw() {
+      var y = cur.getFullYear(), m = cur.getMonth(), today = iso(new Date());
+      var start = new Date(y, m, 1), off = (start.getDay() + 6) % 7; start.setDate(1 - off);
+      var yrs = '', y0 = mn ? +mn.slice(0, 4) : y - 5, y1 = mx ? +mx.slice(0, 4) : y + 1;
+      for (var k = y1; k >= y0; k--) yrs += '<option' + (k === y ? ' selected' : '') + '>' + k + '</option>';
+      var h = '<div class="hd"><b>' + M[m] + '<select>' + yrs + '</select></b><span><button data-n="-1" title="Previous month">&#8593;</button><button data-n="1" title="Next month">&#8595;</button></span></div><table><tr>' +
+        ['M','T','W','T','F','S','S'].map(function (x) { return '<th>' + x + '</th>'; }).join('') + '</tr>';
+      for (var w = 0; w < 6; w++) {
+        h += '<tr>';
+        for (var i = 0; i < 7; i++) {
+          var d = new Date(start); d.setDate(start.getDate() + w * 7 + i);
+          var v = iso(d), c = [];
+          if (d.getMonth() !== m) c.push('o');
+          if ((mn && v < mn) || (mx && v > mx)) c.push('x');
+          if (v === today) c.push('t');
+          if (v === el.dataset.value) c.push('s');
+          h += '<td class="' + c.join(' ') + '"><span data-v="' + v + '">' + d.getDate() + '</span></td>';
+        }
+        h += '</tr>';
+      }
+      h += '</table><div class="ft"><a data-a="clear">Clear</a><a data-a="today">Today</a></div>';
+      pop.innerHTML = h;
+      pop.querySelector('select').onchange = function () { cur.setFullYear(+this.value); draw(); };
+      pop.querySelectorAll('.hd button').forEach(function (b) { b.onclick = function () { cur.setMonth(cur.getMonth() + (+b.dataset.n)); draw(); }; });
+      pop.querySelectorAll('td span').forEach(function (s) { s.onclick = function () { if (!s.parentNode.classList.contains('x')) pick(s.dataset.v); }; });
+      pop.querySelector('[data-a=clear]').onclick = function () { el.dataset.value = ''; el.textContent = show(''); close(); };
+      pop.querySelector('[data-a=today]').onclick = function () {
+        var t = iso(new Date()); if (mx && t > mx) t = mx; if (mn && t < mn) t = mn; pick(t);
+      };
+    }
+    draw();
+  }
+  window.dxCal = function (el) {
+    el.textContent = show(el.dataset.value);
+    el.onclick = function (e) { e.preventDefault(); pop ? close() : open(el); };
+  };
+  document.querySelectorAll('.dxcal').forEach(window.dxCal);
+})();
+</script><script>(function(){var b=document.getElementById("dxd");b.dxPick=function(v){location.href="../day.html?d="+v};fetch("../data/series.json",{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){var m=null;Object.values(j.series||{}).forEach(function(s){(s.points||[]).slice(0,1).forEach(function(p){if(!m||p.d<m)m=p.d})});if(m)b.dataset.min=m}).catch(function(){})})();</script> <a href="../history.html" style="color:#e5dcc7;font-size:12px"><span class="vi">Lịch sử</span><span class="en">History</span></a></div></div></header><div class="wrap"><section class="card note"><div style="font-weight:700;font-size:15px;margin-bottom:6px"><span class="vi">Tóm tắt hiệu quả</span><span class="en">Performance summary</span></div><b><span class="vi"></span><span class="en"></span></b><br><span class="vi">GSC 28 ngày (30/11–27/12) đã dịch cửa sổ: 37 click (−11), 9.482 lượt hiển thị (−190), CTR 0,4 %, vị trí TB 12,2; 571 truy vấn có hiển thị, 226 trong top 10, 56 trong top 3; click thương hiệu 12 (32,4 %). GA4 (1/12–28/12): 619 session (+22), 555 người dùng (+33), tương tác 18,6 % (−1,4), 0 key event; 3 phiên từ kênh AI Assistant (+1); Direct 492 phiên, Organic Search 48. Ahrefs 29/12: DR 0, 854 backlink, 824 RD (followed 306 / not followed 518), 2 từ khoá organic; AI prompts 42 trên 10 trang (ChatGPT 22, Gemini 10, Copilot 6, AI Mode 2, AI Overviews 2). Không đọc được: bảng trang GSC không khớp tổng (53 vs 37 click), Page indexing/Sitemaps/CWV/HTTPS, GA4 source/medium, Brand Radar; lần quét Ahrefs Site Audit hôm nay bị lỗi. Kỹ thuật từ audit hôm nay: Health 97, 155 trang, TTFB TB 237,3 ms (không trang nào quá 1 giây). Đọc trực tiếp từ Chrome; không ước tính.</span><span class="en">GSC 28 days (30 Nov–27 Dec) has rolled: 37 clicks (−11), 9,482 impressions (−190), 0.4% CTR, avg position 12.2; 571 queries with impressions, 226 in the top 10, 56 in the top 3; brand clicks 12 (32.4%). GA4 (1–28 Dec): 619 sessions (+22), 555 users (+33), 18.6% engagement (−1.4), 0 key events; 3 AI Assistant sessions (+1); Direct 492 sessions, Organic Search 48. Ahrefs 29 Dec: DR 0, 854 backlinks, 824 RDs (306 followed / 518 not followed), 2 organic keywords; 42 AI prompts across 10 pages (ChatGPT 22, Gemini 10, Copilot 6, AI Mode 2, AI Overviews 2). Not read: the GSC Pages table does not reconcile with the totals (53 vs 37 clicks), Page indexing/Sitemaps/CWV/HTTPS, GA4 source/medium and Brand Radar; today&#x27;s Ahrefs Site Audit crawl failed. Technical figures come from today&#x27;s audit: Health 97, 155 pages, mean TTFB 237.3 ms (no page above 1 s). Read live in Chrome; nothing estimated.</span><div><small><span class="vi">Nhận xét bởi</span><span class="en">Commentary by</span> Claude (Chrome read, Mac)</small></div></section>
+<section class="card"><h2>Google Search Console <span class="muted">· 2026-11-30 → 2026-12-27</span></h2><div class="grid">
+<div class="kpi"><div class="lab">Clicks</div><div class="val">37 <small style="color:var(--red)">(-11 -23%)</small></div><div class="sub"></div></div><div class="kpi"><div class="lab"><span class="vi">Lượt hiển thị</span><span class="en">Impressions</span></div><div class="val">9,482 <small style="color:var(--red)">(-190 -2%)</small></div><div class="sub"></div></div>
+<div class="kpi"><div class="lab">CTR</div><div class="val">0.4 % <small style="color:var(--red)">(-0.1 -20%)</small></div><div class="sub"></div></div><div class="kpi"><div class="lab"><span class="vi">Vị trí TB</span><span class="en">Avg position</span></div><div class="val">12.2 <small style="color:var(--green)">(-0.1 -1%)</small></div><div class="sub"></div></div>
+<div class="kpi"><div class="lab"><span class="vi">Số truy vấn</span><span class="en">Queries</span></div><div class="val">571 <small style="color:var(--green)">(+40 +8%)</small></div><div class="sub">226 top 10 · 56 top 3</div></div>
+<div class="kpi"><div class="lab"><span class="vi">Click thương hiệu</span><span class="en">Brand clicks</span></div><div class="val">12 <small style="color:var(--red)">(-5 -29%)</small></div><div class="sub">32.4 % <span class="vi">tổng click</span><span class="en">of clicks</span></div></div>
+</div><div class="two" style="margin-top:14px"><div><div class="lab"><span class="vi">Hiển thị theo ngày</span><span class="en">Daily impressions</span></div><svg viewBox="0 0 100 90" preserveAspectRatio="none" style="width:100%;height:90px;display:block"><rect x="0.15" y="3.1" width="3.27" height="86.9" fill="var(--accent)"><title>2026-11-30: 479</title></rect><rect x="3.72" y="28.3" width="3.27" height="61.7" fill="var(--accent)"><title>2026-12-01: 340</title></rect><rect x="7.29" y="25.6" width="3.27" height="64.4" fill="var(--accent)"><title>2026-12-02: 355</title></rect><rect x="10.86" y="30.3" width="3.27" height="59.7" fill="var(--accent)"><title>2026-12-03: 329</title></rect><rect x="14.44" y="39.7" width="3.27" height="50.3" fill="var(--accent)"><title>2026-12-04: 277</title></rect><rect x="18.01" y="39.0" width="3.27" height="51.0" fill="var(--accent)"><title>2026-12-05: 281</title></rect><rect x="21.58" y="33.4" width="3.27" height="56.6" fill="var(--accent)"><title>2026-12-06: 312</title></rect><rect x="25.15" y="21.2" width="3.27" height="68.8" fill="var(--accent)"><title>2026-12-07: 379</title></rect><rect x="28.72" y="30.1" width="3.27" height="59.9" fill="var(--accent)"><title>2026-12-08: 330</title></rect><rect x="32.29" y="29.9" width="3.27" height="60.1" fill="var(--accent)"><title>2026-12-09: 331</title></rect><rect x="35.86" y="17.1" width="3.27" height="72.9" fill="var(--accent)"><title>2026-12-10: 402</title></rect><rect x="39.44" y="31.2" width="3.27" height="58.8" fill="var(--accent)"><title>2026-12-11: 324</title></rect><rect x="43.01" y="29.2" width="3.27" height="60.8" fill="var(--accent)"><title>2026-12-12: 335</title></rect><rect x="46.58" y="12.7" width="3.27" height="77.3" fill="var(--accent)"><title>2026-12-13: 426</title></rect><rect x="50.15" y="0.0" width="3.27" height="90.0" fill="var(--accent)"><title>2026-12-14: 496</title></rect><rect x="53.72" y="32.1" width="3.27" height="57.9" fill="var(--accent)"><title>2026-12-15: 319</title></rect><rect x="57.29" y="32.5" width="3.27" height="57.5" fill="var(--accent)"><title>2026-12-16: 317</title></rect><rect x="60.86" y="35.0" width="3.27" height="55.0" fill="var(--accent)"><title>2026-12-17: 303</title></rect><rect x="64.44" y="39.7" width="3.27" height="50.3" fill="var(--accent)"><title>2026-12-18: 277</title></rect><rect x="68.01" y="38.8" width="3.27" height="51.2" fill="var(--accent)"><title>2026-12-19: 282</title></rect><rect x="71.58" y="30.3" width="3.27" height="59.7" fill="var(--accent)"><title>2026-12-20: 329</title></rect><rect x="75.15" y="18.3" width="3.27" height="71.7" fill="var(--accent)"><title>2026-12-21: 395</title></rect><rect x="78.72" y="39.0" width="3.27" height="51.0" fill="var(--accent)"><title>2026-12-22: 281</title></rect><rect x="82.29" y="30.7" width="3.27" height="59.3" fill="var(--accent)"><title>2026-12-23: 327</title></rect><rect x="85.86" y="38.1" width="3.27" height="51.9" fill="var(--accent)"><title>2026-12-24: 286</title></rect><rect x="89.44" y="35.6" width="3.27" height="54.4" fill="var(--accent)"><title>2026-12-25: 300</title></rect><rect x="93.01" y="34.1" width="3.27" height="55.9" fill="var(--accent)"><title>2026-12-26: 308</title></rect><rect x="96.58" y="24.3" width="3.27" height="65.7" fill="var(--accent)"><title>2026-12-27: 362</title></rect></svg><div class="muted" style="display:flex;justify-content:space-between;font-size:11px"><span>2026-11-30</span><span>2026-12-27</span></div></div>
+<div><div class="lab"><span class="vi">Click theo ngày</span><span class="en">Daily clicks</span></div><svg viewBox="0 0 100 90" preserveAspectRatio="none" style="width:100%;height:90px;display:block"><rect x="0.15" y="54.0" width="3.27" height="36.0" fill="var(--blue)"><title>2026-11-30: 2</title></rect><rect x="3.72" y="54.0" width="3.27" height="36.0" fill="var(--blue)"><title>2026-12-01: 2</title></rect><rect x="7.29" y="72.0" width="3.27" height="18.0" fill="var(--blue)"><title>2026-12-02: 1</title></rect><rect x="10.86" y="72.0" width="3.27" height="18.0" fill="var(--blue)"><title>2026-12-03: 1</title></rect><rect x="14.44" y="90.0" width="3.27" height="0.0" fill="var(--blue)"><title>2026-12-04: 0</title></rect><rect x="18.01" y="54.0" width="3.27" height="36.0" fill="var(--blue)"><title>2026-12-05: 2</title></rect><rect x="21.58" y="18.0" width="3.27" height="72.0" fill="var(--blue)"><title>2026-12-06: 4</title></rect><rect x="25.15" y="0.0" width="3.27" height="90.0" fill="var(--blue)"><title>2026-12-07: 5</title></rect><rect x="28.72" y="36.0" width="3.27" height="54.0" fill="var(--blue)"><title>2026-12-08: 3</title></rect><rect x="32.29" y="72.0" width="3.27" height="18.0" fill="var(--blue)"><title>2026-12-09: 1</title></rect><rect x="35.86" y="72.0" width="3.27" height="18.0" fill="var(--blue)"><title>2026-12-10: 1</title></rect><rect x="39.44" y="72.0" width="3.27" height="18.0" fill="var(--blue)"><title>2026-12-11: 1</title></rect><rect x="43.01" y="90.0" width="3.27" height="0.0" fill="var(--blue)"><title>2026-12-12: 0</title></rect><rect x="46.58" y="54.0" width="3.27" height="36.0" fill="var(--blue)"><title>2026-12-13: 2</title></rect><rect x="50.15" y="18.0" width="3.27" height="72.0" fill="var(--blue)"><title>2026-12-14: 4</title></rect><rect x="53.72" y="72.0" width="3.27" height="18.0" fill="var(--blue)"><title>2026-12-15: 1</title></rect><rect x="57.29" y="72.0" width="3.27" height="18.0" fill="var(--blue)"><title>2026-12-16: 1</title></rect><rect x="60.86" y="72.0" width="3.27" height="18.0" fill="var(--blue)"><title>2026-12-17: 1</title></rect><rect x="64.44" y="72.0" width="3.27" height="18.0" fill="var(--blue)"><title>2026-12-18: 1</title></rect><rect x="68.01" y="90.0" width="3.27" height="0.0" fill="var(--blue)"><title>2026-12-19: 0</title></rect><rect x="71.58" y="72.0" width="3.27" height="18.0" fill="var(--blue)"><title>2026-12-20: 1</title></rect><rect x="75.15" y="72.0" width="3.27" height="18.0" fill="var(--blue)"><title>2026-12-21: 1</title></rect><rect x="78.72" y="72.0" width="3.27" height="18.0" fill="var(--blue)"><title>2026-12-22: 1</title></rect><rect x="82.29" y="90.0" width="3.27" height="0.0" fill="var(--blue)"><title>2026-12-23: 0</title></rect><rect x="85.86" y="90.0" width="3.27" height="0.0" fill="var(--blue)"><title>2026-12-24: 0</title></rect><rect x="89.44" y="90.0" width="3.27" height="0.0" fill="var(--blue)"><title>2026-12-25: 0</title></rect><rect x="93.01" y="72.0" width="3.27" height="18.0" fill="var(--blue)"><title>2026-12-26: 1</title></rect><rect x="96.58" y="90.0" width="3.27" height="0.0" fill="var(--blue)"><title>2026-12-27: 0</title></rect></svg><div class="muted" style="display:flex;justify-content:space-between;font-size:11px"><span>2026-11-30</span><span>2026-12-27</span></div></div></div></section>
+<div class="two"><section class="card"><h2><span class="vi">Truy vấn hiển thị nhiều nhất</span><span class="en">Top queries by impressions</span></h2><div class="scroll"><table><tr><th class="">Query</th><th class="n">Clicks</th><th class="n"><span class="vi">Hiển thị</span><span class="en">Impr.</span></th><th class="n">CTR %</th><th class="n"><span class="vi">Vị trí</span><span class="en">Pos.</span></th></tr><tr><td class="">home theater renovation cost</td><td class="n">0</td><td class="n">1,512</td><td class="n">0</td><td class="n">2.1</td></tr><tr><td class="">media room renovation cost</td><td class="n">0</td><td class="n">733</td><td class="n">0</td><td class="n">2.5</td></tr><tr><td class="">how to interior design for developers</td><td class="n">0</td><td class="n">201</td><td class="n">0</td><td class="n">4.1</td></tr><tr><td class="">interior finishing</td><td class="n">0</td><td class="n">186</td><td class="n">0</td><td class="n">14</td></tr><tr><td class="">built in wine cellar</td><td class="n">0</td><td class="n">175</td><td class="n">0</td><td class="n">37.1</td></tr><tr><td class="">wine cellar construction</td><td class="n">0</td><td class="n">161</td><td class="n">0</td><td class="n">30.8</td></tr><tr><td class="">how to build a cellar in australia</td><td class="n">0</td><td class="n">149</td><td class="n">0</td><td class="n">15.6</td></tr><tr><td class="">interior design tips for developers</td><td class="n">0</td><td class="n">139</td><td class="n">0</td><td class="n">4.3</td></tr><tr><td class="">living room ideas australia</td><td class="n">0</td><td class="n">119</td><td class="n">0</td><td class="n">15</td></tr><tr><td class="">living room designs australia</td><td class="n">0</td><td class="n">97</td><td class="n">0</td><td class="n">8.5</td></tr><tr><td class="">sauna design ideas 2026</td><td class="n">0</td><td class="n">97</td><td class="n">0</td><td class="n">8.9</td></tr><tr><td class="">ensuite</td><td class="n">0</td><td class="n">89</td><td class="n">0</td><td class="n">9.6</td></tr><tr><td class="">interior design for developers</td><td class="n">0</td><td class="n">88</td><td class="n">0</td><td class="n">13.2</td></tr><tr><td class="">3d rendering adelaide</td><td class="n">0</td><td class="n">78</td><td class="n">0</td><td class="n">18.7</td></tr><tr><td class="">design coordination</td><td class="n">0</td><td class="n">78</td><td class="n">0</td><td class="n">22.5</td></tr><tr><td class="">interior design equipment for developers</td><td class="n">0</td><td class="n">72</td><td class="n">0</td><td class="n">5</td></tr><tr><td class="">contemporary house designs</td><td class="n">0</td><td class="n">67</td><td class="n">0</td><td class="n">31.5</td></tr><tr><td class="">31 mcilwain drive mermaid waters</td><td class="n">1</td><td class="n">58</td><td class="n">1.7</td><td class="n">9.4</td></tr><tr><td class="">3d house visualisation adelaide</td><td class="n">0</td><td class="n">58</td><td class="n">0</td><td class="n">18.3</td></tr><tr><td class="">living room design ideas 2026</td><td class="n">0</td><td class="n">56</td><td class="n">0</td><td class="n">8.4</td></tr><tr><td class="">interior design for property developers</td><td class="n">0</td><td class="n">56</td><td class="n">0</td><td class="n">10.9</td></tr><tr><td class="">contemporary home designs</td><td class="n">0</td><td class="n">49</td><td class="n">0</td><td class="n">29.4</td></tr><tr><td class="">architectural rendering adelaide</td><td class="n">0</td><td class="n">48</td><td class="n">0</td><td class="n">27.6</td></tr><tr><td class="">home lift options for multi-storey dwellings</td><td class="n">0</td><td class="n">46</td><td class="n">0</td><td class="n">15.5</td></tr><tr><td class="">lounge room ideas australia</td><td class="n">0</td><td class="n">43</td><td class="n">0</td><td class="n">10.7</td></tr></table></div></section>
+<section class="card"><h2><span class="vi">Truy vấn có click</span><span class="en">Queries with clicks</span></h2><div class="scroll"><table><tr><th class="">Query</th><th class="n">Clicks</th><th class="n"><span class="vi">Hiển thị</span><span class="en">Impr.</span></th><th class="n">CTR %</th><th class="n"><span class="vi">Vị trí</span><span class="en">Pos.</span></th></tr><tr><td class="">dxliving</td><td class="n">6</td><td class="n">17</td><td class="n">35.3</td><td class="n">5.7</td></tr><tr><td class="">dx living</td><td class="n">5</td><td class="n">30</td><td class="n">16.7</td><td class="n">2.2</td></tr><tr><td class="">31 mcilwain drive mermaid waters</td><td class="n">1</td><td class="n">58</td><td class="n">1.7</td><td class="n">9.4</td></tr><tr><td class="">dx homes</td><td class="n">1</td><td class="n">6</td><td class="n">16.7</td><td class="n">3.5</td></tr><tr><td class="">australian living room</td><td class="n">1</td><td class="n">6</td><td class="n">16.7</td><td class="n">12.7</td></tr></table></div>
+<h2 style="margin-top:16px"><span class="vi">Trang top</span><span class="en">Top pages</span></h2><div class="scroll"><table><tr><th class=""><span class="vi">Trang</span><span class="en">Page</span></th><th class="n">Clicks</th><th class="n"><span class="vi">Hiển thị</span><span class="en">Impr.</span></th><th class="n">CTR %</th><th class="n"><span class="vi">Vị trí</span><span class="en">Pos.</span></th></tr><tr><td class="">/</td><td class="n">14</td><td class="n">133</td><td class="n">10.5</td><td class="n">5</td></tr><tr><td class="">/articles/home-cinema-cost-australia</td><td class="n">4</td><td class="n">2,551</td><td class="n">0.2</td><td class="n">2.8</td></tr><tr><td class="">/about</td><td class="n">4</td><td class="n">84</td><td class="n">4.8</td><td class="n">7.1</td></tr><tr><td class="">/articles/ensuite-design-australia</td><td class="n">2</td><td class="n">207</td><td class="n">1</td><td class="n">10.1</td></tr><tr><td class="">/articles/photorealistic-vs-concept-render</td><td class="n">2</td><td class="n">120</td><td class="n">1.7</td><td class="n">6.5</td></tr><tr><td class="">/model</td><td class="n">2</td><td class="n">88</td><td class="n">2.3</td><td class="n">10.5</td></tr><tr><td class="">/studio</td><td class="n">2</td><td class="n">68</td><td class="n">2.9</td><td class="n">21.2</td></tr><tr><td class="">/suppliers</td><td class="n">2</td><td class="n">45</td><td class="n">4.4</td><td class="n">45.2</td></tr><tr><td class="">/projects</td><td class="n">2</td><td class="n">29</td><td class="n">6.9</td><td class="n">12.9</td></tr><tr><td class="">/contact</td><td class="n">2</td><td class="n">25</td><td class="n">8</td><td class="n">16.1</td></tr><tr><td class="">/faq</td><td class="n">2</td><td class="n">16</td><td class="n">12.5</td><td class="n">13.9</td></tr><tr><td class="">/prestige</td><td class="n">2</td><td class="n">12</td><td class="n">16.7</td><td class="n">11</td></tr><tr><td class="">/apply</td><td class="n">2</td><td class="n">7</td><td class="n">28.6</td><td class="n">7.7</td></tr><tr><td class="">/articles/living-room-trends-australia</td><td class="n">1</td><td class="n">663</td><td class="n">0.2</td><td class="n">11.3</td></tr><tr><td class="">/articles/interior-finishes-upgrade</td><td class="n">1</td><td class="n">378</td><td class="n">0.3</td><td class="n">13.9</td></tr><tr><td class="">/articles/contemporary-houses-a-practical-guide-upgrade</td><td class="n">1</td><td class="n">300</td><td class="n">0.3</td><td class="n">21.4</td></tr><tr><td class="">/articles/powder-room-design-australia</td><td class="n">1</td><td class="n">136</td><td class="n">0.7</td><td class="n">9.5</td></tr><tr><td class="">/projects/31-mcilwain-drive</td><td class="n">1</td><td class="n">127</td><td class="n">0.8</td><td class="n">9.2</td></tr><tr><td class="">/articles/bim-3d-4d-5d-explained-what-s-the-real-difference</td><td class="n">1</td><td class="n">55</td><td class="n">1.8</td><td class="n">9.4</td></tr><tr><td class="">/modules</td><td class="n">1</td><td class="n">48</td><td class="n">2.1</td><td class="n">6.6</td></tr><tr><td class="">/articles/pre-construction-visualisation-construction-readiness</td><td class="n">1</td><td class="n">48</td><td class="n">2.1</td><td class="n">9.2</td></tr><tr><td class="">/articles/3d-rendering-cost-australia</td><td class="n">1</td><td class="n">32</td><td class="n">3.1</td><td class="n">10.2</td></tr><tr><td class="">/articles/custom-home-selections-process-australia</td><td class="n">1</td><td class="n">12</td><td class="n">8.3</td><td class="n">9.9</td></tr><tr><td class="">/articles/architectural-visualisation-adelaide</td><td class="n">1</td><td class="n">3</td><td class="n">33.3</td><td class="n">6.7</td></tr></table></div></section></div>
+<section class="card"><h2>Google Analytics 4 <span class="muted">· 2026-12-01 → 2026-12-28</span></h2><div class="grid">
+<div class="kpi"><div class="lab">Sessions</div><div class="val">619 <small style="color:var(--green)">(+22 +4%)</small></div><div class="sub"></div></div><div class="kpi"><div class="lab">Users</div><div class="val">555 <small style="color:var(--green)">(+33 +6%)</small></div><div class="sub">535 new · 16 returning</div></div>
+<div class="kpi"><div class="lab"><span class="vi">Tỉ lệ tương tác</span><span class="en">Engagement rate</span></div><div class="val">18.6 % <small style="color:var(--red)">(-1.4 -7%)</small></div><div class="sub"></div></div>
+<div class="kpi"><div class="lab">Key events</div><div class="val">0 <small class="muted">(=)</small></div><div class="sub">0.0 % sessions</div></div>
+<div class="kpi"><div class="lab"><span class="vi">Thời gian tương tác TB</span><span class="en">Avg engagement</span></div><div class="val">0m 05s</div><div class="sub">3.4 events/session</div></div>
+<div class="kpi"><div class="lab"><span class="vi">Phiên từ AI</span><span class="en">AI assistant sessions</span></div><div class="val">3 <small style="color:var(--green)">(+1 +50%)</small></div><div class="sub">0.5 % · 0 key events</div></div>
+</div><div style="margin-top:14px"><div class="lab"><span class="vi">Sessions theo ngày</span><span class="en">Daily sessions</span></div></div></section>
+<div class="two"><section class="card"><h2><span class="vi">Kênh</span><span class="en">Channels</span></h2><div class="scroll"><table><tr><th class=""><span class="vi">Kênh</span><span class="en">Channel</span></th><th class="n">Sessions</th><th class="n">Engaged</th><th class="n"><span class="vi">Tỉ lệ tương tác %</span><span class="en">Engagement %</span></th><th class="n">Key events</th></tr><tr><td class="">Direct</td><td class="n">492</td><td class="n">70</td><td class="n">14.2</td><td class="n">0</td></tr><tr><td class="">Organic Social</td><td class="n">67</td><td class="n">14</td><td class="n">20.9</td><td class="n">0</td></tr><tr><td class="">Organic Search</td><td class="n">48</td><td class="n">29</td><td class="n">60.4</td><td class="n">0</td></tr><tr><td class="">Unassigned</td><td class="n">6</td><td class="n">0</td><td class="n">0</td><td class="n">0</td></tr><tr><td class="">AI Assistant</td><td class="n">3</td><td class="n">1</td><td class="n">33.3</td><td class="n">0</td></tr><tr><td class="">Referral</td><td class="n">3</td><td class="n">1</td><td class="n">33.3</td><td class="n">0</td></tr><tr><td class="">Paid Search</td><td class="n">1</td><td class="n">0</td><td class="n">0</td><td class="n">0</td></tr></table></div></section>
+<section class="card"><h2>Source / medium</h2><div class="scroll"><table><tr><th class=""><span class="vi">Kênh</span><span class="en">Channel</span></th><th class="n">Sessions</th><th class="n">Engaged</th><th class="n"><span class="vi">Tỉ lệ tương tác %</span><span class="en">Engagement %</span></th><th class="n">Key events</th></tr><tr><td class="" colspan="5"><span class="vi">GA4 source / medium chưa đọc hôm nay — để trống, không ước tính</span><span class="en">GA4 source / medium not read today — left empty, not estimated</span></td></tr></table></div>
+<h2 style="margin-top:16px"><span class="vi">Nguồn AI</span><span class="en">AI sources</span></h2><div class="scroll"><table><tr><th class=""><span class="vi">Kênh</span><span class="en">Channel</span></th><th class="n">Sessions</th><th class="n">Engaged</th><th class="n"><span class="vi">Tỉ lệ tương tác %</span><span class="en">Engagement %</span></th><th class="n">Key events</th></tr><tr><td class="">AI Assistant (channel)</td><td class="n">3</td><td class="n">1</td><td class="n">33.3</td><td class="n">0</td></tr></table></div></section></div><section class="card"><h2><span class="vi">Từ khoá đang theo dõi</span><span class="en">Tracked keywords</span></h2><div class="scroll"><table><tr><th class="">Query</th><th class="n">Clicks</th><th class="n"><span class="vi">Hiển thị</span><span class="en">Impr.</span></th><th class="n">CTR %</th><th class="n"><span class="vi">Vị trí</span><span class="en">Pos.</span></th></tr><tr><td class="">dx model</td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td class="n">4.8</td></tr><tr><td class="">architectural rendering melbourne</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td></tr><tr><td class="">3d renders melbourne</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td></tr><tr><td class="">3d rendering services melbourne</td><td class="n">0</td><td class="n">2</td><td class="n">0</td><td class="n">29</td></tr><tr><td class="">interior finishing</td><td class="n">0</td><td class="n">186</td><td class="n">0</td><td class="n">14</td></tr><tr><td class="">3d renders for property developers sydney</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td></tr><tr><td class="">3d house visualisation adelaide</td><td class="n">0</td><td class="n">58</td><td class="n">0</td><td class="n">18.3</td></tr><tr><td class="">3d rendering melbourne</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td></tr><tr><td class="">3d architectural rendering melbourne</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td></tr><tr><td class="">architectural rendering adelaide</td><td class="n">0</td><td class="n">48</td><td class="n">0</td><td class="n">27.6</td></tr><tr><td class="">3d architectural rendering adelaide</td><td class="n">0</td><td class="n">40</td><td class="n">0</td><td class="n">25.1</td></tr><tr><td class="">3d renders for developers sydney</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td></tr><tr><td class="">3d architectural visualisation adelaide</td><td class="n">0</td><td class="n">29</td><td class="n">0</td><td class="n">34.4</td></tr><tr><td class="">adelaide property developers</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td></tr><tr><td class="">3d rendering company adelaide</td><td class="n">0</td><td class="n">25</td><td class="n">0</td><td class="n">37</td></tr><tr><td class="">3d visualisation adelaide</td><td class="n">0</td><td class="n">15</td><td class="n">0</td><td class="n">35.9</td></tr><tr><td class="">3d renders for builders melbourne</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td></tr><tr><td class="">3d renders for developers melbourne</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td></tr><tr><td class="">3d renders for property developers melbourne</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td></tr><tr><td class="">developers adelaide</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td></tr><tr><td class="">knock down rebuild melbourne</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td></tr><tr><td class="">3d renders for real estate melbourne</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td></tr><tr><td class="">3d interior renders melbourne</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td></tr><tr><td class="">custom living space melbourne</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td></tr></table></div></section><section class="card" id="dxr" style="display:none">
+  <div class="dxr-h"><span id="dxr-title"></span><span class="dxr-badge" id="dxr-badge"></span></div>
+  <div id="dxr-body"></div>
+</section>
+
+
+<style id="dxr-css">
+#dxr{margin:18px 0}
+#dxr .dxr-h{display:flex;align-items:center;gap:9px;font-weight:700;font-size:15px;margin:0 0 4px}
+#dxr .dxr-badge{font-size:10.5px;font-weight:700;letter-spacing:.04em;padding:3px 7px;border-radius:5px;background:#eef1f5;color:#5b6472}
+#dxr .dxr-tabs{display:flex;gap:6px;margin:10px 0 8px;flex-wrap:wrap}
+#dxr .dxr-tab{font:inherit;font-size:12.5px;font-weight:600;padding:6px 12px;border:1px solid #cfd4da;background:#fff;color:#454c56;border-radius:7px;cursor:pointer}
+#dxr .dxr-tab.on{background:#2c3440;border-color:#2c3440;color:#fff}
+#dxr .dxr-ctrl{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:0 0 6px}
+#dxr .dxr-ctrl label{font-size:12.5px;font-weight:600;color:#454c56;display:flex;align-items:center;gap:6px}
+#dxr .dxr-ctrl select{font:inherit;font-size:12.5px;padding:5px 8px;border:1px solid #cfd4da;border-radius:6px;background:#fff;color:#22262c}
+#dxr .dxr-hint{font-size:11.5px;color:#7b828c;font-weight:400}
+#dxr .dxr-note{font-size:11.5px;line-height:1.6;color:#5b6472;background:#f7f8fa;border:1px solid #e6e9ee;border-radius:7px;padding:9px 11px;margin:8px 0 12px}
+#dxr .dxr-warn{font-size:12.5px;line-height:1.6;color:#8a5a12;background:#fdf6e7;border:1px solid #f0e0bc;border-radius:7px;padding:10px 12px;margin:4px 0 0}
+#dxr .dxr-rangelbl{font-size:12px;font-weight:700;color:#5b6472;margin:2px 0 7px}
+#dxr .dxr-tbl{width:100%;border-collapse:collapse;font-size:12.5px}
+#dxr .dxr-tbl th{text-align:left;font-weight:700;font-size:11px;letter-spacing:.03em;text-transform:uppercase;color:#7b828c;border-bottom:1px solid #e6e9ee;padding:7px 9px}
+#dxr .dxr-tbl td{padding:7px 9px;border-bottom:1px solid #f0f2f5;vertical-align:middle}
+#dxr .dxr-tbl .dxr-n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+#dxr .dxr-tbl tr:last-child td{border-bottom:none}
+#dxr .dxr-up{color:#0b7a53;font-weight:600}
+#dxr .dxr-down{color:#b4231c;font-weight:600}
+#dxr .dxr-flat{color:#7b828c}
+#dxr .dxr-sparkcell{width:130px;text-align:right}
+#dxr .dxr-spark{width:120px;height:28px;display:block;margin-left:auto}
+#dxr .dxr-nospark{font-size:11px;color:#a4abb4}
+@media(max-width:620px){#dxr .dxr-sparkcell,#dxr .dxr-tbl th:last-child{display:none}}
+#dxr .dxr-grp{margin:16px 0 0}
+#dxr .dxr-grpt{font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:5px 9px;border-radius:6px;display:inline-block}
+#dxr .dxr-g-day{background:#e6f5ed;color:#0b6b49}
+#dxr .dxr-g-window28{background:#fdf1e3;color:#8a5a12}
+#dxr .dxr-g-state{background:#eef1f5;color:#4a5260}
+#dxr .dxr-grpn{font-size:11.5px;line-height:1.55;color:#6b727c;margin:6px 0 4px}
+#dxr .dxr-strong{font-weight:800;color:#12161c}
+</style>
+
+<script>
+(function(){var h=document.getElementById("dxr-title"),b=document.getElementById("dxr-badge");
+var L=function(){try{return (typeof LANG!=="undefined"&&LANG)?LANG:"vi";}catch(e){return "vi";}};
+function up(){if(h)h.textContent=(L()==="en")?"Range explorer":"Xem theo kho\u1ea3ng th\u1eddi gian";
+if(b)b.textContent=(L()==="en")?"SOURCE APIs + DAILY READINGS":"API NGU\u1ed2N + S\u1ed0 \u0110\u1eccC M\u1ed6I NG\u00c0Y";}
+up();setInterval(up,400);})();
+window.__DXR_CFG={rollup:"../data/rollup.json",lang:function(){try{return (typeof LANG!=="undefined"&&LANG)?LANG:"vi";}catch(e){return "vi";}}};
+/* ==== DX RANGE EXPLORER v2 =====================================
+   Đọc data/rollup.json (FILE DẪN XUẤT, dựng lại mỗi sáng từ các
+   file ngày bất biến). Mỗi chuỗi có nhãn grain và chỉ được phép
+   làm đúng phép tính hợp lệ với nhãn đó:
+     day       -> cộng dồn được trong khoảng
+     window28  -> KHÔNG cộng (các ngày chồng nhau), chỉ đầu->cuối
+     state     -> trung bình / giá trị cuối kỳ
+   Tự ẩn nếu không đọc được rollup (bản archive).
+   ================================================================ */
+(function(){
+  var CFG=window.__DXR_CFG; if(!CFG) return;
+  var S={ser:null,dates:[],mode:'trend',from:null,to:null,a:null,b:null,lang:null,ready:false};
+  function L(){ try{return CFG.lang();}catch(e){return 'vi';} }
+  function t(vi,en){ return L()==='en'?en:vi; }
+  function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+  function nf(v,dp){ if(v===null||v===undefined||!isFinite(v)) return '—';
+    return v.toLocaleString(L()==='en'?'en-US':'vi-VN',{minimumFractionDigits:dp||0,maximumFractionDigits:dp||0}); }
+  function fd(d){ if(L()==='en') return d; var p=d.split('-'); return p[2]+'/'+p[1]+'/'+p[0]; }
+  function dp(k){ return /pct|ctr|position/.test(k)?(/position/.test(k)?1:2):0; }
+  function lower(k){ return /position|ttfb/.test(k); }
+
+  function spark(vals){
+    var nums=vals.filter(function(v){return v!==null;});
+    if(nums.length<2) return '<span class="dxr-nospark">'+t('chưa đủ điểm','too few points')+'</span>';
+    var mn=Math.min.apply(null,nums),mx=Math.max.apply(null,nums),rg=(mx-mn)||1,W=120,H=28,n=vals.length;
+    var seg=[],cur=[],i;
+    for(i=0;i<n;i++){ if(vals[i]===null){ if(cur.length){seg.push(cur);cur=[];} continue; }
+      cur.push(((n===1?0:i/(n-1)*W)).toFixed(1)+','+(H-2-((vals[i]-mn)/rg)*(H-6)).toFixed(1)); }
+    if(cur.length) seg.push(cur);
+    var g=seg.map(function(s){ return s.length===1
+      ?'<circle cx="'+s[0].split(',')[0]+'" cy="'+s[0].split(',')[1]+'" r="1.7" fill="currentColor"/>'
+      :'<polyline points="'+s.join(' ')+'" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>';}).join('');
+    var last=null; for(i=n-1;i>=0;i--){ if(vals[i]!==null){last=i;break;} }
+    if(last!==null) g+='<circle cx="'+((n===1?0:last/(n-1)*W)).toFixed(1)+'" cy="'+(H-2-((vals[last]-mn)/rg)*(H-6)).toFixed(1)+'" r="2.4" fill="currentColor"/>';
+    return '<svg class="dxr-spark" viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="none" aria-hidden="true">'+g+'</svg>';
+  }
+  function deltaCell(key,a,b){
+    if(a===null||b===null) return {txt:'—',cls:'dxr-flat'};
+    var diff=b-a,better=lower(key)?diff<0:diff>0,d=dp(key);
+    var cls=diff===0?'dxr-flat':(better?'dxr-up':'dxr-down');
+    var txt=(diff===0?'▬':(diff>0?'▲':'▼'))+' '+(diff>0?'+':'')+nf(diff,d);
+    if(a!==0) txt+=' ('+(diff/Math.abs(a)*100>0?'+':'')+(diff/Math.abs(a)*100).toFixed(1)+'%)';
+    return {txt:txt,cls:cls};
+  }
+  function inR(d){ return d>=S.from && d<=S.to; }
+  function opts(sel,list){ return list.map(function(d){
+    return '<option value="'+d+'"'+(d===sel?' selected':'')+'>'+fd(d)+'</option>';}).join(''); }
+
+  var GRAINS=[
+    {g:'day',  vi:'Số theo ngày thật — cộng dồn được',      en:'True daily figures — summable'},
+    {g:'window28',vi:'Ảnh chụp cửa sổ 28 ngày — KHÔNG cộng được', en:'28-day rolling snapshots — NOT summable'},
+    {g:'state',vi:'Chỉ số trạng thái — lấy đầu kỳ / cuối kỳ',en:'State metrics — first / last of range'}
+  ];
+  function grainNote(g){
+    if(g==='day') return t('Mỗi điểm là số đo của đúng ngày đó, nên tổng trong khoảng là con số thật.',
+                           'Each point is that day’s own measurement, so the range total is a real number.');
+    if(g==='window28') return t('Mỗi điểm đã là tổng của 28 ngày trước đó; hai ngày liền nhau chồng nhau 27 ngày. Cộng lại sẽ đếm trùng, nên chỉ so đầu kỳ với cuối kỳ.',
+                           'Each point is already a 28-day total; consecutive days overlap by 27. Summing would double-count, so only the first and last are compared.');
+    return t('Giá trị tại thời điểm quét (không phải luỹ kế), nên chỉ so đầu kỳ với cuối kỳ.',
+             'A value at the moment of the scan, not a cumulative figure, so only first and last are compared.');
+  }
+
+  // Khoảng nhanh: N ngày lịch tính tới ngày quét mới nhất; 0 = tất cả thời gian (ngày quét đầu tiên).
+  function presetFrom(n){
+    var last=S.dates[S.dates.length-1]; if(!n) return S.dates[0];
+    var c=new Date(new Date(last+'T00:00:00Z').getTime()-(n-1)*864e5).toISOString().slice(0,10);
+    for(var i=0;i<S.dates.length;i++) if(S.dates[i]>=c) return S.dates[i];
+    return last;
+  }
+  function render(){
+    var el=document.getElementById('dxr-body'); if(!el) return; S.lang=L();
+    var head='<div class="dxr-tabs">'+
+      '<button class="dxr-tab'+(S.mode==='trend'?' on':'')+'" data-m="trend">'+t('Xu hướng theo khoảng','Trend over a range')+'</button>'+
+      '<button class="dxr-tab'+(S.mode==='cmp'?' on':'')+'" data-m="cmp">'+t('So sánh hai ngày','Compare two days')+'</button></div>';
+    var ctrl = S.mode==='trend'
+      ? '<div class="dxr-ctrl"><label>'+t('Từ','From')+' <button class="dxcal" id="dxr-from" data-value="'+S.from+'" data-min="'+S.dates[0]+'" data-max="'+S.dates[S.dates.length-1]+'">'+S.from+'</button></label>'+
+        '<label>'+t('Đến','To')+' <button class="dxcal" id="dxr-to" data-value="'+S.to+'" data-min="'+S.dates[0]+'" data-max="'+S.dates[S.dates.length-1]+'">'+S.to+'</button></label>'+
+        '<span class="dxr-hint" id="dxr-count"></span></div>'+
+        '<div class="dxr-tabs">'+[[7,t('7 ngày','7 days')],[30,t('30 ngày','30 days')],[90,t('90 ngày','90 days')],[0,t('Tất cả thời gian','All time')]]
+          .map(function(p){var on=presetFrom(p[0])===S.from&&S.to===S.dates[S.dates.length-1];
+            return '<button class="dxr-tab'+(on?' on':'')+'" data-p="'+p[0]+'">'+p[1]+'</button>';}).join('')+'</div>'
+      : '<div class="dxr-ctrl"><label>'+t('Ngày A','Day A')+' <button class="dxcal" id="dxr-a" data-value="'+S.a+'" data-min="'+S.dates[0]+'" data-max="'+S.dates[S.dates.length-1]+'">'+S.a+'</button></label>'+
+        '<label>'+t('Ngày B','Day B')+' <button class="dxcal" id="dxr-b" data-value="'+S.b+'" data-min="'+S.dates[0]+'" data-max="'+S.dates[S.dates.length-1]+'">'+S.b+'</button></label></div>';
+    var note='<p class="dxr-note">'+t(
+      '<b>Số theo ngày lấy thẳng từ API nguồn</b> (<code>data/series.json</code>: Search Console 16 tháng, GA4 toàn bộ, Facebook/Instagram ~2 năm), cộng với số đọc mỗi lần quét cho các nguồn không có API (<code>data/rollup.json</code>) — file dẫn xuất dựng lại mỗi sáng từ các file ngày bất biến, không sửa tay. Mỗi chỉ số mang một <b>nhãn grain</b> và bảng dưới chỉ làm đúng phép tính hợp lệ với nhãn đó. Ngày không quét <b>không bao giờ được nội suy</b>; ô “—” nghĩa là ngày đó không đo chỉ số này.',
+      '<b>Daily numbers come straight from the source APIs</b> (<code>data/series.json</code>: Search Console 16 months, GA4 all time, Facebook/Instagram ~2 years), plus per-scan readings for sources without an API (<code>data/rollup.json</code>) — a derived file rebuilt each morning from the immutable day files, never hand-edited. Every metric carries a <b>grain label</b>, and the table below only performs the arithmetic that label allows. Unscanned days are <b>never interpolated</b>; a “—” means that metric was not measured that day.')+'</p>';
+    el.innerHTML=head+ctrl+note+'<div id="dxr-out"></div>';
+    el.querySelectorAll('.dxr-tab[data-m]').forEach(function(b){ b.onclick=function(){S.mode=b.dataset.m;render();};});
+    el.querySelectorAll('.dxr-tab[data-p]').forEach(function(b){ b.onclick=function(){
+      S.to=S.dates[S.dates.length-1]; S.from=presetFrom(+b.dataset.p); render();};});
+    var f=document.getElementById('dxr-from'),to=document.getElementById('dxr-to'),
+        a=document.getElementById('dxr-a'),b2=document.getElementById('dxr-b');
+    // lịch bật ra (dxCal); ngày không có số -> lấy ngày có số gần nhất
+    function near(v,up){var r=null;S.dates.forEach(function(d){if(up?(d>=v&&r===null):(d<=v))r=d;});return r||(up?S.dates[S.dates.length-1]:S.dates[0]);}
+    function hook(el,fn){if(!el)return;if(window.dxCal)window.dxCal(el);el.dxPick=fn;}
+    hook(f,function(v){S.from=near(v,true); if(S.from>S.to)S.to=S.from; render();});
+    hook(to,function(v){S.to=near(v,false); if(S.to<S.from)S.from=S.to; render();});
+    hook(a,function(v){S.a=near(v,false);render();});
+    hook(b2,function(v){S.b=near(v,false);render();});
+    draw();
+  }
+
+  function draw(){
+    var out=document.getElementById('dxr-out'); if(!out) return;
+    var keys=Object.keys(S.ser), html='';
+    if(S.mode==='trend'){
+      var span=S.dates.filter(inR).length;
+      var c=document.getElementById('dxr-count');
+      if(c) c.innerHTML=span+' '+t('ngày có dữ liệu trong khoảng','days with data in range');
+      html='<div class="dxr-rangelbl">'+fd(S.from)+' → '+fd(S.to)+'</div>';
+      GRAINS.forEach(function(G){
+        var ks=keys.filter(function(k){return S.ser[k].grain===G.g;});
+        if(!ks.length) return;
+        var any=false, rows='';
+        ks.forEach(function(k){
+          var s=S.ser[k], pts=s.points.filter(function(p){return inR(p.d);});
+          if(!pts.length){ rows+='<tr><td>'+esc(s.label)+'</td><td class="dxr-n" colspan="4">—</td></tr>'; return; }
+          any=true; var vals=pts.map(function(p){return p.v;}), d=dp(k);
+          if(G.g==='day'){
+            var sum=vals.reduce(function(x,y){return x+y;},0);
+            var avg=sum/vals.length, mx=Math.max.apply(null,vals);
+            if(s.agg==='avg') sum=avg;   // tỷ lệ / vị trí: lấy trung bình, không cộng
+            var mxd=pts[vals.indexOf(mx)].d;
+            rows+='<tr><td>'+esc(s.label)+'</td><td class="dxr-n dxr-strong">'+nf(sum,d)+'</td><td class="dxr-n">'+nf(avg,1)+
+              '</td><td class="dxr-n">'+nf(mx,d)+' <span class="dxr-hint">'+fd(mxd)+'</span></td>'+
+              '<td class="dxr-sparkcell">'+spark(vals)+'</td></tr>';
+          } else {
+            var va=vals[0],vb=vals[vals.length-1],dd=deltaCell(k,va,vb);
+            rows+='<tr><td>'+esc(s.label)+'</td><td class="dxr-n">'+nf(va,d)+'</td><td class="dxr-n">'+nf(vb,d)+
+              '</td><td class="dxr-n '+dd.cls+'">'+dd.txt+'</td><td class="dxr-sparkcell '+dd.cls+'">'+spark(vals)+'</td></tr>';
+          }
+        });
+        var hdr = G.g==='day'
+          ? '<th>'+t('Chỉ số','Metric')+'</th><th class="dxr-n">'+t('Tổng trong khoảng','Range total')+'</th><th class="dxr-n">'+t('TB/ngày','Per day')+'</th><th class="dxr-n">'+t('Ngày cao nhất','Peak day')+'</th><th>'+t('Đường đi','Path')+'</th>'
+          : '<th>'+t('Chỉ số','Metric')+'</th><th class="dxr-n">'+t('Đầu kỳ','First')+'</th><th class="dxr-n">'+t('Cuối kỳ','Last')+'</th><th class="dxr-n">'+t('Chênh lệch','Change')+'</th><th>'+t('Đường đi','Path')+'</th>';
+        html+='<div class="dxr-grp"><div class="dxr-grpt dxr-g-'+G.g+'">'+t(G.vi,G.en)+'</div>'+
+              '<p class="dxr-grpn">'+grainNote(G.g)+'</p>'+
+              '<table class="dxr-tbl"><thead><tr>'+hdr+'</tr></thead><tbody>'+rows+'</tbody></table></div>';
+      });
+      if(!html) html='<p class="dxr-warn">'+t('Không có chỉ số nào trong khoảng này.','No metrics in this range.')+'</p>';
+    } else {
+      html='<div class="dxr-rangelbl">'+fd(S.a)+' → '+fd(S.b)+(S.a===S.b?' <span class="dxr-hint">('+t('cùng một ngày','same day')+')</span>':'')+'</div>';
+      GRAINS.forEach(function(G){
+        var ks=keys.filter(function(k){return S.ser[k].grain===G.g;});
+        if(!ks.length) return; var rows='';
+        ks.forEach(function(k){
+          var s=S.ser[k],d=dp(k);
+          function at(dt){ var p=s.points.filter(function(x){return x.d===dt;})[0]; return p?p.v:null; }
+          var va=at(S.a),vb=at(S.b),dd=deltaCell(k,va,vb);
+          rows+='<tr><td>'+esc(s.label)+'</td><td class="dxr-n">'+nf(va,d)+'</td><td class="dxr-n">'+nf(vb,d)+
+                '</td><td class="dxr-n '+dd.cls+'">'+dd.txt+'</td></tr>';
+        });
+        html+='<div class="dxr-grp"><div class="dxr-grpt dxr-g-'+G.g+'">'+t(G.vi,G.en)+'</div>'+
+              '<table class="dxr-tbl"><thead><tr><th>'+t('Chỉ số','Metric')+'</th><th class="dxr-n">'+fd(S.a)+
+              '</th><th class="dxr-n">'+fd(S.b)+'</th><th class="dxr-n">'+t('Chênh lệch','Change')+'</th></tr></thead><tbody>'+rows+'</tbody></table></div>';
+      });
+    }
+    out.innerHTML=html;
+  }
+
+  function hide(){ var s=document.getElementById('dxr'); if(s) s.style.display='none'; }
+  function start(){
+    var get=function(u){ return fetch(u,{cache:'no-store'}).then(function(r){ return r.ok?r.json():null; }).catch(function(){return null;}); };
+    // series.json = số theo ngày lấy thẳng từ API nguồn (GSC 16 tháng, GA4 toàn bộ, Meta ~2 năm); rollup.json = số đọc mỗi lần quét
+    Promise.all([get(CFG.rollup.replace('rollup.json','series.json')), get(CFG.rollup)])
+    .then(function(r){
+      var api=(r[0]&&r[0].series)||{}, roll=(r[1]&&r[1].series)||{};
+      if(!Object.keys(api).length && !Object.keys(roll).length) throw 0;
+      S.ser={}; Object.keys(api).forEach(function(k){S.ser[k]=api[k];}); Object.keys(roll).forEach(function(k){ if(!S.ser[k]) S.ser[k]=roll[k]; });
+      var j={series:S.ser};
+      var set={};
+      Object.keys(S.ser).forEach(function(k){ S.ser[k].points.forEach(function(p){ set[p.d]=1; }); });
+      S.dates=Object.keys(set).sort();
+      if(S.dates.length<2){ hide(); return; }
+      var n=S.dates.length;
+      S.to=S.dates[n-1]; S.from=S.dates[0];   // mặc định: tất cả thời gian
+      S.b=S.dates[n-1]; S.a=S.dates[n-2];
+      S.ready=true;
+      var sec=document.getElementById('dxr'); if(sec) sec.style.display='';
+      render();
+      setInterval(function(){ if(S.ready&&L()!==S.lang) render(); },400);
+    }).catch(hide);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',start); else start();
+})();
+
+</script>
+
+<div class="two"><section class="card"><h2><span class="vi">Kỹ thuật</span><span class="en">Technical</span></h2><div class="grid"><div class="kpi"><div class="lab">Health</div><div class="val">97</div><div class="sub"></div></div><div class="kpi"><div class="lab"><span class="vi">Trang crawl</span><span class="en">Pages crawled</span></div><div class="val">155</div><div class="sub"></div></div><div class="kpi"><div class="lab"><span class="vi">TTFB TB</span><span class="en">Mean TTFB</span></div><div class="val">237.3 ms</div><div class="sub"></div></div><div class="kpi"><div class="lab"><span class="vi">Bài mồ côi</span><span class="en">Orphan articles</span></div><div class="val">0</div><div class="sub"></div></div><div class="kpi"><div class="lab"><span class="vi">Trang mỏng</span><span class="en">Thin pages</span></div><div class="val">13</div><div class="sub"></div></div></div><p class="muted"><span class="vi">Nguồn: tab Website Audit ngày</span><span class="en">Source: Website Audit tab,</span> 2026-12-29</p></section><section class="card"><h2>Ahrefs</h2><div class="grid"><div class="kpi"><div class="lab">DR</div><div class="val">0</div><div class="sub"></div></div><div class="kpi"><div class="lab">Referring domains</div><div class="val">824</div><div class="sub"></div></div><div class="kpi"><div class="lab">Backlinks</div><div class="val">854</div><div class="sub"></div></div><div class="kpi"><div class="lab"><span class="vi">Trích dẫn AI</span><span class="en">AI citations</span></div><div class="val">42</div><div class="sub"></div></div></div><p class="muted"><span class="vi">Số liệu Ahrefs đọc lần cuối</span><span class="en">Ahrefs last read</span> 2026-12-29 (Ahrefs web) · <span class="vi">trích dẫn AI theo nền tảng</span><span class="en">AI citations by platform</span>: ChatGPT 22, Gemini 10, Copilot 6, AI Mode 2, AI Overviews 2</p></section></div><p><a href="../weekly/"><span class="vi">Báo cáo tuần →</span><span class="en">Weekly reports →</span></a></p></div><script>var LANG='en';function setL(l){LANG=l;localStorage.setItem('dxl-lang-v2',l);
+document.body.classList.toggle('en',l==='en');document.querySelectorAll('.lt button').forEach(function(b){b.classList.toggle('on',b.dataset.l===l)});}
+document.querySelectorAll('.lt button').forEach(function(b){b.onclick=function(){setL(b.dataset.l)}});setL(LANG);</script></body></html>
