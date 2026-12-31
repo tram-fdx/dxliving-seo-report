@@ -1,13 +1,13 @@
 {
  "derived": true,
- "generated_at": "2026-12-30",
+ "generated_at": "2026-12-31",
  "grain_legend": {
   "day": "The measurement for that exact day. Can be summed over a range.",
   "state": "A state metric at scan time. Average or take the end value, never sum.",
   "window28": "A rolling 28-day window snapshot. Cannot be summed (days overlap) — compare start vs end and draw the trend."
  },
  "kind": "rollup",
- "scanned_count": 109,
+ "scanned_count": 110,
  "scanned_days": [
   "2026-06-30",
   "2026-07-27",
@@ -116,6 +116,7 @@
   "2026-12-25",
   "2026-12-29",
   "2026-12-30",
+  "2026-12-31",
   "days",
   "series"
  ],
@@ -123,8 +124,8 @@
   "ahrefs_ai_citations": {
    "grain": "state",
    "label": "Ahrefs — AI citations",
-   "measured": 101,
-   "of_days": 109,
+   "measured": 102,
+   "of_days": 110,
    "points": [
     {
      "d": "2026-07-28",
@@ -529,14 +530,18 @@
     {
      "d": "2026-12-30",
      "v": 43
+    },
+    {
+     "d": "2026-12-31",
+     "v": 42
     }
    ]
   },
   "ahrefs_backlinks": {
    "grain": "state",
    "label": "Ahrefs — backlinks",
-   "measured": 101,
-   "of_days": 109,
+   "measured": 102,
+   "of_days": 110,
    "points": [
     {
      "d": "2026-07-28",
@@ -941,14 +946,18 @@
     {
      "d": "2026-12-30",
      "v": 850
+    },
+    {
+     "d": "2026-12-31",
+     "v": 849
     }
    ]
   },
   "ahrefs_cited_pages": {
    "grain": "state",
    "label": "Ahrefs — pages cited by AI",
-   "measured": 100,
-   "of_days": 109,
+   "measured": 101,
+   "of_days": 110,
    "points": [
     {
      "d": "2026-07-29",
@@ -1349,14 +1358,18 @@
     {
      "d": "2026-12-30",
      "v": 10
+    },
+    {
+     "d": "2026-12-31",
+     "v": 10
     }
    ]
   },
   "ahrefs_dr": {
    "grain": "state",
    "label": "Ahrefs — Domain Rating",
-   "measured": 103,
-   "of_days": 109,
+   "measured": 104,
+   "of_days": 110,
    "points": [
     {
      "d": "2026-06-30",
@@ -1769,14 +1782,18 @@
     {
      "d": "2026-12-30",
      "v": 0
+    },
+    {
+     "d": "2026-12-31",
+     "v": 0
     }
    ]
   },
   "ahrefs_org_keywords": {
    "grain": "state",
    "label": "Ahrefs — organic keywords",
-   "measured": 101,
-   "of_days": 109,
+   "measured": 102,
+   "of_days": 110,
    "points": [
     {
      "d": "2026-07-28",
@@ -2181,14 +2198,18 @@
     {
      "d": "2026-12-30",
      "v": 2
+    },
+    {
+     "d": "2026-12-31",
+     "v": 2
     }
    ]
   },
   "ahrefs_refdomains": {
    "grain": "state",
    "label": "Ahrefs — referring domains",
-   "measured": 103,
-   "of_days": 109,
+   "measured": 104,
+   "of_days": 110,
    "points": [
     {
      "d": "2026-06-30",
@@ -2601,14 +2622,18 @@
     {
      "d": "2026-12-30",
      "v": 820
+    },
+    {
+     "d": "2026-12-31",
+     "v": 819
     }
    ]
   },
   "ga4_engagement_pct": {
    "grain": "window28",
    "label": "GA4 — engagement %",
-   "measured": 106,
-   "of_days": 109,
+   "measured": 107,
+   "of_days": 110,
    "points": [
     {
      "d": "2026-06-30",
@@ -3033,14 +3058,18 @@
     {
      "d": "2026-12-30",
      "v": 18.01
+    },
+    {
+     "d": "2026-12-31",
+     "v": 18.2
     }
    ]
   },
   "ga4_key_events": {
    "grain": "window28",
    "label": "GA4 — key events",
-   "measured": 105,
-   "of_days": 109,
+   "measured": 106,
+   "of_days": 110,
    "points": [
     {
      "d": "2026-07-27",
@@ -3461,14 +3490,18 @@
     {
      "d": "2026-12-30",
      "v": 0
+    },
+    {
+     "d": "2026-12-31",
+     "v": 0
     }
    ]
   },
   "ga4_sessions": {
    "grain": "window28",
    "label": "GA4 — sessions",
-   "measured": 106,
-   "of_days": 109,
+   "measured": 107,
+   "of_days": 110,
    "points": [
     {
      "d": "2026-06-30",
@@ -3893,14 +3926,18 @@
     {
      "d": "2026-12-30",
      "v": 633
+    },
+    {
+     "d": "2026-12-31",
+     "v": 643
     }
    ]
   },
   "ga4_users": {
    "grain": "window28",
    "label": "GA4 — users",
-   "measured": 100,
-   "of_days": 109,
+   "measured": 101,
+   "of_days": 110,
    "points": [
     {
      "d": "2026-06-30",
@@ -4301,14 +4338,18 @@
     {
      "d": "2026-12-30",
      "v": 570
+    },
+    {
+     "d": "2026-12-31",
+     "v": 580
     }
    ]
   },
   "gsc_clicks": {
    "grain": "window28",
    "label": "GSC — clicks",
-   "measured": 105,
-   "of_days": 109,
+   "measured": 106,
+   "of_days": 110,
    "points": [
     {
      "d": "2026-06-30",
@@ -4729,14 +4770,18 @@
     {
      "d": "2026-12-30",
      "v": 35
+    },
+    {
+     "d": "2026-12-31",
+     "v": 36
     }
    ]
   },
   "gsc_ctr_pct": {
    "grain": "window28",
    "label": "GSC — CTR %",
-   "measured": 105,
-   "of_days": 109,
+   "measured": 106,
+   "of_days": 110,
    "points": [
     {
      "d": "2026-06-30",
@@ -5157,14 +5202,18 @@
     {
      "d": "2026-12-30",
      "v": 0.4
+    },
+    {
+     "d": "2026-12-31",
+     "v": 0.4
     }
    ]
   },
   "gsc_impressions": {
    "grain": "window28",
    "label": "GSC — impressions",
-   "measured": 105,
-   "of_days": 109,
+   "measured": 106,
+   "of_days": 110,
    "points": [
     {
      "d": "2026-06-30",
@@ -5585,14 +5634,18 @@
     {
      "d": "2026-12-30",
      "v": 9324
+    },
+    {
+     "d": "2026-12-31",
+     "v": 9331
     }
    ]
   },
   "gsc_position": {
    "grain": "window28",
    "label": "GSC — avg position",
-   "measured": 105,
-   "of_days": 109,
+   "measured": 106,
+   "of_days": 110,
    "points": [
     {
      "d": "2026-06-30",
@@ -6013,14 +6066,18 @@
     {
      "d": "2026-12-30",
      "v": 12.2
+    },
+    {
+     "d": "2026-12-31",
+     "v": 12.3
     }
    ]
   },
   "gsc_queries": {
    "grain": "window28",
    "label": "GSC — queries with impressions",
-   "measured": 102,
-   "of_days": 109,
+   "measured": 103,
+   "of_days": 110,
    "points": [
     {
      "d": "2026-07-29",
@@ -6429,14 +6486,18 @@
     {
      "d": "2026-12-30",
      "v": 569
+    },
+    {
+     "d": "2026-12-31",
+     "v": 571
     }
    ]
   },
   "sitemap_urls": {
    "grain": "state",
    "label": "Sitemap — URLs",
-   "measured": 100,
-   "of_days": 109,
+   "measured": 101,
+   "of_days": 110,
    "points": [
     {
      "d": "2026-08-07",
@@ -6837,14 +6898,18 @@
     {
      "d": "2026-12-30",
      "v": 122
+    },
+    {
+     "d": "2026-12-31",
+     "v": 122
     }
    ]
   },
   "ttfb_mean_ms": {
    "grain": "state",
    "label": "TTFB mean (ms)",
-   "measured": 85,
-   "of_days": 109,
+   "measured": 86,
+   "of_days": 110,
    "points": [
     {
      "d": "2026-08-28",
@@ -7185,6 +7250,10 @@
     {
      "d": "2026-12-30",
      "v": 238.1
+    },
+    {
+     "d": "2026-12-31",
+     "v": 242.3
     }
    ]
   }
